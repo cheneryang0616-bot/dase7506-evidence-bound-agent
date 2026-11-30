@@ -268,7 +268,7 @@
       "tool_errors": [],
       "evidence_report": null,
       "synthesis": null,
-      "latency_s": 0.816
+      "latency_s": 0.001
     },
     {
       "id": "s05",
@@ -316,7 +316,7 @@
       "tool_errors": [],
       "evidence_report": null,
       "synthesis": null,
-      "latency_s": 0.002
+      "latency_s": 0.001
     },
     {
       "id": "s06",
@@ -367,7 +367,7 @@
       "tool_errors": [],
       "evidence_report": null,
       "synthesis": null,
-      "latency_s": 0.002
+      "latency_s": 0.001
     },
     {
       "id": "s07",
@@ -418,7 +418,7 @@
       "tool_errors": [],
       "evidence_report": null,
       "synthesis": null,
-      "latency_s": 0.002
+      "latency_s": 0.001
     },
     {
       "id": "s08",
@@ -622,7 +622,7 @@
       "tool_errors": [],
       "evidence_report": null,
       "synthesis": null,
-      "latency_s": 0.002
+      "latency_s": 0.001
     },
     {
       "id": "s12",

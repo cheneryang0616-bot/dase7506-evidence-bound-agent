@@ -1020,7 +1020,7 @@
       "evidence_complete": false,
       "routing_ok": false,
       "violation": null,
-      "latency_s": 0.0,
+      "latency_s": 0.001,
       "tool_calls": 1,
       "plan_source": "direct",
       "citations": [],

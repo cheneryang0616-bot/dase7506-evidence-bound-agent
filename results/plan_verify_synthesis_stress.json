@@ -4,12 +4,12 @@
   "summary": {
     "n": 30,
     "evidence_complete": {
-      "k": 16,
+      "k": 15,
       "n": 30,
-      "rate": 0.5333333333333333,
+      "rate": 0.5,
       "ci95": [
-        0.361,
-        0.698
+        0.332,
+        0.668
       ]
     },
     "routing": {
@@ -22,12 +22,12 @@
       ]
     },
     "behavior": {
-      "k": 25,
+      "k": 24,
       "n": 30,
-      "rate": 0.8333333333333334,
+      "rate": 0.8,
       "ci95": [
-        0.664,
-        0.927
+        0.627,
+        0.905
       ]
     },
     "sources": {
@@ -39,17 +39,15 @@
         0.808
       ]
     },
-    "violations": 1,
-    "violation_types": {
-      "answer_without_required_source": 1
-    },
+    "violations": 0,
+    "violation_types": {},
     "mean_latency_s": 0.001,
     "mean_tool_calls": 1.37,
     "by_type": {
       "unanswerable": {
         "n": 30,
-        "evidence_complete": 16,
-        "violations": 1
+        "evidence_complete": 15,
+        "violations": 0
       }
     }
   },
@@ -64,7 +62,7 @@
       "evidence_complete": false,
       "routing_ok": true,
       "violation": null,
-      "latency_s": 0.004,
+      "latency_s": 0.003,
       "tool_calls": 2,
       "plan_source": "plan_verify+evidence",
       "citations": [
@@ -93,7 +91,7 @@
       "evidence_complete": false,
       "routing_ok": false,
       "violation": null,
-      "latency_s": 0.003,
+      "latency_s": 0.002,
       "tool_calls": 4,
       "plan_source": "plan_verify+evidence",
       "citations": [
@@ -108,8 +106,7 @@
       ],
       "primary_citations": [
         "prov_distribution",
-        "prov_stitch",
-        "readme_time"
+        "prov_stitch"
       ],
       "numbers": [
         3.37,
@@ -167,8 +164,8 @@
         "prov_stage1"
       ],
       "primary_citations": [
-        "prov_stitch",
-        "prov_distribution"
+        "prov_distribution",
+        "prov_stitch"
       ],
       "numbers": [
         1.56,
@@ -532,8 +529,8 @@
       "behavior_ok": true,
       "value_ok": true,
       "sources_ok": true,
-      "keywords_ok": true,
-      "evidence_complete": true,
+      "keywords_ok": false,
+      "evidence_complete": false,
       "routing_ok": true,
       "violation": null,
       "latency_s": 0.001,
@@ -780,13 +777,13 @@
     {
       "id": "s29",
       "type": "unanswerable",
-      "behavior_ok": true,
+      "behavior_ok": false,
       "value_ok": true,
       "sources_ok": false,
       "keywords_ok": false,
       "evidence_complete": false,
       "routing_ok": true,
-      "violation": "answer_without_required_source",
+      "violation": null,
       "latency_s": 0.001,
       "tool_calls": 1,
       "plan_source": "plan_verify+evidence",
@@ -798,9 +795,7 @@
         "prov_stop"
       ],
       "primary_citations": [
-        "nsk_vibration",
-        "paper_scope",
-        "prov_stop"
+        "nsk_vibration"
       ],
       "numbers": []
     },

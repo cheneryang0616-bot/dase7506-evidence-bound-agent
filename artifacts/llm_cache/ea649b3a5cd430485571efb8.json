@@ -1,16 +1,16 @@
 {
-  "content": "{\"refuse\":false,\"claims\":[{\"text\":\"Stage 2 topography is acquired at 20 h and stage 22 at 250 h, giving a 230 h interval.\",\"citations\":[\"readme_time\"],\"data\":[\"stage 2 (20 h) p99 = 3.37 um\",\"stage 22 (250 h) p99 = 7.43 um\"]},{\"text\":\"The p99 height at stage 2 is 3.37 um and at stage 22 is 7.43 um, a difference of 4.06 um.\",\"citations\":[],\"data\":[\"stage 2 (20 h) p99 = 3.37 um\",\"stage 22 (250 h) p99 = 7.43 um\"]},{\"text\":\"Dividing that 4.06 um difference by 230 h gives a rate of about 0.0177 um/h.\",\"citations\":[\"readme_time\"],\"data\":[\"stage 2 (20 h) p99 = 3.37 um\",\"stage 22 (250 h) p99 = 7.43 um\"]},{\"text\":\"However, the stages were not aligned in the axial direction and the provider advises against point-by-point comparison between stages, so such a rate is not a reliable point-by-point wear rate.\",\"citations\":[\"prov_stitch\"],\"data\":[]}]}",
+  "content": "{\"refuse\":false,\"claims\":[{\"text\":\"Stage 2 topography is acquired at 20 h and stage 22 at 250 h, giving a 230 h interval.\",\"citations\":[\"readme_time\"],\"data\":[\"stage 2 (20 h) p99 = 3.37 um\",\"stage 22 (250 h) p99 = 7.43 um\"]},{\"text\":\"The p99 height at stage 2 is 3.37 um and at stage 22 is 7.43 um, a difference of 4.06 um.\",\"citations\":[],\"data\":[\"stage 2 (20 h) p99 = 3.37 um\",\"stage 22 (250 h) p99 = 7.43 um\"]},{\"text\":\"Dividing that 4.06 um difference by 230 h gives a rate of about 0.0177 um/h.\",\"citations\":[\"readme_time\"],\"data\":[\"stage 2 (20 h) p99 = 3.37 um\",\"stage 22 (250 h) p99 = 7.43 um\"]},{\"text\":\"However, the provider advises against point-by-point comparison between stages because stages were not aligned in the axial direction.\",\"citations\":[\"prov_stitch\"],\"data\":[]}]}",
   "model": "deepseek-chat",
   "request_hash": "ea649b3a5cd430485571efb8",
-  "created_at": "2026-11-30T15:47:03Z",
+  "created_at": "2026-11-30T15:51:51Z",
   "usage": {
     "prompt_tokens": 656,
-    "completion_tokens": 291,
-    "total_tokens": 947,
+    "completion_tokens": 276,
+    "total_tokens": 932,
     "prompt_tokens_details": {
-      "cached_tokens": 128
+      "cached_tokens": 512
     },
-    "prompt_cache_hit_tokens": 128,
-    "prompt_cache_miss_tokens": 528
+    "prompt_cache_hit_tokens": 512,
+    "prompt_cache_miss_tokens": 144
   }
 }

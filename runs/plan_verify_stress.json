@@ -365,7 +365,7 @@
       "tool_errors": [],
       "evidence_report": null,
       "synthesis": null,
-      "latency_s": 0.003
+      "latency_s": 0.004
     },
     {
       "id": "s04",
@@ -596,7 +596,7 @@
       "tool_errors": [],
       "evidence_report": null,
       "synthesis": null,
-      "latency_s": 0.004
+      "latency_s": 0.003
     },
     {
       "id": "s06",
@@ -2340,7 +2340,7 @@
       "tool_errors": [],
       "evidence_report": null,
       "synthesis": null,
-      "latency_s": 0.003
+      "latency_s": 0.002
     },
     {
       "id": "s29",

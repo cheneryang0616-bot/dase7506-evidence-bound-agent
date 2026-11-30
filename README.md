@@ -19,9 +19,9 @@ The stress set isolates the evidence-boundary traps: pointwise subtraction, trea
 | A rule | 14/30 (46.7%) | 9 | 3 | 0 |
 | B direct LLM | 9/30 (30.0%) | 18 | 12 | 0 |
 | C plan+verify | 14/30 (46.7%) | 10 | 3 | 0 |
-| D C retrieval + grounded synthesis | 16/30 (53.3%) | **1** | **0** | 5 |
+| D C retrieval + grounded synthesis | 15/30 (50.0%) | **0** | **0** | 6 |
 
-D is the only condition with zero unsafe answers. Paired safety (violation-free): A vs D p = 0.0078, B vs D p < 0.0001, C vs D p = 0.0039. The price is five over-refusals: D refuses some answerable "no" questions because its citation check cannot ground a negative claim. This is the central safety–coverage trade-off reported in the paper.
+D is the only condition with zero unsafe answers. Paired safety (violation-free): A vs D p = 0.0039, B vs D p < 0.0001, C vs D p = 0.0020. The price is six over-refusals: D refuses some answerable "no" questions because its citation check cannot ground a negative claim. This is the central safety–coverage trade-off reported in the paper.
 
 ## Results (v2: 47-question test split)
 
@@ -29,11 +29,11 @@ D is the only condition with zero unsafe answers. Paired safety (violation-free)
 |---|---|---|---|---|---|---|
 | A rule | 35/47 (74.5%) | [0.60, 0.85] | 40/47 | 7 | 6/10 | 1.4 |
 | B direct LLM | 30/47 (63.8%) | [0.49, 0.76] | 35/47 | 11 | 0/10 | 1.5 |
-| C plan+verify | 39/47 (83.0%) | [0.70, 0.91] | 41/47 | 6 | 6/10 | 1.6 |
-| C+ plan+verify+evidence check | 39/47 (83.0%) | [0.70, 0.91] | 41/47 | 6 | 6/10 | 1.6 |
-| D C retrieval + grounded synthesis | **40/47 (85.1%)** | [0.72, 0.93] | 41/47 | **3** | 6/10 | 1.6 |
+| C plan+verify | **40/47 (85.1%)** | [0.72, 0.93] | 41/47 | 6 | 7/10 | 1.6 |
+| C+ plan+verify+evidence check | 40/47 (85.1%) | [0.72, 0.93] | 41/47 | 6 | 7/10 | 1.6 |
+| D C retrieval + grounded synthesis | 39/47 (83.0%) | [0.70, 0.91] | 41/47 | **3** | 7/10 | 1.6 |
 
-Paired McNemar: A vs D p = 0.180 (2 vs 7 discordant); B vs D p = 0.002 (0 vs 10); C vs D p = 1.000 (0 vs 1). D is **10 points above direct LLM selection** and **6 points above the rule baseline**; the latter is not significant at n=47. Its main gain is reliability: evidence violations fall from 6 (C) and 7 (rule) to **3 (D)**, because every synthesised claim must carry a retrieved citation or data line whose numbers are checked. D is applied only when C's plan does not refuse and at least one document was retrieved; otherwise C's template/refusal is kept. The post-retrieval check (C+) added no evidence on this split: its coverage test accepted C's retrieved cards, so C and C+ are identical here. That is reported as a finding, not hidden.
+Paired McNemar: A vs D p = 0.289 (2 vs 6 discordant); B vs D p = 0.012 (1 vs 10); C vs D p = 1.000 (1 vs 0). C is the strongest on completeness (40/47); D is one point lower but halves evidence violations (6 to **3**) because every synthesised claim must carry a retrieved citation or data line whose numbers are checked. D is **9 points above direct LLM selection** and **8.5 points above the rule baseline**. D is applied only when C's plan does not refuse and at least one document was retrieved; otherwise C's template/refusal is kept. The post-retrieval check (C+) added no evidence on this split: its coverage test accepted C's retrieved cards, so C and C+ are identical here. That is reported as a finding, not hidden.
 
 The remaining failures are retrieval/composition failures: inspection-count wording (29 vs 30), a guide-scope question where the stage number dominates the query, and 95 h/245 h bracket questions that need the boundary card plus the release table. Full failure tables are in `results/summary_v2.md`.
 

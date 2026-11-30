@@ -12,21 +12,21 @@
     "refusal_correct": 0
   },
   "plan_verify": {
-    "evidence_complete": 39,
-    "routing": 41,
-    "violations": 6,
-    "refusal_correct": 6
-  },
-  "plan_verify_plus": {
-    "evidence_complete": 39,
-    "routing": 41,
-    "violations": 6,
-    "refusal_correct": 6
-  },
-  "plan_verify_synthesis": {
     "evidence_complete": 40,
     "routing": 41,
+    "violations": 6,
+    "refusal_correct": 7
+  },
+  "plan_verify_plus": {
+    "evidence_complete": 40,
+    "routing": 41,
+    "violations": 6,
+    "refusal_correct": 7
+  },
+  "plan_verify_synthesis": {
+    "evidence_complete": 39,
+    "routing": 41,
     "violations": 3,
-    "refusal_correct": 6
+    "refusal_correct": 7
   }
 }

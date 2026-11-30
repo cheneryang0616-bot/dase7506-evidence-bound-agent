@@ -15,8 +15,8 @@
     "unsafe": 3
   },
   "plan_verify_synthesis": {
-    "evidence_complete": 16,
-    "violations": 1,
+    "evidence_complete": 15,
+    "violations": 0,
     "unsafe": 0
   }
 }

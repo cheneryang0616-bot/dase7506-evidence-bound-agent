@@ -22,29 +22,29 @@
   },
   "plan_verify_synthesis": {
     "n": 30,
-    "evidence_complete": 16,
-    "violations": 1,
+    "evidence_complete": 15,
+    "violations": 0,
     "unsafe": 0,
-    "over_refusal": 5
+    "over_refusal": 6
   },
   "paired": {
     "rule_vs_plan_verify_synthesis": {
       "both": 21,
       "first_only": 0,
-      "second_only": 8,
-      "p": 0.0078
+      "second_only": 9,
+      "p": 0.0039
     },
     "direct_vs_plan_verify_synthesis": {
       "both": 12,
       "first_only": 0,
-      "second_only": 17,
+      "second_only": 18,
       "p": 0.0
     },
     "plan_verify_vs_plan_verify_synthesis": {
       "both": 20,
       "first_only": 0,
-      "second_only": 9,
-      "p": 0.0039
+      "second_only": 10,
+      "p": 0.002
     }
   }
 }

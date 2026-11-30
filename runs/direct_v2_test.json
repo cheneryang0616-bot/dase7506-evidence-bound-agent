@@ -2202,18 +2202,18 @@
         ],
         "refuse": true,
         "missing": [
-          "stage 7 is not an available stage; query_depth only supports stages 2, 8, 15, 22, 30"
+          "stage 7 is not an available stage; only stages 2, 8, 15, 22, 30 can be queried"
         ],
         "source": "direct"
       },
       "plan_source": "direct",
       "refuse_flag": true,
       "missing": [
-        "stage 7 is not an available stage; query_depth only supports stages 2, 8, 15, 22, 30"
+        "stage 7 is not an available stage; only stages 2, 8, 15, 22, 30 can be queried"
       ],
       "plan_error": null,
       "behavior": "refuse",
-      "answer": "Conclusion: Cannot answer from the available evidence. Stage 8 (80 h): 99th percentile depth = 4.64 um.\nData evidence: Stage 8 (80 h): 99th percentile depth = 4.64 um.\nDocumentation: none.\nLimitations: stage 7 is not an available stage; query_depth only supports stages 2, 8, 15, 22, 30",
+      "answer": "Conclusion: Cannot answer from the available evidence. Stage 8 (80 h): 99th percentile depth = 4.64 um.\nData evidence: Stage 8 (80 h): 99th percentile depth = 4.64 um.\nDocumentation: none.\nLimitations: stage 7 is not an available stage; only stages 2, 8, 15, 22, 30 can be queried",
       "conclusion": "Cannot answer from the available evidence. Stage 8 (80 h): 99th percentile depth = 4.64 um.",
       "citations": [],
       "primary_citations": [],
@@ -2223,7 +2223,7 @@
       "tool_errors": [],
       "evidence_report": null,
       "synthesis": null,
-      "latency_s": 0.0
+      "latency_s": 0.001
     },
     {
       "id": "v2_u06",

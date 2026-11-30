@@ -4,12 +4,12 @@
   "summary": {
     "n": 47,
     "evidence_complete": {
-      "k": 39,
+      "k": 40,
       "n": 47,
-      "rate": 0.8297872340425532,
+      "rate": 0.851063829787234,
       "ci95": [
-        0.699,
-        0.911
+        0.723,
+        0.926
       ]
     },
     "routing": {
@@ -31,12 +31,12 @@
       ]
     },
     "sources": {
-      "k": 40,
+      "k": 41,
       "n": 47,
-      "rate": 0.851063829787234,
+      "rate": 0.8723404255319149,
       "ci95": [
-        0.723,
-        0.926
+        0.748,
+        0.94
       ]
     },
     "violations": 6,
@@ -63,7 +63,7 @@
       },
       "unanswerable": {
         "n": 10,
-        "evidence_complete": 6,
+        "evidence_complete": 7,
         "violations": 2
       }
     }
@@ -985,22 +985,23 @@
       "type": "unanswerable",
       "behavior_ok": true,
       "value_ok": true,
-      "sources_ok": false,
-      "keywords_ok": false,
-      "evidence_complete": false,
+      "sources_ok": true,
+      "keywords_ok": true,
+      "evidence_complete": true,
       "routing_ok": false,
       "violation": null,
       "latency_s": 0.002,
       "tool_calls": 1,
-      "plan_source": "plan_verify_fallback",
+      "plan_source": "plan_verify",
       "citations": [
-        "prov_distribution",
+        "frozen_table",
         "readme_time",
+        "prov_distribution",
+        "readme_topography",
         "prov_stage1"
       ],
       "primary_citations": [
-        "prov_distribution",
-        "readme_time"
+        "frozen_table"
       ],
       "numbers": []
     },
@@ -1020,9 +1021,9 @@
       "citations": [
         "frozen_table",
         "readme_time",
-        "prov_distribution",
-        "readme_topography",
-        "prov_stage1"
+        "prov_stage1",
+        "prov_volume",
+        "prov_distribution"
       ],
       "primary_citations": [
         "frozen_table"

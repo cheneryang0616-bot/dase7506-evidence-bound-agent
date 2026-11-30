@@ -2,15 +2,15 @@
   "content": "{\"refuse\":false,\"claims\":[{\"text\":\"The NSK guide states that wear is surface deterioration from sliding contact.\",\"citations\":[\"nsk_wear\"],\"data\":[]},{\"text\":\"Listed causes include debris ingress, poor lubrication, progression from rust or electrical erosion, and irregular rolling-element motion.\",\"citations\":[\"nsk_wear\"],\"data\":[]},{\"text\":\"Countermeasures include better sealing, a clean housing, thorough oil filtration and checking the lubricant and lubrication method.\",\"citations\":[\"nsk_wear\"],\"data\":[]}]}",
   "model": "deepseek-chat",
   "request_hash": "36b53a0fa2aa879f910b12a0",
-  "created_at": "2026-11-30T15:46:30Z",
+  "created_at": "2026-11-30T15:51:28Z",
   "usage": {
     "prompt_tokens": 477,
     "completion_tokens": 120,
     "total_tokens": 597,
     "prompt_tokens_details": {
-      "cached_tokens": 128
+      "cached_tokens": 256
     },
-    "prompt_cache_hit_tokens": 128,
-    "prompt_cache_miss_tokens": 349
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 221
   }
 }

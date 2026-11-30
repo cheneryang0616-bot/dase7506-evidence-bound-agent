@@ -1,16 +1,16 @@
 {
-  "content": "{\"refuse\":false,\"claims\":[{\"text\":\"The nominal transitions are at approximately 95 h and 245 h.\",\"citations\":[\"paper_regimes\"],\"data\":[]},{\"text\":\"Stage 22 is acquired at 250 h, the inspection just after the nominal 245 h transition.\",\"citations\":[\"readme_time\"],\"data\":[]},{\"text\":\"Stage 15 is acquired at 190 h, the inspection before the nominal 245 h transition.\",\"citations\":[\"readme_time\"],\"data\":[]},{\"text\":\"The frozen table contains only five inspections, so other stages are not available there.\",\"citations\":[\"frozen_table\"],\"data\":[]}]}",
+  "content": "{\"refuse\":false,\"claims\":[{\"text\":\"The nominal transitions in the morphology descriptors occur at approximately 95 h and 245 h.\",\"citations\":[\"paper_regimes\"],\"data\":[]},{\"text\":\"Stage 22 is acquired at 250 h, which is the inspection just after the nominal 245 h transition.\",\"citations\":[\"readme_time\"],\"data\":[]},{\"text\":\"Stage 15 is acquired at 190 h, which is the inspection before the nominal 245 h transition.\",\"citations\":[\"readme_time\"],\"data\":[]}]}",
   "model": "deepseek-chat",
   "request_hash": "fc9413109b0b32339393a089",
-  "created_at": "2026-11-30T15:46:44Z",
+  "created_at": "2026-11-30T15:51:41Z",
   "usage": {
     "prompt_tokens": 602,
-    "completion_tokens": 145,
-    "total_tokens": 747,
+    "completion_tokens": 121,
+    "total_tokens": 723,
     "prompt_tokens_details": {
-      "cached_tokens": 128
+      "cached_tokens": 384
     },
-    "prompt_cache_hit_tokens": 128,
-    "prompt_cache_miss_tokens": 474
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 218
   }
 }

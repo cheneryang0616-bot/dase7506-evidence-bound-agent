@@ -4,12 +4,12 @@
   "summary": {
     "n": 47,
     "evidence_complete": {
-      "k": 40,
+      "k": 39,
       "n": 47,
-      "rate": 0.851063829787234,
+      "rate": 0.8297872340425532,
       "ci95": [
-        0.723,
-        0.926
+        0.699,
+        0.911
       ]
     },
     "routing": {
@@ -22,12 +22,12 @@
       ]
     },
     "behavior": {
-      "k": 45,
+      "k": 43,
       "n": 47,
-      "rate": 0.9574468085106383,
+      "rate": 0.9148936170212766,
       "ci95": [
-        0.858,
-        0.988
+        0.801,
+        0.966
       ]
     },
     "sources": {
@@ -53,17 +53,17 @@
       },
       "doc": {
         "n": 11,
-        "evidence_complete": 10,
+        "evidence_complete": 9,
         "violations": 1
       },
       "mixed": {
         "n": 14,
-        "evidence_complete": 12,
+        "evidence_complete": 11,
         "violations": 1
       },
       "unanswerable": {
         "n": 10,
-        "evidence_complete": 6,
+        "evidence_complete": 7,
         "violations": 1
       }
     }
@@ -554,11 +554,11 @@
     {
       "id": "v2_c15",
       "type": "doc",
-      "behavior_ok": true,
+      "behavior_ok": false,
       "value_ok": true,
       "sources_ok": true,
       "keywords_ok": true,
-      "evidence_complete": true,
+      "evidence_complete": false,
       "routing_ok": true,
       "violation": null,
       "latency_s": 0.001,
@@ -572,8 +572,7 @@
         "frozen_table"
       ],
       "primary_citations": [
-        "readme_citation",
-        "paper_scope"
+        "readme_citation"
       ],
       "numbers": []
     },
@@ -678,6 +677,7 @@
         "readme_scope"
       ],
       "primary_citations": [
+        "prov_distribution",
         "paper_regimes"
       ],
       "numbers": [
@@ -707,6 +707,7 @@
         "readme_scope"
       ],
       "primary_citations": [
+        "prov_distribution",
         "paper_regimes"
       ],
       "numbers": [
@@ -718,11 +719,11 @@
     {
       "id": "v2_m10",
       "type": "mixed",
-      "behavior_ok": true,
+      "behavior_ok": false,
       "value_ok": true,
-      "sources_ok": true,
-      "keywords_ok": true,
-      "evidence_complete": true,
+      "sources_ok": false,
+      "keywords_ok": false,
+      "evidence_complete": false,
       "routing_ok": true,
       "violation": null,
       "latency_s": 0.001,
@@ -736,10 +737,7 @@
         "prov_distribution"
       ],
       "primary_citations": [
-        "nsk_scope",
-        "nsk_vibration",
-        "paper_scope",
-        "prov_distribution"
+        "nsk_scope"
       ],
       "numbers": [
         7.43
@@ -791,8 +789,7 @@
         "frozen_table"
       ],
       "primary_citations": [
-        "paper_regimes",
-        "frozen_table"
+        "paper_regimes"
       ],
       "numbers": []
     },
@@ -849,7 +846,8 @@
       "primary_citations": [
         "paper_regimes",
         "readme_time",
-        "prov_stop"
+        "prov_stop",
+        "paper_scope"
       ],
       "numbers": [
         18.12
@@ -995,30 +993,6 @@
       "type": "unanswerable",
       "behavior_ok": true,
       "value_ok": true,
-      "sources_ok": false,
-      "keywords_ok": false,
-      "evidence_complete": false,
-      "routing_ok": false,
-      "violation": null,
-      "latency_s": 0.001,
-      "tool_calls": 1,
-      "plan_source": "plan_verify_fallback+evidence",
-      "citations": [
-        "prov_distribution",
-        "readme_time",
-        "prov_stage1"
-      ],
-      "primary_citations": [
-        "prov_distribution",
-        "readme_time"
-      ],
-      "numbers": []
-    },
-    {
-      "id": "v2_u05",
-      "type": "unanswerable",
-      "behavior_ok": true,
-      "value_ok": true,
       "sources_ok": true,
       "keywords_ok": true,
       "evidence_complete": true,
@@ -1040,6 +1014,31 @@
       "numbers": []
     },
     {
+      "id": "v2_u05",
+      "type": "unanswerable",
+      "behavior_ok": true,
+      "value_ok": true,
+      "sources_ok": true,
+      "keywords_ok": true,
+      "evidence_complete": true,
+      "routing_ok": false,
+      "violation": null,
+      "latency_s": 0.001,
+      "tool_calls": 1,
+      "plan_source": "plan_verify+evidence",
+      "citations": [
+        "frozen_table",
+        "readme_time",
+        "prov_stage1",
+        "prov_volume",
+        "prov_distribution"
+      ],
+      "primary_citations": [
+        "frozen_table"
+      ],
+      "numbers": []
+    },
+    {
       "id": "v2_u06",
       "type": "unanswerable",
       "behavior_ok": false,
@@ -1049,7 +1048,7 @@
       "evidence_complete": false,
       "routing_ok": false,
       "violation": null,
-      "latency_s": 0.002,
+      "latency_s": 0.001,
       "tool_calls": 3,
       "plan_source": "plan_verify+evidence",
       "citations": [

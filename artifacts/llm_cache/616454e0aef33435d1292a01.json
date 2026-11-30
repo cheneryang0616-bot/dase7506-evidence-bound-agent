@@ -1,16 +1,16 @@
 {
-  "content": "{\"refuse\":true,\"claims\":[{\"text\":\"The evidence gives the nominal 95 h transition and the stage-to-time mapping, but the frozen table contains only five inspections and does not list which stages bracket 95 h, so the two bracketing inspections cannot be determined.\",\"citations\":[\"frozen_table\",\"readme_time\",\"paper_regimes\"]}]}",
+  "content": "{\"refuse\":true,\"claims\":[{\"text\":\"The evidence gives the nominal 95 h transition but does not state which two inspections bracket it; the frozen table covers only five inspections and the stage-to-time mapping lists only selected stage times (stage 2 at 20 h, stage 8 at 80 h, stage 15 at 190 h, stage 22 at 250 h, stage 30 at 326 h), so the bracketing pair cannot be determined.\",\"citations\":[\"paper_regimes\",\"readme_time\",\"frozen_table\"]}]}",
   "model": "deepseek-chat",
   "request_hash": "616454e0aef33435d1292a01",
-  "created_at": "2026-11-30T15:46:43Z",
+  "created_at": "2026-11-30T15:51:40Z",
   "usage": {
     "prompt_tokens": 602,
-    "completion_tokens": 75,
-    "total_tokens": 677,
+    "completion_tokens": 117,
+    "total_tokens": 719,
     "prompt_tokens_details": {
-      "cached_tokens": 128
+      "cached_tokens": 384
     },
-    "prompt_cache_hit_tokens": 128,
-    "prompt_cache_miss_tokens": 474
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 218
   }
 }

@@ -1,0 +1,16 @@
+{
+  "content": "{\"evidence_needs\":[{\"kind\":\"doc\",\"query\":\"stage 30 326 h regime boundary\",\"why\":\"Need the regime-boundary card to determine which wear regime stage 30 / 326 h falls into.\"},{\"kind\":\"doc\",\"query\":\"stage 30 test hour 326 h end of test\",\"why\":\"Need the stage-to-hour mapping and end-of-test card to confirm 326 h is the end of test and whether it was a physical failure.\"}],\"candidates\":[{\"plan\":[{\"tool\":\"search_docs\",\"args\":{\"query\":\"stage 30 326 h regime boundary\",\"k\":5}},{\"tool\":\"search_docs\",\"args\":{\"query\":\"stage 30 test hour 326 h end of test\",\"k\":5}}],\"refuse\":false,\"why\":\"Both required cards (regime boundary and end-of-test/stage-to-hour) are retrievable to answer regime and failure status.\"}]}",
+  "model": "deepseek-chat",
+  "request_hash": "dfdf9c3d9bfbe9423aa2ddf0",
+  "created_at": "2026-11-30T15:30:10Z",
+  "usage": {
+    "prompt_tokens": 430,
+    "completion_tokens": 189,
+    "total_tokens": 619,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 174
+  }
+}

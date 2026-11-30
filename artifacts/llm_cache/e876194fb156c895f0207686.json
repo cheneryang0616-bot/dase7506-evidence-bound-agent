@@ -1,0 +1,16 @@
+{
+  "content": "{\"evidence_needs\":[{\"kind\":\"doc\",\"query\":\"regime boundary stage hours\",\"why\":\"Need the regime-boundary card to determine which regime stage 30 / 326 h falls into.\"},{\"kind\":\"doc\",\"query\":\"stage to hour mapping\",\"why\":\"Need the stage-to-hour card to confirm stage 30 corresponds to 326 h and locate it relative to regime boundaries.\"},{\"kind\":\"doc\",\"query\":\"end of test failure definition\",\"why\":\"Need the end-of-test card to determine whether 326 h constitutes a physical failure or a test-termination criterion.\"}],\"candidates\":[{\"plan\":[{\"tool\":\"search_docs\",\"args\":{\"query\":\"regime boundary stage hours\",\"k\":5}},{\"tool\":\"search_docs\",\"args\":{\"query\":\"stage to hour mapping\",\"k\":5}},{\"tool\":\"search_docs\",\"args\":{\"query\":\"end of test failure definition\",\"k\":5}}],\"refuse\":false,\"why\":\"All three required cards (regime boundary, stage-to-hour, end-of-test) are retrievable; no numeric data query is needed since the question is about regime classification and failure definition, not a depth metric.\"}]}",
+  "model": "deepseek-chat",
+  "request_hash": "e876194fb156c895f0207686",
+  "created_at": "2026-11-30T15:28:43Z",
+  "usage": {
+    "prompt_tokens": 341,
+    "completion_tokens": 239,
+    "total_tokens": 580,
+    "prompt_tokens_details": {
+      "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 213
+  }
+}

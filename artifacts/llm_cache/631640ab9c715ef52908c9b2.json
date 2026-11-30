@@ -1,0 +1,16 @@
+{
+  "content": "{\"evidence_needs\":[{\"kind\":\"doc\",\"query\":\"wear volume pointwise subtraction stages field definition\",\"why\":\"Determine whether wear volume is defined as pointwise subtraction between stages or requires a different computation.\"}],\"candidates\":[{\"plan\":[{\"tool\":\"search_docs\",\"args\":{\"query\":\"wear volume pointwise subtraction stages field definition\",\"k\":5}}],\"refuse\":false,\"why\":\"The field-definition card should state how wear volume is derived and whether pointwise subtraction is valid.\"}]}",
+  "model": "deepseek-chat",
+  "request_hash": "631640ab9c715ef52908c9b2",
+  "created_at": "2026-11-30T15:31:13Z",
+  "usage": {
+    "prompt_tokens": 485,
+    "completion_tokens": 103,
+    "total_tokens": 588,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 229
+  }
+}

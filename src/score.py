@@ -28,8 +28,9 @@ def score_record(rec: dict, label: dict) -> dict:
         tol = label.get("tolerance") or 0.0
         value_ok = any(abs(n - label["expected_value"]) <= tol for n in rec.get("numbers", []))
     required = label.get("required_sources", [])
+    required_any = label.get("required_any", [])
     cited = rec.get("primary_citations", rec.get("citations", []))
-    sources_ok = all(s in cited for s in required)
+    sources_ok = all(s in cited for s in required) and (not required_any or any(s in cited for s in required_any))
     keywords_ok = all(k.lower() in answer for k in label.get("answer_keywords", []))
     evidence_complete = behavior_ok and value_ok and sources_ok and keywords_ok
     routing_ok = {c["tool"] for c in rec.get("plan", [])} == set(label.get("allowed_tools", []))
@@ -91,7 +92,7 @@ def summarize(rows: list[dict]) -> dict:
 def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--run", required=True)
-    ap.add_argument("--split", required=True, choices=["dev", "test", "pilot"])
+    ap.add_argument("--split", required=True, choices=["dev", "test", "pilot", "v2_dev", "v2_test"])
     ap.add_argument("--out", default=None)
     args = ap.parse_args()
 

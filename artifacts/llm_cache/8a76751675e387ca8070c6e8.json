@@ -1,12 +1,12 @@
 {
-  "content": "{\"evidence_needs\":[\"Field-definition card clarifying what 'oil volume' means for a debris sample (sampling volume vs. total oil volume)\",\"Sampling-volume card giving the oil volume per debris sample\"],\"candidates\":[{\"plan\":[{\"tool\":\"search_docs\",\"args\":{\"query\":\"debris sample oil volume sampling volume\",\"k\":5}},{\"tool\":\"search_docs\",\"args\":{\"query\":\"field definition sampling volume debris sample\",\"k\":5}}],\"why\":\"Volume/unit question requires both the field-definition card and the sampling-volume card; two searches target each evidence type.\"}]}",
+  "content": "{\"evidence_needs\":[\"Field-definition card clarifying what 'oil volume' means for a debris sample (sampling volume vs. system volume)\",\"Sampling-volume card giving the oil volume per debris sample (e.g., mL per sample)\",\"Any unit-conversion or sampling-protocol card if the volume is expressed in different units\"],\"candidates\":[{\"plan\":[{\"tool\":\"search_docs\",\"args\":{\"query\":\"debris sample oil volume sampling volume per sample\",\"k\":5}},{\"tool\":\"search_docs\",\"args\":{\"query\":\"field definition sampling volume units debris sample\",\"k\":5}}],\"why\":\"Volume/unit question requires the field-definition card and the sampling-volume card; two targeted searches should retrieve both.\"},{\"plan\":[{\"tool\":\"search_docs\",\"args\":{\"query\":\"sampling volume oil per debris sample mL\",\"k\":8}}],\"why\":\"Single broader search to locate the sampling-volume card; if the field-definition card is not returned, evidence_needs notes the missing definition card.\"}]}",
   "model": "deepseek-chat",
   "request_hash": "8a76751675e387ca8070c6e8",
-  "created_at": "2026-11-30T15:16:13Z",
+  "created_at": "2026-11-30T15:27:29Z",
   "usage": {
     "prompt_tokens": 299,
-    "completion_tokens": 125,
-    "total_tokens": 424,
+    "completion_tokens": 211,
+    "total_tokens": 510,
     "prompt_tokens_details": {
       "cached_tokens": 128
     },

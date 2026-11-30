@@ -1,0 +1,16 @@
+{
+  "content": "{\"evidence_needs\":[{\"kind\":\"doc\",\"query\":\"surface roughness vibration RMS association\",\"why\":\"The question asks for a reported association between two measured quantities; the evidence card describing roughness and vibration RMS relationship is needed.\"}],\"candidates\":[{\"plan\":[{\"tool\":\"search_docs\",\"args\":{\"query\":\"surface roughness vibration RMS association\",\"k\":5}}],\"refuse\":false,\"why\":\"A single document search should retrieve the card reporting the roughness–vibration RMS association.\"}]}",
+  "model": "deepseek-chat",
+  "request_hash": "de50ba3320b51b36d9df67ac",
+  "created_at": "2026-11-30T15:41:31Z",
+  "usage": {
+    "prompt_tokens": 600,
+    "completion_tokens": 100,
+    "total_tokens": 700,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 216
+  }
+}

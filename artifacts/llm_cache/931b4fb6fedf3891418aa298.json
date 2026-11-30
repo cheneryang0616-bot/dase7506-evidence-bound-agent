@@ -1,0 +1,16 @@
+{
+  "content": "{\"evidence_needs\":[{\"kind\":\"doc\",\"query\":\"debris concentration 0.11% particles per millilitre conversion\",\"why\":\"Need the field-definition card explaining how debris concentration percentage is defined and whether a particles/mL conversion factor exists.\"},{\"kind\":\"doc\",\"query\":\"debris concentration units particles per millilitre card\",\"why\":\"Need the volume/unit card giving the relationship between concentration percent and particle count per millilitre.\"}],\"candidates\":[{\"plan\":[{\"tool\":\"search_docs\",\"args\":{\"query\":\"debris concentration 0.11% particles per millilitre conversion\",\"k\":5}},{\"tool\":\"search_docs\",\"args\":{\"query\":\"debris concentration units particles per millilitre card\",\"k\":5}}],\"refuse\":false,\"why\":\"Retrieve the definition and unit-conversion cards to check whether 0.11% can be converted to particles/mL.\"}]}",
+  "model": "deepseek-chat",
+  "request_hash": "931b4fb6fedf3891418aa298",
+  "created_at": "2026-11-30T15:34:26Z",
+  "usage": {
+    "prompt_tokens": 606,
+    "completion_tokens": 189,
+    "total_tokens": 795,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 222
+  }
+}

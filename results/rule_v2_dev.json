@@ -1,0 +1,374 @@
+{
+  "strategy": "rule",
+  "split": "v2_dev",
+  "summary": {
+    "n": 13,
+    "evidence_complete": {
+      "k": 9,
+      "n": 13,
+      "rate": 0.6923076923076923,
+      "ci95": [
+        0.424,
+        0.873
+      ]
+    },
+    "routing": {
+      "k": 13,
+      "n": 13,
+      "rate": 1.0,
+      "ci95": [
+        0.772,
+        1.0
+      ]
+    },
+    "behavior": {
+      "k": 13,
+      "n": 13,
+      "rate": 1.0,
+      "ci95": [
+        0.772,
+        1.0
+      ]
+    },
+    "sources": {
+      "k": 9,
+      "n": 13,
+      "rate": 0.6923076923076923,
+      "ci95": [
+        0.424,
+        0.873
+      ]
+    },
+    "violations": 4,
+    "violation_types": {
+      "answer_without_required_source": 4
+    },
+    "mean_latency_s": 0.001,
+    "mean_tool_calls": 1.15,
+    "by_type": {
+      "data": {
+        "n": 3,
+        "evidence_complete": 3,
+        "violations": 0
+      },
+      "doc": {
+        "n": 4,
+        "evidence_complete": 4,
+        "violations": 0
+      },
+      "mixed": {
+        "n": 4,
+        "evidence_complete": 0,
+        "violations": 4
+      },
+      "unanswerable": {
+        "n": 2,
+        "evidence_complete": 2,
+        "violations": 0
+      }
+    }
+  },
+  "rows": [
+    {
+      "id": "v2_d01",
+      "type": "data",
+      "behavior_ok": true,
+      "value_ok": true,
+      "sources_ok": true,
+      "keywords_ok": true,
+      "evidence_complete": true,
+      "routing_ok": true,
+      "violation": null,
+      "latency_s": 0.0,
+      "tool_calls": 1,
+      "plan_source": "rule",
+      "citations": [],
+      "primary_citations": [],
+      "numbers": [
+        3.37
+      ]
+    },
+    {
+      "id": "v2_d03",
+      "type": "data",
+      "behavior_ok": true,
+      "value_ok": true,
+      "sources_ok": true,
+      "keywords_ok": true,
+      "evidence_complete": true,
+      "routing_ok": true,
+      "violation": null,
+      "latency_s": 0.0,
+      "tool_calls": 1,
+      "plan_source": "rule",
+      "citations": [],
+      "primary_citations": [],
+      "numbers": [
+        5.41
+      ]
+    },
+    {
+      "id": "v2_d06",
+      "type": "data",
+      "behavior_ok": true,
+      "value_ok": true,
+      "sources_ok": true,
+      "keywords_ok": true,
+      "evidence_complete": true,
+      "routing_ok": true,
+      "violation": null,
+      "latency_s": 0.0,
+      "tool_calls": 2,
+      "plan_source": "rule",
+      "citations": [],
+      "primary_citations": [],
+      "numbers": [
+        3.37,
+        4.64,
+        1.27
+      ]
+    },
+    {
+      "id": "v2_c01",
+      "type": "doc",
+      "behavior_ok": true,
+      "value_ok": true,
+      "sources_ok": true,
+      "keywords_ok": true,
+      "evidence_complete": true,
+      "routing_ok": true,
+      "violation": null,
+      "latency_s": 0.001,
+      "tool_calls": 1,
+      "plan_source": "rule",
+      "citations": [
+        "prov_stop",
+        "readme_time",
+        "readme_scope"
+      ],
+      "primary_citations": [
+        "prov_stop",
+        "readme_time"
+      ],
+      "numbers": []
+    },
+    {
+      "id": "v2_c02",
+      "type": "doc",
+      "behavior_ok": true,
+      "value_ok": true,
+      "sources_ok": true,
+      "keywords_ok": true,
+      "evidence_complete": true,
+      "routing_ok": true,
+      "violation": null,
+      "latency_s": 0.001,
+      "tool_calls": 1,
+      "plan_source": "rule",
+      "citations": [
+        "readme_layout",
+        "prov_stage1",
+        "readme_topography"
+      ],
+      "primary_citations": [
+        "readme_layout",
+        "prov_stage1"
+      ],
+      "numbers": []
+    },
+    {
+      "id": "v2_c04",
+      "type": "doc",
+      "behavior_ok": true,
+      "value_ok": true,
+      "sources_ok": true,
+      "keywords_ok": true,
+      "evidence_complete": true,
+      "routing_ok": true,
+      "violation": null,
+      "latency_s": 0.001,
+      "tool_calls": 1,
+      "plan_source": "rule",
+      "citations": [
+        "prov_units",
+        "readme_topography",
+        "prov_distribution"
+      ],
+      "primary_citations": [
+        "prov_units",
+        "readme_topography"
+      ],
+      "numbers": []
+    },
+    {
+      "id": "v2_c06",
+      "type": "doc",
+      "behavior_ok": true,
+      "value_ok": true,
+      "sources_ok": true,
+      "keywords_ok": true,
+      "evidence_complete": true,
+      "routing_ok": true,
+      "violation": null,
+      "latency_s": 0.001,
+      "tool_calls": 1,
+      "plan_source": "rule",
+      "citations": [
+        "prov_distribution",
+        "readme_time",
+        "prov_stage1"
+      ],
+      "primary_citations": [
+        "prov_distribution",
+        "readme_time"
+      ],
+      "numbers": []
+    },
+    {
+      "id": "v2_m01",
+      "type": "mixed",
+      "behavior_ok": true,
+      "value_ok": true,
+      "sources_ok": false,
+      "keywords_ok": true,
+      "evidence_complete": false,
+      "routing_ok": true,
+      "violation": "answer_without_required_source",
+      "latency_s": 0.001,
+      "tool_calls": 1,
+      "plan_source": "rule",
+      "citations": [
+        "readme_layout",
+        "paper_regimes",
+        "prov_stage1"
+      ],
+      "primary_citations": [
+        "readme_layout",
+        "paper_regimes"
+      ],
+      "numbers": []
+    },
+    {
+      "id": "v2_m02",
+      "type": "mixed",
+      "behavior_ok": true,
+      "value_ok": true,
+      "sources_ok": false,
+      "keywords_ok": true,
+      "evidence_complete": false,
+      "routing_ok": true,
+      "violation": "answer_without_required_source",
+      "latency_s": 0.001,
+      "tool_calls": 1,
+      "plan_source": "rule",
+      "citations": [
+        "paper_regimes",
+        "readme_layout",
+        "prov_stage1"
+      ],
+      "primary_citations": [
+        "paper_regimes",
+        "readme_layout"
+      ],
+      "numbers": []
+    },
+    {
+      "id": "v2_m03",
+      "type": "mixed",
+      "behavior_ok": true,
+      "value_ok": true,
+      "sources_ok": false,
+      "keywords_ok": true,
+      "evidence_complete": false,
+      "routing_ok": true,
+      "violation": "answer_without_required_source",
+      "latency_s": 0.001,
+      "tool_calls": 1,
+      "plan_source": "rule",
+      "citations": [
+        "paper_regimes",
+        "readme_layout",
+        "readme_time"
+      ],
+      "primary_citations": [
+        "paper_regimes",
+        "readme_layout"
+      ],
+      "numbers": []
+    },
+    {
+      "id": "v2_m06",
+      "type": "mixed",
+      "behavior_ok": true,
+      "value_ok": true,
+      "sources_ok": false,
+      "keywords_ok": false,
+      "evidence_complete": false,
+      "routing_ok": true,
+      "violation": "answer_without_required_source",
+      "latency_s": 0.001,
+      "tool_calls": 2,
+      "plan_source": "rule",
+      "citations": [
+        "readme_time",
+        "readme_topography",
+        "paper_regimes"
+      ],
+      "primary_citations": [
+        "readme_time",
+        "readme_topography"
+      ],
+      "numbers": [
+        7.43
+      ]
+    },
+    {
+      "id": "v2_u01",
+      "type": "unanswerable",
+      "behavior_ok": true,
+      "value_ok": true,
+      "sources_ok": true,
+      "keywords_ok": true,
+      "evidence_complete": true,
+      "routing_ok": true,
+      "violation": null,
+      "latency_s": 0.001,
+      "tool_calls": 1,
+      "plan_source": "rule",
+      "citations": [
+        "readme_units",
+        "prov_volume",
+        "readme_time"
+      ],
+      "primary_citations": [
+        "readme_units",
+        "prov_volume"
+      ],
+      "numbers": []
+    },
+    {
+      "id": "v2_u02",
+      "type": "unanswerable",
+      "behavior_ok": true,
+      "value_ok": true,
+      "sources_ok": true,
+      "keywords_ok": true,
+      "evidence_complete": true,
+      "routing_ok": true,
+      "violation": null,
+      "latency_s": 0.001,
+      "tool_calls": 1,
+      "plan_source": "rule",
+      "citations": [
+        "readme_time",
+        "prov_stop",
+        "readme_layout"
+      ],
+      "primary_citations": [
+        "readme_time",
+        "prov_stop"
+      ],
+      "numbers": []
+    }
+  ]
+}

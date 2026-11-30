@@ -1,0 +1,16 @@
+{
+  "content": "{\"evidence_needs\":[{\"kind\":\"doc\",\"query\":\"stage 15 test hour stage-to-hour mapping\",\"why\":\"Need the stage-to-hour card to know which hours correspond to the two stages being subtracted.\"},{\"kind\":\"doc\",\"query\":\"volume field definition wear volume card\",\"why\":\"Need the field-definition and volume cards to determine whether wear volume is a directly measured field or must be derived, and whether pointwise subtraction is valid.\"}],\"candidates\":[{\"plan\":[{\"tool\":\"search_docs\",\"args\":{\"query\":\"stage 15 test hour stage-to-hour mapping\",\"k\":5}},{\"tool\":\"search_docs\",\"args\":{\"query\":\"volume field definition wear volume card\",\"k\":5}}],\"refuse\":false,\"why\":\"Retrieve the stage-to-hour and volume/field-definition cards to check whether wear volume is a measured quantity and whether subtraction across stages is defined.\"}]}",
+  "model": "deepseek-chat",
+  "request_hash": "caa5c54528ead629b60c23d9",
+  "created_at": "2026-11-30T15:29:15Z",
+  "usage": {
+    "prompt_tokens": 388,
+    "completion_tokens": 184,
+    "total_tokens": 572,
+    "prompt_tokens_details": {
+      "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 260
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "content": "{\"evidence_needs\":[{\"kind\":\"doc\",\"query\":\"stage 15 regime boundary card\",\"why\":\"Need the regime-boundary card to determine which wear regime stage 15 belongs to.\"},{\"kind\":\"doc\",\"query\":\"stage 15 test hour mapping\",\"why\":\"Need the stage-to-hour card to place stage 15 in the test timeline and confirm regime assignment.\"}],\"candidates\":[{\"plan\":[{\"tool\":\"search_docs\",\"args\":{\"query\":\"stage 15 regime boundary card\",\"k\":5}},{\"tool\":\"search_docs\",\"args\":{\"query\":\"stage 15 test hour mapping\",\"k\":5}}],\"refuse\":false,\"why\":\"Both required cards are retrievable via distinct stage-15-specific queries.\"}]}",
+  "model": "deepseek-chat",
+  "request_hash": "d7c50519147bbbef59728021",
+  "created_at": "2026-11-30T15:30:00Z",
+  "usage": {
+    "prompt_tokens": 416,
+    "completion_tokens": 150,
+    "total_tokens": 566,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 160
+  }
+}

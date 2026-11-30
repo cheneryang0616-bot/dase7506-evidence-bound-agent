@@ -11,9 +11,9 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
 
 from src.answer import build
-from src.agents import direct, plan_verify, rule
+from src.agents import direct, plan_verify, plan_verify_plus, rule
 
-STRATEGIES = {"rule": rule, "direct": direct, "plan_verify": plan_verify}
+STRATEGIES = {"rule": rule, "direct": direct, "plan_verify": plan_verify, "plan_verify_plus": plan_verify_plus}
 
 
 def load_questions(split: str) -> list[dict]:
@@ -24,20 +24,30 @@ def load_questions(split: str) -> list[dict]:
 def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--strategy", required=True, choices=sorted(STRATEGIES))
-    ap.add_argument("--split", default="dev", choices=["pilot", "dev", "test"])
+    ap.add_argument("--split", default="dev", choices=["pilot", "dev", "test", "v2_dev", "v2_test"])
     ap.add_argument("--live", action="store_true", help="call the LLM instead of replaying the cache")
     ap.add_argument("--limit", type=int, default=None)
     ap.add_argument("--out", default=None)
+    ap.add_argument("--plans", default=None, help="reuse plan_result from a previous run (for C+)")
     args = ap.parse_args()
 
     questions = load_questions(args.split)
     if args.limit:
         questions = questions[: args.limit]
     strategy = STRATEGIES[args.strategy]
+    plan_map = {}
+    if args.plans:
+        prior = json.loads(Path(args.plans).read_text(encoding="utf-8"))["records"]
+        plan_map = {r["id"]: r.get("plan_result") for r in prior if r.get("plan_result")}
     records = []
     for q in questions:
         t0 = time.time()
-        plan = strategy.plan(q["question"], live=args.live) if args.strategy != "rule" else strategy.plan(q["question"])
+        if args.plans:
+            plan = dict(plan_map[q["id"]])
+            plan["evidence_check"] = True
+            plan["source"] = plan.get("source", "plan_verify") + "+evidence"
+        else:
+            plan = strategy.plan(q["question"], live=args.live) if args.strategy != "rule" else strategy.plan(q["question"])
         answer = build(q["question"], plan)
         records.append(
             {
@@ -45,6 +55,7 @@ def main() -> int:
                 "type": q["type"],
                 "strategy": args.strategy,
                 "plan": plan.get("plan", []),
+                "plan_result": plan,
                 "plan_source": plan.get("source"),
                 "refuse_flag": bool(plan.get("refuse")),
                 "missing": plan.get("missing", []),
@@ -56,6 +67,7 @@ def main() -> int:
                 "primary_citations": answer["primary_citations"],
                 "numbers": answer["numbers"],
                 "tool_errors": answer["tool_errors"],
+                "evidence_report": answer.get("evidence_report"),
                 "latency_s": round(time.time() - t0, 3),
             }
         )

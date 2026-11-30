@@ -1,0 +1,16 @@
+{
+  "content": "{\"evidence_needs\":[{\"kind\":\"doc\",\"query\":\"axial alignment between stages pointwise subtraction\",\"why\":\"Pointwise subtraction requires knowing whether profiles at two stages are axially aligned/registered.\"},{\"kind\":\"doc\",\"query\":\"wear volume field definition distribution-level comparison\",\"why\":\"Need the field-definition card explaining how wear volume is defined and whether it is a distribution-level quantity.\"}],\"candidates\":[{\"plan\":[{\"tool\":\"search_docs\",\"args\":{\"query\":\"axial alignment between stages pointwise subtraction\",\"k\":5}},{\"tool\":\"search_docs\",\"args\":{\"query\":\"wear volume field definition distribution-level comparison\",\"k\":5}}],\"refuse\":false,\"why\":\"Retrieve alignment and volume-definition cards to determine if pointwise subtraction is valid.\"}]}",
+  "model": "deepseek-chat",
+  "request_hash": "e3cccaad25a38f972d0d6079",
+  "created_at": "2026-11-30T15:31:59Z",
+  "usage": {
+    "prompt_tokens": 548,
+    "completion_tokens": 158,
+    "total_tokens": 706,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 164
+  }
+}

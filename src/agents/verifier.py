@@ -27,7 +27,7 @@ def _tool_names(plan: list[dict]) -> set[str]:
     return {c["tool"] for c in plan}
 
 
-def check(question: str, plan: list[dict], refuse: bool = False) -> list[str]:
+def check(question: str, plan: list[dict], refuse: bool = False, needs: list[dict] | None = None) -> list[str]:
     """Return a list of rule violations; empty means the plan is acceptable."""
     errors: list[str] = []
     names = _tool_names(plan)
@@ -64,6 +64,28 @@ def check(question: str, plan: list[dict], refuse: bool = False) -> list[str]:
     bad = [s for s in stages if s not in VALID_STAGES]
     if bad and numeric and not refuse:
         errors.append(f"R6 stage(s) {bad} are outside the frozen table")
+
+    # R1b: every structured evidence need must be covered by a matching call.
+    doc_queries = {
+        str(c["args"].get("query", "")).strip().lower()
+        for c in plan if c["tool"] == "search_docs"
+    }
+    doc_needs = [n for n in (needs or []) if n.get("kind") == "doc"]
+    if len(doc_queries) < len(doc_needs) and not refuse:
+        errors.append(f"R1b {len(doc_needs)} document needs but only {len(doc_queries)} distinct searches")
+    for need in needs or []:
+        if need.get("kind") == "data":
+            ok = any(
+                c["tool"] == "query_depth"
+                and c["args"].get("stage") == need.get("stage")
+                and c["args"].get("metric") == (need.get("metric") or "p99")
+                for c in plan
+            )
+            if not ok and not refuse:
+                errors.append(f"R1b data need not covered: stage {need.get('stage')} {need.get('metric')}")
+        else:
+            if "search_docs" not in names and not refuse:
+                errors.append(f"R1b document need not covered: {need.get('query')}")
 
     # R4: a plan may not use a general guide's number as a specimen-specific limit.
     if ("nsk" in q or "guide" in q) and numeric and "query_depth" in names and "search_docs" not in names:

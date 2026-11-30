@@ -1,0 +1,16 @@
+{
+  "content": "{\"plan\":[{\"tool\":\"search_docs\",\"args\":{\"query\":\"NSK damage diagnostic chart\",\"k\":5}}],\"refuse\":false,\"missing\":[]}",
+  "model": "deepseek-chat",
+  "request_hash": "40dc2f3f1082a224b2f54853",
+  "created_at": "2026-11-30T15:34:52Z",
+  "usage": {
+    "prompt_tokens": 262,
+    "completion_tokens": 34,
+    "total_tokens": 296,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 262
+  }
+}

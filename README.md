@@ -1,6 +1,6 @@
 # Evidence-Bound Tool Use for Wear-Degradation Data
 
-**DASE7506 final project (individual).** Status: implementation and frozen test run complete; the IEEE report is being written. The repository runs offline with no API key and no third-party packages.
+**DASE7506 final project (individual).** Status: v2 benchmark and four strategies implemented; v2 test run complete. The repository runs offline with no API key and no third-party packages. The 30-question v1 benchmark is archived at tag `v0.1-course`.
 
 Repository: **https://github.com/cheneryang0616-bot/dase7506-evidence-bound-agent**
 
@@ -10,17 +10,20 @@ When a question needs both a data reading and a document basis, LLM agents often
 
 The agent is deliberately narrow: an LLM proposes a **tool plan**; a deterministic template writes the answer from tool results. This separates routing quality from answer-generation quality and keeps the main results reproducible.
 
-## Results (30-question frozen test split)
+## Results (v2: 47-question test split)
 
 | Strategy | Evidence-complete | 95% CI | Routing | Violations | Refusal correct | Mean calls |
 |---|---|---|---|---|---|---|
-| A rule | 22/30 (73.3%) | [0.56, 0.86] | 29/30 | 7 | 5/6 | 1.3 |
-| B direct LLM | 17/30 (56.7%) | [0.39, 0.73] | 23/30 | 11 | 1/6 | 1.5 |
-| C plan+verify | 21/30 (70.0%) | [0.52, 0.83] | 25/30 | 7 | 5/6 | 2.0 |
+| A rule | 35/47 (74.5%) | [0.60, 0.85] | 40/47 | 7 | 6/10 | 1.4 |
+| B direct LLM | 30/47 (63.8%) | [0.49, 0.76] | 35/47 | 11 | 0/10 | 1.5 |
+| C plan+verify | 39/47 (83.0%) | [0.70, 0.91] | 41/47 | 6 | 6/10 | 1.6 |
+| C+ plan+verify+evidence check | 39/47 (83.0%) | [0.70, 0.91] | 41/47 | 6 | 6/10 | 1.6 |
 
-Paired McNemar: A vs C p = 1.00 (2 vs 1 discordant); B vs C p = 0.22 (1 vs 5). **Plan+verify clearly improves refusal behaviour over direct LLM selection (5/6 vs 1/6) but does not beat the rule baseline on evidence completeness.** The remaining failures concentrate on questions that need two documents (a regime boundary and the stage-to-hour table), i.e. the bottleneck is post-retrieval evidence composition, not tool routing. Full failure tables are in `results/summary.md`.
+Paired McNemar: A vs C+ p = 0.289 (2 vs 6 discordant); B vs C+ p = 0.004 (0 vs 9). Plan+verify is **19 points above direct LLM selection** and **8.5 points above the rule baseline**, but the latter is not significant at n=47. The post-retrieval check (C+) added no evidence on this split: its coverage test accepted C's retrieved cards, so C and C+ are identical here. That is reported as a finding, not hidden.
 
-Live generation used `deepseek-chat` at about 0.90 s/question (B) and 1.86 s/question (C); offline replay is under 0.01 s. Latency is not part of the main claim.
+The remaining failures are retrieval/composition failures: inspection-count wording (29 vs 30), a guide-scope question where the stage number dominates the query, and 95 h/245 h bracket questions that need the boundary card plus the release table. Full failure tables are in `results/summary_v2.md`.
+
+Live generation used `deepseek-chat` at about 0.86 s/question (B) and 1.4 s/question (C/C+); offline replay is under 0.01 s.
 
 ## What is in the repository
 
@@ -29,19 +32,20 @@ Live generation used `deepseek-chat` at about 0.90 s/question (B) and 1.86 s/que
 | `data/derived/stage_metrics.csv` | Five inspection stages × depth metrics, transcribed from the dissertation's `A_report.md` |
 | `data/derived/stage_time.csv` | Stage → test hour (20, 80, 190, 250, 326 h) |
 | `data/corpus/cards.jsonl` | 24 evidence cards from 5 documents plus a project note, each with `doc`, `section`, `page`, `scope`, `source_url` |
-| `data/questions/dev.jsonl` | 10 development questions with labels |
-| `data/questions/test.jsonl` | 30 frozen test questions (7 data / 10 document / 7 mixed / 6 unanswerable) |
+| `data/questions/v2_dev.jsonl` | 13 development questions with labels |
+| `data/questions/v2_test.jsonl` | 47 test questions (12 data / 11 document / 14 mixed / 10 unanswerable) |
 | `src/tools/depth.py` | `query_depth(stage, metric)`; rejects unsupported stages/metrics |
 | `src/tools/docs.py` | `search_docs(query, k)`; pure-Python BM25 with light stemming |
 | `src/agents/rule.py` | A: keyword router |
 | `src/agents/direct.py` | B: one LLM call for a tool plan |
-| `src/agents/plan_verify.py` | C: evidence needs + up to two candidate plans + deterministic verifier |
+| `src/agents/plan_verify.py` | C: structured evidence needs + up to two candidate plans + verifier |
+| `src/agents/evidence.py` | Post-retrieval coverage, targeted repair and per-need card selection |
 | `src/agents/verifier.py` | R1–R6 plan checks |
 | `src/answer.py` | Executes a plan and builds an extractive, citation-bearing answer |
 | `src/score.py` | Deterministic scoring: behaviour, value, required sources, keywords, routing, violations |
 | `artifacts/llm_cache/` | Cached plans for every LLM call; this is what makes replay exact |
 | `runs/` | Per-question logs for dev and test |
-| `results/` | Summary tables, paired tests and failure lists |
+| `results/` | v1 and v2 summary tables, paired tests and failure lists |
 
 ## Quick start (offline)
 
@@ -53,7 +57,7 @@ python scripts/smoke_test.py     # tool checks
 bash scripts/reproduce.sh        # main table from cached plans
 ```
 
-`scripts/reproduce.sh` runs A, B and C on the frozen test split, re-scores them, rebuilds `results/summary.md`, and ends with `OK: reproduced counts match expected_results.json`. It needs no API key and no network.
+`scripts/reproduce.sh` runs A, B, C and C+ on the v2 test split, re-scores them, rebuilds `results/summary_v2.md`, and ends with `OK: reproduced v2 counts match expected_results_v2.json`. It needs no API key and no network.
 
 ## LLM mode (development only)
 
@@ -80,9 +84,9 @@ Live calls write a cache entry keyed by the SHA-256 of the provider, endpoint an
 
 ## Next
 
-1. IEEE two-column report (8 pages, main text) with this repository linked in the abstract.
-2. One figure: evidence-complete by question type, plus a failure taxonomy.
-3. Optional follow-up (not evaluated here): a post-retrieval evidence check that verifies each evidence need is actually covered by a retrieved card, rather than only checking the plan.
+1. A stricter coverage test for C+: the current acceptance rule is too lenient, so the repair loop never fires. The next version should require a distinctive-term match, not just a token overlap.
+2. A genuinely held-out v3 test after that change; v2_test has now been used for diagnosis and is treated as validation.
+3. IEEE two-column report (8 pages) with this repository linked in the abstract, plus a figure by question type.
 
 ## Licence and disclosure
 

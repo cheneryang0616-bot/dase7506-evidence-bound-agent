@@ -1,0 +1,16 @@
+{
+  "content": "{\"evidence_needs\":[{\"kind\":\"data\",\"stage\":2,\"metric\":\"profile_top10\",\"why\":\"axial alignment/profile data at stage 2 needed to check pointwise correspondence with stage 22\"},{\"kind\":\"data\",\"stage\":22,\"metric\":\"profile_top10\",\"why\":\"axial alignment/profile data at stage 22 needed to check pointwise correspondence with stage 2\"},{\"kind\":\"doc\",\"query\":\"axial alignment between stages wear volume\",\"why\":\"field-definition card describing whether axial alignment across stages is supported for volume computation\"}],\"candidates\":[{\"plan\":[{\"tool\":\"query_depth\",\"args\":{\"stage\":2,\"metric\":\"profile_top10\"}},{\"tool\":\"query_depth\",\"args\":{\"stage\":22,\"metric\":\"profile_top10\"}},{\"tool\":\"search_docs\",\"args\":{\"query\":\"axial alignment between stages wear volume\",\"k\":5}}],\"refuse\":false,\"why\":\"Retrieves profile data at both stages plus the alignment/volume definition card to determine if axially aligned wear volume is computable.\"}]}",
+  "model": "deepseek-chat",
+  "request_hash": "9b0b21528626f4a6372d8944",
+  "created_at": "2026-11-30T15:42:08Z",
+  "usage": {
+    "prompt_tokens": 607,
+    "completion_tokens": 213,
+    "total_tokens": 820,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 223
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "content": "{\"evidence_needs\":[{\"kind\":\"data\",\"stage\":22,\"metric\":\"p99\",\"why\":\"Confirm the stage 22 p99 value and its units before comparing to a guide threshold\"},{\"kind\":\"doc\",\"query\":\"NSK guide threshold applicability stage 22\",\"why\":\"Determine whether the NSK guide threshold is defined for direct comparison with p99 at stage 22\"}],\"candidates\":[{\"plan\":[{\"tool\":\"query_depth\",\"args\":{\"stage\":22,\"metric\":\"p99\"}},{\"tool\":\"search_docs\",\"args\":{\"query\":\"NSK guide threshold applicability stage 22\",\"k\":5}}],\"refuse\":false,\"why\":\"Retrieve the stage 22 p99 datum and the card governing NSK guide threshold applicability\"}]}",
+  "model": "deepseek-chat",
+  "request_hash": "32e2204565ad097fd4b6edb0",
+  "created_at": "2026-11-30T15:41:49Z",
+  "usage": {
+    "prompt_tokens": 615,
+    "completion_tokens": 155,
+    "total_tokens": 770,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 231
+  }
+}

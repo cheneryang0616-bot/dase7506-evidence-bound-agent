@@ -1,6 +1,7 @@
 """Execute a plan and build an extractive, citation-bearing answer."""
 from __future__ import annotations
 
+from .agents import evidence
 from .tools import ToolError, query_depth, search_docs
 
 
@@ -30,7 +31,13 @@ def _quote(text: str, limit: int = 420) -> str:
 def build(question: str, plan_result: dict) -> dict:
     executed = execute(plan_result.get("plan", []))
     data, docs, errors = executed["data"], executed["docs"], executed["errors"]
+    needs = plan_result.get("evidence_needs") or []
+    evidence_report = None
+    if plan_result.get("evidence_check") and needs:
+        docs, data, evidence_report = evidence.repair(needs, docs, data)
     missing = list(plan_result.get("missing", [])) + errors
+    if evidence_report and evidence_report.get("gaps"):
+        missing.extend(f"no evidence for: {g}" for g in evidence_report["gaps"])
     refuse = bool(plan_result.get("refuse")) or not (data or docs)
 
     data_lines = []
@@ -53,7 +60,7 @@ def build(question: str, plan_result: dict) -> dict:
         for d in docs[:8]
     ]
 
-    top_docs = docs[:2]
+    top_docs = evidence.select_docs(needs, docs) if needs else docs[:2]
     if data and top_docs:
         conclusion = " ".join(data_lines) + " Documentation: " + " ".join(
             f"{d['doc']} §{d['section']} p.{d['page']}: {_quote(d['text'], 220)}" for d in top_docs
@@ -87,4 +94,5 @@ def build(question: str, plan_result: dict) -> dict:
         "numbers": numbers,
         "tool_errors": errors,
         "missing": missing,
+        "evidence_report": evidence_report,
     }

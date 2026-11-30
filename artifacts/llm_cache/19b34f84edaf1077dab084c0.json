@@ -1,16 +1,16 @@
 {
-  "content": "{\"plan\":[{\"tool\":\"search_docs\",\"args\":{\"query\":\"stage 30 326 h regime physical failure\",\"k\":5}}],\"refuse\":false,\"missing\":[]}",
+  "content": "{\"plan\":[{\"tool\":\"search_docs\",\"args\":{\"query\":\"stage 30 regime 326 h physical failure\",\"k\":5}}],\"refuse\":false,\"missing\":[]}",
   "model": "deepseek-chat",
   "request_hash": "19b34f84edaf1077dab084c0",
-  "created_at": "2026-11-30T15:13:59Z",
+  "created_at": "2026-11-30T15:35:02Z",
   "usage": {
     "prompt_tokens": 276,
     "completion_tokens": 38,
     "total_tokens": 314,
     "prompt_tokens_details": {
-      "cached_tokens": 0
+      "cached_tokens": 128
     },
-    "prompt_cache_hit_tokens": 0,
-    "prompt_cache_miss_tokens": 276
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 148
   }
 }

@@ -1,0 +1,16 @@
+{
+  "content": "{\"evidence_needs\":[{\"kind\":\"doc\",\"query\":\"field definition debris sample oil volume\",\"why\":\"Need the field-definition card to establish what a debris sample represents and its associated oil volume.\"},{\"kind\":\"doc\",\"query\":\"volume card oil volume per sample\",\"why\":\"Need the volume card to get the documented oil volume corresponding to one debris sample.\"}],\"candidates\":[{\"plan\":[{\"tool\":\"search_docs\",\"args\":{\"query\":\"field definition debris sample oil volume\",\"k\":5}},{\"tool\":\"search_docs\",\"args\":{\"query\":\"volume card oil volume per sample\",\"k\":5}}],\"refuse\":false,\"why\":\"Volume/unit question requires field-definition and volume cards; retrieve both to answer.\"}]}",
+  "model": "deepseek-chat",
+  "request_hash": "6c0825408a3f7aad2752d31c",
+  "created_at": "2026-11-30T15:28:38Z",
+  "usage": {
+    "prompt_tokens": 326,
+    "completion_tokens": 151,
+    "total_tokens": 477,
+    "prompt_tokens_details": {
+      "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 198
+  }
+}

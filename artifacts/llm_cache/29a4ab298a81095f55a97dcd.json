@@ -1,0 +1,16 @@
+{
+  "content": "{\"plan\":[{\"tool\":\"search_docs\",\"args\":{\"query\":\"wear regime stage 8\",\"k\":5}}],\"refuse\":false,\"missing\":[]}",
+  "model": "deepseek-chat",
+  "request_hash": "29a4ab298a81095f55a97dcd",
+  "created_at": "2026-11-30T15:32:52Z",
+  "usage": {
+    "prompt_tokens": 262,
+    "completion_tokens": 34,
+    "total_tokens": 296,
+    "prompt_tokens_details": {
+      "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 134
+  }
+}

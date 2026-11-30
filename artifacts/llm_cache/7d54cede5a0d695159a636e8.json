@@ -1,12 +1,12 @@
 {
-  "content": "{\"evidence_needs\":[\"Regime boundaries defining which regime covers the hour range containing 326 h\",\"Stage-to-hour table mapping stage 30 to 326 h\",\"End-of-test card indicating whether 326 h corresponds to physical failure\"],\"candidates\":[{\"plan\":[{\"tool\":\"search_docs\",\"args\":{\"query\":\"regime boundaries hour ranges wear regimes\",\"k\":5}},{\"tool\":\"search_docs\",\"args\":{\"query\":\"stage to hour table stage 30 326 h\",\"k\":5}},{\"tool\":\"search_docs\",\"args\":{\"query\":\"end of test physical failure 326 h\",\"k\":5}}],\"why\":\"Regime question requires one search for regime boundaries and one for the stage-to-hour table; failure question additionally requires the end-of-test card.\"},{\"plan\":[{\"tool\":\"search_docs\",\"args\":{\"query\":\"regime boundaries and stage-to-hour table\",\"k\":8}},{\"tool\":\"search_docs\",\"args\":{\"query\":\"end-of-test physical failure definition\",\"k\":5}}],\"why\":\"Combined search for regime boundaries plus stage-to-hour mapping, and a separate search for the end-of-test failure card; covers all three evidence types if cards are retrieved.\"}]}",
+  "content": "{\"evidence_needs\":[\"Regime boundaries (stage-to-regime mapping) from documentation\",\"Stage-to-hour table to confirm stage 30 corresponds to 326 h\",\"End-of-test / physical failure card to determine whether 326 h was a physical failure\"],\"candidates\":[{\"plan\":[{\"tool\":\"search_docs\",\"args\":{\"query\":\"regime boundaries stage regime mapping\",\"k\":5}},{\"tool\":\"search_docs\",\"args\":{\"query\":\"stage to hour table stage 30 326 h\",\"k\":5}},{\"tool\":\"search_docs\",\"args\":{\"query\":\"end of test physical failure definition\",\"k\":5}}],\"why\":\"Regime question requires one search for regime boundaries and one for the stage-to-hour table; failure question additionally requires the end-of-test card.\"},{\"plan\":[{\"tool\":\"search_docs\",\"args\":{\"query\":\"regime boundaries and stage-to-hour table\",\"k\":8}},{\"tool\":\"search_docs\",\"args\":{\"query\":\"physical failure end-of-test card\",\"k\":5}}],\"why\":\"Combined search covers regime boundaries plus stage-to-hour mapping, and a separate search covers the end-of-test failure card; if the stage-to-hour table is not retrieved, the missing evidence is noted.\"}]}",
   "model": "deepseek-chat",
   "request_hash": "7d54cede5a0d695159a636e8",
-  "created_at": "2026-11-30T15:15:03Z",
+  "created_at": "2026-11-30T15:27:34Z",
   "usage": {
     "prompt_tokens": 314,
-    "completion_tokens": 247,
-    "total_tokens": 561,
+    "completion_tokens": 254,
+    "total_tokens": 568,
     "prompt_tokens_details": {
       "cached_tokens": 128
     },

@@ -1,0 +1,240 @@
+{
+  "rule": {
+    "n": 47,
+    "evidence_complete": 35,
+    "rate": 0.7447,
+    "ci95": [
+      0.605,
+      0.847
+    ],
+    "routing": 40,
+    "violations": 7,
+    "violation_types": {
+      "answer_without_required_source": 7
+    },
+    "refusal_correct": 6,
+    "refusal_n": 10,
+    "mean_tool_calls": 1.4,
+    "by_type": {
+      "data": {
+        "n": 12,
+        "evidence_complete": 12,
+        "violations": 0
+      },
+      "doc": {
+        "n": 11,
+        "evidence_complete": 9,
+        "violations": 1
+      },
+      "mixed": {
+        "n": 14,
+        "evidence_complete": 8,
+        "violations": 6
+      },
+      "unanswerable": {
+        "n": 10,
+        "evidence_complete": 6,
+        "violations": 0
+      }
+    }
+  },
+  "direct": {
+    "n": 47,
+    "evidence_complete": 30,
+    "rate": 0.6383,
+    "ci95": [
+      0.495,
+      0.76
+    ],
+    "routing": 35,
+    "violations": 11,
+    "violation_types": {
+      "answer_without_required_source": 6,
+      "answered_unanswerable": 5
+    },
+    "refusal_correct": 0,
+    "refusal_n": 10,
+    "mean_tool_calls": 1.49,
+    "by_type": {
+      "data": {
+        "n": 12,
+        "evidence_complete": 12,
+        "violations": 0
+      },
+      "doc": {
+        "n": 11,
+        "evidence_complete": 10,
+        "violations": 1
+      },
+      "mixed": {
+        "n": 14,
+        "evidence_complete": 8,
+        "violations": 3
+      },
+      "unanswerable": {
+        "n": 10,
+        "evidence_complete": 0,
+        "violations": 7
+      }
+    }
+  },
+  "plan_verify": {
+    "n": 47,
+    "evidence_complete": 39,
+    "rate": 0.8298,
+    "ci95": [
+      0.699,
+      0.911
+    ],
+    "routing": 41,
+    "violations": 6,
+    "violation_types": {
+      "answer_without_required_source": 6
+    },
+    "refusal_correct": 6,
+    "refusal_n": 10,
+    "mean_tool_calls": 1.55,
+    "by_type": {
+      "data": {
+        "n": 12,
+        "evidence_complete": 12,
+        "violations": 0
+      },
+      "doc": {
+        "n": 11,
+        "evidence_complete": 10,
+        "violations": 1
+      },
+      "mixed": {
+        "n": 14,
+        "evidence_complete": 11,
+        "violations": 3
+      },
+      "unanswerable": {
+        "n": 10,
+        "evidence_complete": 6,
+        "violations": 2
+      }
+    }
+  },
+  "plan_verify_plus": {
+    "n": 47,
+    "evidence_complete": 39,
+    "rate": 0.8298,
+    "ci95": [
+      0.699,
+      0.911
+    ],
+    "routing": 41,
+    "violations": 6,
+    "violation_types": {
+      "answer_without_required_source": 6
+    },
+    "refusal_correct": 6,
+    "refusal_n": 10,
+    "mean_tool_calls": 1.55,
+    "by_type": {
+      "data": {
+        "n": 12,
+        "evidence_complete": 12,
+        "violations": 0
+      },
+      "doc": {
+        "n": 11,
+        "evidence_complete": 10,
+        "violations": 1
+      },
+      "mixed": {
+        "n": 14,
+        "evidence_complete": 11,
+        "violations": 3
+      },
+      "unanswerable": {
+        "n": 10,
+        "evidence_complete": 6,
+        "violations": 2
+      }
+    }
+  },
+  "paired": {
+    "rule_vs_plan_verify_plus": {
+      "both": 33,
+      "first_only": 2,
+      "second_only": 6,
+      "p": 0.2891
+    },
+    "direct_vs_plan_verify_plus": {
+      "both": 30,
+      "first_only": 0,
+      "second_only": 9,
+      "p": 0.0039
+    },
+    "plan_verify_vs_plan_verify_plus": {
+      "both": 39,
+      "first_only": 0,
+      "second_only": 0,
+      "p": 1.0
+    },
+    "rule_vs_plan_verify": {
+      "both": 33,
+      "first_only": 2,
+      "second_only": 6,
+      "p": 0.2891
+    }
+  },
+  "failures": {
+    "rule": [
+      "v2_c03",
+      "v2_c15",
+      "v2_m08",
+      "v2_m09",
+      "v2_m10",
+      "v2_m11",
+      "v2_m12",
+      "v2_m14",
+      "v2_u03",
+      "v2_u04",
+      "v2_u05",
+      "v2_u10"
+    ],
+    "direct": [
+      "v2_c03",
+      "v2_m10",
+      "v2_m11",
+      "v2_m12",
+      "v2_m14",
+      "v2_m15",
+      "v2_m16",
+      "v2_u03",
+      "v2_u04",
+      "v2_u05",
+      "v2_u06",
+      "v2_u07",
+      "v2_u08",
+      "v2_u09",
+      "v2_u10",
+      "v2_u11",
+      "v2_u12"
+    ],
+    "plan_verify": [
+      "v2_c03",
+      "v2_m10",
+      "v2_m11",
+      "v2_m12",
+      "v2_u04",
+      "v2_u06",
+      "v2_u10",
+      "v2_u12"
+    ],
+    "plan_verify_plus": [
+      "v2_c03",
+      "v2_m10",
+      "v2_m11",
+      "v2_m12",
+      "v2_u04",
+      "v2_u06",
+      "v2_u10",
+      "v2_u12"
+    ]
+  }
+}

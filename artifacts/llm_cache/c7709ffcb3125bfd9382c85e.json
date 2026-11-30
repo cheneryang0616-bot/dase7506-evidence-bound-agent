@@ -1,0 +1,16 @@
+{
+  "content": "{\"evidence_needs\":[{\"kind\":\"doc\",\"query\":\"specimen dataset coverage\",\"why\":\"Identify which specimen(s) the wear-degradation dataset covers.\"}],\"candidates\":[{\"plan\":[{\"tool\":\"search_docs\",\"args\":{\"query\":\"specimen dataset coverage\",\"k\":5}}],\"refuse\":false,\"why\":\"A document card describing dataset scope should name the specimen.\"}]}",
+  "model": "deepseek-chat",
+  "request_hash": "c7709ffcb3125bfd9382c85e",
+  "created_at": "2026-11-30T15:41:40Z",
+  "usage": {
+    "prompt_tokens": 596,
+    "completion_tokens": 81,
+    "total_tokens": 677,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 212
+  }
+}

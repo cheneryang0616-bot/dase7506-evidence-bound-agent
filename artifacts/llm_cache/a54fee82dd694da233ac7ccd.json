@@ -1,0 +1,16 @@
+{
+  "content": "{\"plan\":[{\"tool\":\"search_docs\",\"args\":{\"query\":\"topography inspections 29 instead of 30\",\"k\":5}}],\"refuse\":false,\"missing\":[]}",
+  "model": "deepseek-chat",
+  "request_hash": "a54fee82dd694da233ac7ccd",
+  "created_at": "2026-11-30T15:34:45Z",
+  "usage": {
+    "prompt_tokens": 264,
+    "completion_tokens": 38,
+    "total_tokens": 302,
+    "prompt_tokens_details": {
+      "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 136
+  }
+}

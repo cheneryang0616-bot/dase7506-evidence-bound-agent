@@ -1,0 +1,16 @@
+{
+  "content": "{\"evidence_needs\":[{\"kind\":\"doc\",\"query\":\"NSK guide universal replacement threshold\",\"why\":\"The question asks whether the NSK guide specifies a universal replacement threshold; need the card covering the NSK guide's threshold guidance.\"}],\"candidates\":[{\"plan\":[{\"tool\":\"search_docs\",\"args\":{\"query\":\"NSK guide universal replacement threshold\",\"k\":5}}],\"refuse\":false,\"why\":\"Retrieve the NSK guide card to check whether it states a universal replacement threshold or a conditional one.\"}]}",
+  "model": "deepseek-chat",
+  "request_hash": "4b72dcf55fc650c6d3248443",
+  "created_at": "2026-11-30T15:41:34Z",
+  "usage": {
+    "prompt_tokens": 600,
+    "completion_tokens": 108,
+    "total_tokens": 708,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 216
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "content": "{\"evidence_needs\":[{\"kind\":\"doc\",\"query\":\"wear regime boundaries 95 245\",\"why\":\"Defines the three wear regimes and their transition times.\"}],\"candidates\":[{\"plan\":[{\"tool\":\"search_docs\",\"args\":{\"query\":\"wear regime boundaries 95 245\",\"k\":5}}],\"refuse\":false,\"why\":\"Regime-boundary card gives the three regimes and transition times.\"}]}",
+  "model": "deepseek-chat",
+  "request_hash": "a37732667cbc6de01e06e9e2",
+  "created_at": "2026-11-30T15:41:30Z",
+  "usage": {
+    "prompt_tokens": 600,
+    "completion_tokens": 87,
+    "total_tokens": 687,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 216
+  }
+}

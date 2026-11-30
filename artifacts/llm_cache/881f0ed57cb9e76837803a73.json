@@ -1,0 +1,16 @@
+{
+  "content": "{\"evidence_needs\":[{\"kind\":\"doc\",\"query\":\"wear regime boundaries 95 245\",\"why\":\"Need the regime boundary thresholds to classify stage 30's wear level.\"},{\"kind\":\"doc\",\"query\":\"stage 30 test hour 326 h\",\"why\":\"Need the stage-to-hour mapping to confirm stage 30 corresponds to 326 h.\"},{\"kind\":\"doc\",\"query\":\"326 h end of test failure\",\"why\":\"Need the end-of-test card to determine whether 326 h was a physical failure.\"}],\"candidates\":[{\"plan\":[{\"tool\":\"search_docs\",\"args\":{\"query\":\"wear regime boundaries 95 245\",\"k\":5}},{\"tool\":\"search_docs\",\"args\":{\"query\":\"stage 30 test hour 326 h\",\"k\":5}},{\"tool\":\"search_docs\",\"args\":{\"query\":\"326 h end of test failure\",\"k\":5}}],\"refuse\":false,\"why\":\"Three document needs cover regime classification, stage-to-hour confirmation, and end-of-test failure status.\"}]}",
+  "model": "deepseek-chat",
+  "request_hash": "881f0ed57cb9e76837803a73",
+  "created_at": "2026-11-30T15:32:05Z",
+  "usage": {
+    "prompt_tokens": 558,
+    "completion_tokens": 210,
+    "total_tokens": 768,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 174
+  }
+}

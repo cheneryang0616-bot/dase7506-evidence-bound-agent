@@ -1,14 +1,16 @@
 #!/usr/bin/env bash
-# Offline reproduction: no API key, no network, no pip install.
+# Offline reproduction of the v2 benchmark: no API key, no network, no pip install.
 set -euo pipefail
 cd "$(dirname "$0")/.."
 
-python3 -m src.run --strategy rule --split test --out runs/rule_test.json
-python3 -m src.run --strategy direct --split test --out runs/direct_test.json
-python3 -m src.run --strategy plan_verify --split test --out runs/plan_verify_test.json
+python3 -m src.run --strategy rule --split v2_test --out runs/rule_v2_test.json
+python3 -m src.run --strategy direct --split v2_test --out runs/direct_v2_test.json
+python3 -m src.run --strategy plan_verify --split v2_test --out runs/plan_verify_v2_test.json
+# C+ reuses C's exact plans; only the evidence check is added.
+python3 -m src.run --strategy plan_verify_plus --split v2_test --plans runs/plan_verify_v2_test.json --out runs/plan_verify_plus_v2_test.json
 
-python3 -m src.score --run runs/rule_test.json --split test
-python3 -m src.score --run runs/direct_test.json --split test
-python3 -m src.score --run runs/plan_verify_test.json --split test
-python3 scripts/compare.py
-python3 scripts/check_results.py
+for s in rule direct plan_verify plan_verify_plus; do
+  python3 -m src.score --run "runs/${s}_v2_test.json" --split v2_test
+done
+python3 scripts/compare_v2.py
+python3 scripts/check_results_v2.py

@@ -1,0 +1,16 @@
+{
+  "content": "{\"evidence_needs\":[{\"kind\":\"doc\",\"query\":\"dataset citation licence\",\"why\":\"Need the card stating how to cite the dataset and its stated licence.\"}],\"candidates\":[{\"plan\":[{\"tool\":\"search_docs\",\"args\":{\"query\":\"dataset citation licence\",\"k\":5}}],\"refuse\":false,\"why\":\"Documentation question; a single docs search should surface the citation/licence card.\"}]}",
+  "model": "deepseek-chat",
+  "request_hash": "716275ad46957ef15b359bb4",
+  "created_at": "2026-11-30T15:41:39Z",
+  "usage": {
+    "prompt_tokens": 602,
+    "completion_tokens": 85,
+    "total_tokens": 687,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 218
+  }
+}

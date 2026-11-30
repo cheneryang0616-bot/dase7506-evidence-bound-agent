@@ -1,0 +1,16 @@
+{
+  "content": "{\"evidence_needs\":[{\"kind\":\"doc\",\"query\":\"debris concentration 0.11% particles per millilitre conversion\",\"why\":\"Need the field-definition card explaining how debris concentration units are defined and whether a particles/mL conversion is supported.\"},{\"kind\":\"doc\",\"query\":\"debris concentration volume card 0.11%\",\"why\":\"Need the volume/debris card to check whether particle count or fluid volume data exists to convert percent to particles per millilitre.\"}],\"candidates\":[{\"plan\":[{\"tool\":\"search_docs\",\"args\":{\"query\":\"debris concentration 0.11% particles per millilitre conversion\",\"k\":5}},{\"tool\":\"search_docs\",\"args\":{\"query\":\"debris concentration volume card 0.11%\",\"k\":5}}],\"refuse\":true,\"why\":\"The dataset reports debris concentration as a percentage; converting to particles per millilitre requires particle size/count and fluid volume definitions that are not stated, so the conversion cannot be supported without the field-definition and volume cards.\"}]}",
+  "model": "deepseek-chat",
+  "request_hash": "47983d1814b903d5a43f0302",
+  "created_at": "2026-11-30T15:33:32Z",
+  "usage": {
+    "prompt_tokens": 551,
+    "completion_tokens": 217,
+    "total_tokens": 768,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 167
+  }
+}

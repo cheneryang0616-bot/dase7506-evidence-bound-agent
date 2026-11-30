@@ -1,0 +1,16 @@
+{
+  "content": "{\"evidence_needs\":[{\"kind\":\"data\",\"stage\":22,\"metric\":\"p99\"},{\"kind\":\"data\",\"stage\":22,\"metric\":\"worn_frac\"},{\"kind\":\"doc\",\"query\":\"stage 22 test hour\",\"why\":\"Need the stage-to-hour mapping to convert stage 22 into test hours.\"},{\"kind\":\"doc\",\"query\":\"end of test 326 h remaining life definition\",\"why\":\"Need the end-of-test card to know the total test duration and how remaining life is defined.\"}],\"candidates\":[{\"plan\":[{\"tool\":\"query_depth\",\"args\":{\"stage\":22,\"metric\":\"p99\"}},{\"tool\":\"query_depth\",\"args\":{\"stage\":22,\"metric\":\"worn_frac\"}},{\"tool\":\"search_docs\",\"args\":{\"query\":\"stage 22 test hour\",\"k\":5}},{\"tool\":\"search_docs\",\"args\":{\"query\":\"end of test 326 h remaining life definition\",\"k\":5}}],\"refuse\":false,\"why\":\"Retrieves stage 22 depth metrics plus the stage-to-hour and end-of-test cards needed to compute remaining hours.\"}]}",
+  "model": "deepseek-chat",
+  "request_hash": "1092aadae7ad8a6814741d8d",
+  "created_at": "2026-11-30T15:33:34Z",
+  "usage": {
+    "prompt_tokens": 547,
+    "completion_tokens": 229,
+    "total_tokens": 776,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 163
+  }
+}

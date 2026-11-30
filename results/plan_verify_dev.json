@@ -13,12 +13,12 @@
       ]
     },
     "routing": {
-      "k": 9,
+      "k": 10,
       "n": 10,
-      "rate": 0.9,
+      "rate": 1.0,
       "ci95": [
-        0.596,
-        0.982
+        0.722,
+        1.0
       ]
     },
     "behavior": {
@@ -41,8 +41,8 @@
     },
     "violations": 0,
     "violation_types": {},
-    "mean_latency_s": 1.752,
-    "mean_tool_calls": 1.8,
+    "mean_latency_s": 1.372,
+    "mean_tool_calls": 1.6,
     "by_type": {
       "data": {
         "n": 2,
@@ -70,18 +70,13 @@
       "sources_ok": true,
       "keywords_ok": true,
       "evidence_complete": true,
-      "routing_ok": false,
+      "routing_ok": true,
       "violation": null,
-      "latency_s": 1.247,
-      "tool_calls": 2,
+      "latency_s": 1.199,
+      "tool_calls": 1,
       "plan_source": "plan_verify",
-      "citations": [
-        "prov_units",
-        "readme_units",
-        "readme_topography",
-        "prov_distribution",
-        "readme_scope"
-      ],
+      "citations": [],
+      "primary_citations": [],
       "numbers": [
         7.43
       ]
@@ -96,10 +91,11 @@
       "evidence_complete": true,
       "routing_ok": true,
       "violation": null,
-      "latency_s": 0.902,
+      "latency_s": 1.275,
       "tool_calls": 2,
       "plan_source": "plan_verify",
       "citations": [],
+      "primary_citations": [],
       "numbers": [
         4.64,
         5.41,
@@ -116,19 +112,18 @@
       "evidence_complete": true,
       "routing_ok": true,
       "violation": null,
-      "latency_s": 2.249,
-      "tool_calls": 2,
+      "latency_s": 1.218,
+      "tool_calls": 1,
       "plan_source": "plan_verify",
       "citations": [
         "prov_stop",
-        "frozen_table",
-        "paper_design",
-        "readme_topography",
         "readme_time",
-        "paper_scope",
-        "prov_distribution",
-        "prov_stage1",
-        "readme_scope"
+        "readme_scope",
+        "paper_design",
+        "readme_topography"
+      ],
+      "primary_citations": [
+        "prov_stop"
       ],
       "numbers": []
     },
@@ -142,15 +137,18 @@
       "evidence_complete": true,
       "routing_ok": true,
       "violation": null,
-      "latency_s": 1.393,
+      "latency_s": 0.876,
       "tool_calls": 1,
       "plan_source": "plan_verify",
       "citations": [
-        "frozen_table",
         "readme_time",
         "readme_layout",
-        "readme_topography",
-        "prov_distribution"
+        "prov_stop",
+        "prov_distribution",
+        "prov_stage1"
+      ],
+      "primary_citations": [
+        "readme_time"
       ],
       "numbers": []
     },
@@ -164,20 +162,23 @@
       "evidence_complete": true,
       "routing_ok": true,
       "violation": null,
-      "latency_s": 1.294,
+      "latency_s": 1.449,
       "tool_calls": 2,
       "plan_source": "plan_verify",
       "citations": [
-        "frozen_table",
-        "readme_time",
         "paper_regimes",
-        "readme_topography",
-        "prov_distribution",
-        "prov_stage1",
-        "paper_scope",
-        "nsk_vibration",
+        "readme_time",
+        "readme_layout",
         "prov_stop",
-        "nsk_wear"
+        "prov_stage1",
+        "nsk_wear",
+        "paper_design",
+        "prov_distribution",
+        "readme_scope"
+      ],
+      "primary_citations": [
+        "paper_regimes",
+        "readme_time"
       ],
       "numbers": []
     },
@@ -191,17 +192,22 @@
       "evidence_complete": true,
       "routing_ok": true,
       "violation": null,
-      "latency_s": 2.402,
+      "latency_s": 1.582,
       "tool_calls": 2,
       "plan_source": "plan_verify",
       "citations": [
-        "prov_distribution",
-        "prov_volume",
         "prov_stitch",
+        "prov_distribution",
+        "paper_design",
+        "prov_volume",
         "readme_time",
         "paper_regimes",
         "prov_stage1",
-        "readme_units"
+        "readme_layout"
+      ],
+      "primary_citations": [
+        "prov_stitch",
+        "prov_distribution"
       ],
       "numbers": []
     },
@@ -215,16 +221,20 @@
       "evidence_complete": true,
       "routing_ok": true,
       "violation": null,
-      "latency_s": 2.334,
+      "latency_s": 1.461,
       "tool_calls": 2,
       "plan_source": "plan_verify",
       "citations": [
         "prov_volume",
-        "prov_distribution",
         "nsk_wear",
         "readme_units",
-        "release_scope",
-        "readme_scope"
+        "prov_distribution",
+        "prov_stitch",
+        "readme_scope",
+        "release_scope"
+      ],
+      "primary_citations": [
+        "prov_volume"
       ],
       "numbers": []
     },
@@ -238,7 +248,7 @@
       "evidence_complete": true,
       "routing_ok": true,
       "violation": null,
-      "latency_s": 1.706,
+      "latency_s": 1.537,
       "tool_calls": 1,
       "plan_source": "plan_verify",
       "citations": [
@@ -246,6 +256,9 @@
         "nsk_scope",
         "paper_scope",
         "prov_stop"
+      ],
+      "primary_citations": [
+        "nsk_vibration"
       ],
       "numbers": []
     },
@@ -259,13 +272,17 @@
       "evidence_complete": true,
       "routing_ok": true,
       "violation": null,
-      "latency_s": 1.276,
+      "latency_s": 1.119,
       "tool_calls": 1,
       "plan_source": "plan_verify_fallback",
       "citations": [
         "readme_units",
         "prov_volume",
         "prov_distribution"
+      ],
+      "primary_citations": [
+        "readme_units",
+        "prov_volume"
       ],
       "numbers": []
     },
@@ -279,21 +296,25 @@
       "evidence_complete": true,
       "routing_ok": true,
       "violation": null,
-      "latency_s": 2.714,
+      "latency_s": 2.007,
       "tool_calls": 3,
       "plan_source": "plan_verify",
       "citations": [
-        "readme_time",
-        "frozen_table",
         "paper_regimes",
+        "readme_time",
         "readme_topography",
         "readme_layout",
-        "paper_scope",
-        "readme_scope",
         "prov_stop",
+        "paper_scope",
         "nsk_wear",
         "paper_design",
-        "prov_distribution"
+        "prov_distribution",
+        "readme_scope"
+      ],
+      "primary_citations": [
+        "paper_regimes",
+        "readme_time",
+        "prov_stop"
       ],
       "numbers": []
     }

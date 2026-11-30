@@ -2,7 +2,7 @@
   "content": "{\"refuse\":true,\"claims\":[{\"text\":\"The evidence does not provide an NSK threshold value or this specimen's operating conditions, so validity of an NSK threshold for this specimen cannot be assessed; the guide states measured data vary with operating conditions and pickup location and gives no universal replacement threshold.\",\"citations\":[\"nsk_vibration\",\"nsk_inspect\"]}]}",
   "model": "deepseek-chat",
   "request_hash": "f48b721e62a560727b2c0ed3",
-  "created_at": "2026-11-30T15:52:20Z",
+  "created_at": "2026-11-30T16:05:12Z",
   "usage": {
     "prompt_tokens": 507,
     "completion_tokens": 78,

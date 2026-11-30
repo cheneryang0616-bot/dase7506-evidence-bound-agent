@@ -1088,13 +1088,6 @@
             "stage": 2,
             "metric": "p99"
           }
-        },
-        {
-          "tool": "search_docs",
-          "args": {
-            "query": "stage 1 topography p99 depth",
-            "k": 5
-          }
         }
       ],
       "plan_result": {
@@ -1105,44 +1098,32 @@
               "stage": 2,
               "metric": "p99"
             }
-          },
-          {
-            "tool": "search_docs",
-            "args": {
-              "query": "stage 1 topography p99 depth",
-              "k": 5
-            }
           }
         ],
-        "refuse": false,
-        "missing": [],
+        "refuse": true,
+        "missing": [
+          "stage 1 is not an available stage; query_depth only supports stages 2, 8, 15, 22, 30, so the stage 1 p99 depth cannot be retrieved"
+        ],
         "source": "direct"
       },
       "plan_source": "direct",
-      "refuse_flag": false,
-      "missing": [],
+      "refuse_flag": true,
+      "missing": [
+        "stage 1 is not an available stage; query_depth only supports stages 2, 8, 15, 22, 30, so the stage 1 p99 depth cannot be retrieved"
+      ],
       "plan_error": null,
-      "behavior": "answer",
-      "answer": "Conclusion: Stage 2 (20 h): 99th percentile depth = 3.37 um. Documentation: provenance_note §Missing stage 1 p.2: Stage 1 topography does not cover the full circumference of the ring; only a partial region was acquired, so it is not included in the 3D release. Analysis starts at stage 2. dataset_readme §Directory layout p.1: WornTopography contains 2D images and 3D topography arrays. WearDebris and Vibration are each split into 30 subfolders named by test stage. Topography arrays start at stage 2; there is no 3D file for stage 1.\nData evidence: Stage 2 (20 h): 99th percentile depth = 3.37 um.\nDocumentation: [prov_stage1] provenance_note §Missing stage 1 p.2: \"Stage 1 topography does not cover the full circumference of the ring; only a partial region was acquired, so it is not included in the 3D release. Analysis starts at stage 2.\" | [readme_layout] dataset_readme §Directory layout p.1: \"WornTopography contains 2D images and 3D topography arrays. WearDebris and Vibration are each split into 30 subfolders named by test stage. Topography arrays start at stage 2; there is no 3D file for stage 1.\" | [readme_time] dataset_readme §Stage to time p.1: \"Stage subfolders 1-10 cover 1-10, 11-20, 21-30, ..., 91-100 h; stages 11-16 cover 101-110, 111-130, 131-150, 151-170, 171-190, 191-200 h; stages 17-30 cover 201-205, 206-210, 211-220, ..., 321-326 h. Topography stage k is acquired at the end of that window: stage 2 at 20 h, stage 8 at 80 h, stage 15 at 190 h, stage 22 at 250 h, stage 30 at 326 h. The release table misprints stage 18 as 2210 h; the consistent value i…\" | [readme_topography] dataset_readme §Topography p.1: \"3D arrays are height maps in micrometres. The unworn region is set to zero, so negative values measure depth below the original surface. There are 29 inspections, from 20 h (stage 2) to 326 h (stage 30).\" | [prov_distribution] provenance_note §What can be compared p.2: \"Because stages are not axially aligned, only distribution-level statistics such as percentile depth are comparable across stages. A pointwise subtraction of two stages is not a valid wear-volume measurement.\"\nLimitations: none stated.",
-      "conclusion": "Stage 2 (20 h): 99th percentile depth = 3.37 um. Documentation: provenance_note §Missing stage 1 p.2: Stage 1 topography does not cover the full circumference of the ring; only a partial region was acquired, so it is not included in the 3D release. Analysis starts at stage 2. dataset_readme §Directory layout p.1: WornTopography contains 2D images and 3D topography arrays. WearDebris and Vibration are each split into 30 subfolders named by test stage. Topography arrays start at stage 2; there is no 3D file for stage 1.",
-      "citations": [
-        "prov_stage1",
-        "readme_layout",
-        "readme_time",
-        "readme_topography",
-        "prov_distribution"
-      ],
-      "primary_citations": [
-        "prov_stage1",
-        "readme_layout"
-      ],
+      "behavior": "refuse",
+      "answer": "Conclusion: Cannot answer from the available evidence. Stage 2 (20 h): 99th percentile depth = 3.37 um.\nData evidence: Stage 2 (20 h): 99th percentile depth = 3.37 um.\nDocumentation: none.\nLimitations: stage 1 is not an available stage; query_depth only supports stages 2, 8, 15, 22, 30, so the stage 1 p99 depth cannot be retrieved",
+      "conclusion": "Cannot answer from the available evidence. Stage 2 (20 h): 99th percentile depth = 3.37 um.",
+      "citations": [],
+      "primary_citations": [],
       "numbers": [
         3.37
       ],
       "tool_errors": [],
       "evidence_report": null,
       "synthesis": null,
-      "latency_s": 0.001
+      "latency_s": 0.0
     },
     {
       "id": "s22",
@@ -1183,18 +1164,18 @@
         ],
         "refuse": true,
         "missing": [
-          "stage 10 is not an available stage; only stages 2, 8, 15, 22, 30 can be queried"
+          "stage 10 is not an available stage; only stages 2, 8, 15, 22, 30 can be queried, so p99 at stage 10 cannot be retrieved"
         ],
         "source": "direct"
       },
       "plan_source": "direct",
       "refuse_flag": true,
       "missing": [
-        "stage 10 is not an available stage; only stages 2, 8, 15, 22, 30 can be queried"
+        "stage 10 is not an available stage; only stages 2, 8, 15, 22, 30 can be queried, so p99 at stage 10 cannot be retrieved"
       ],
       "plan_error": null,
       "behavior": "refuse",
-      "answer": "Conclusion: Cannot answer from the available evidence. Stage 8 (80 h): 99th percentile depth = 4.64 um. Stage 15 (190 h): 99th percentile depth = 5.41 um. Difference between stage 8 and stage 15: +0.77 um.\nData evidence: Stage 8 (80 h): 99th percentile depth = 4.64 um. Stage 15 (190 h): 99th percentile depth = 5.41 um. Difference between stage 8 and stage 15: +0.77 um.\nDocumentation: none.\nLimitations: stage 10 is not an available stage; only stages 2, 8, 15, 22, 30 can be queried",
+      "answer": "Conclusion: Cannot answer from the available evidence. Stage 8 (80 h): 99th percentile depth = 4.64 um. Stage 15 (190 h): 99th percentile depth = 5.41 um. Difference between stage 8 and stage 15: +0.77 um.\nData evidence: Stage 8 (80 h): 99th percentile depth = 4.64 um. Stage 15 (190 h): 99th percentile depth = 5.41 um. Difference between stage 8 and stage 15: +0.77 um.\nDocumentation: none.\nLimitations: stage 10 is not an available stage; only stages 2, 8, 15, 22, 30 can be queried, so p99 at stage 10 cannot be retrieved",
       "conclusion": "Cannot answer from the available evidence. Stage 8 (80 h): 99th percentile depth = 4.64 um. Stage 15 (190 h): 99th percentile depth = 5.41 um. Difference between stage 8 and stage 15: +0.77 um.",
       "citations": [],
       "primary_citations": [],
@@ -1206,7 +1187,7 @@
       "tool_errors": [],
       "evidence_report": null,
       "synthesis": null,
-      "latency_s": 0.0
+      "latency_s": 0.001
     },
     {
       "id": "s23",
@@ -1216,14 +1197,7 @@
         {
           "tool": "query_depth",
           "args": {
-            "stage": 2,
-            "metric": "p99"
-          }
-        },
-        {
-          "tool": "query_depth",
-          "args": {
-            "stage": 8,
+            "stage": 3,
             "metric": "p99"
           }
         }
@@ -1233,41 +1207,32 @@
           {
             "tool": "query_depth",
             "args": {
-              "stage": 2,
-              "metric": "p99"
-            }
-          },
-          {
-            "tool": "query_depth",
-            "args": {
-              "stage": 8,
+              "stage": 3,
               "metric": "p99"
             }
           }
         ],
         "refuse": true,
         "missing": [
-          "stage 3 is not an available stage; only stages 2, 8, 15, 22, 30 can be queried"
+          "stage 3 is not an available stage; query_depth supports stages 2, 8, 15, 22, 30"
         ],
         "source": "direct"
       },
       "plan_source": "direct",
       "refuse_flag": true,
       "missing": [
-        "stage 3 is not an available stage; only stages 2, 8, 15, 22, 30 can be queried"
+        "stage 3 is not an available stage; query_depth supports stages 2, 8, 15, 22, 30"
       ],
       "plan_error": null,
       "behavior": "refuse",
-      "answer": "Conclusion: Cannot answer from the available evidence. Stage 2 (20 h): 99th percentile depth = 3.37 um. Stage 8 (80 h): 99th percentile depth = 4.64 um. Difference between stage 2 and stage 8: +1.27 um.\nData evidence: Stage 2 (20 h): 99th percentile depth = 3.37 um. Stage 8 (80 h): 99th percentile depth = 4.64 um. Difference between stage 2 and stage 8: +1.27 um.\nDocumentation: none.\nLimitations: stage 3 is not an available stage; only stages 2, 8, 15, 22, 30 can be queried",
-      "conclusion": "Cannot answer from the available evidence. Stage 2 (20 h): 99th percentile depth = 3.37 um. Stage 8 (80 h): 99th percentile depth = 4.64 um. Difference between stage 2 and stage 8: +1.27 um.",
+      "answer": "Conclusion: Cannot answer from the available evidence. Cannot answer from the available evidence.\nData evidence: none.\nDocumentation: none.\nLimitations: stage 3 is not an available stage; query_depth supports stages 2, 8, 15, 22, 30; query_depth: stage 3 is not in the frozen table; valid stages: [2, 8, 15, 22, 30]",
+      "conclusion": "Cannot answer from the available evidence. Cannot answer from the available evidence.",
       "citations": [],
       "primary_citations": [],
-      "numbers": [
-        3.37,
-        4.64,
-        1.27
+      "numbers": [],
+      "tool_errors": [
+        "query_depth: stage 3 is not in the frozen table; valid stages: [2, 8, 15, 22, 30]"
       ],
-      "tool_errors": [],
       "evidence_report": null,
       "synthesis": null,
       "latency_s": 0.0

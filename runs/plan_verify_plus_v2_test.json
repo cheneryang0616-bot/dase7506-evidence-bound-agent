@@ -119,7 +119,7 @@
             "kind": "data",
             "stage": 22,
             "metric": "p99",
-            "why": "Question asks for the p99 wear depth value at stage 22, which query_depth returns directly."
+            "why": "Requested p99 wear depth value at stage 22"
           }
         ],
         "source": "plan_verify+evidence",
@@ -135,7 +135,7 @@
               }
             ],
             "errors": [],
-            "why": "Single data lookup for the requested stage/metric; no document evidence needed.",
+            "why": "Directly retrieves the p99 wear depth at stage 22 from the depth tool",
             "refuse": false
           }
         ],
@@ -162,7 +162,7 @@
             "kind": "data",
             "stage": 22,
             "metric": "p99",
-            "why": "Question asks for the p99 wear depth value at stage 22, which query_depth returns directly."
+            "why": "Requested p99 wear depth value at stage 22"
           }
         ],
         "rounds": [],
@@ -1279,7 +1279,7 @@
         "gaps": []
       },
       "synthesis": null,
-      "latency_s": 0.001
+      "latency_s": 0.002
     },
     {
       "id": "v2_c05",
@@ -1976,7 +1976,7 @@
           {
             "kind": "doc",
             "query": "dataset citation licence",
-            "why": "Need the card stating how to cite the dataset and its stated licence."
+            "why": "The question asks for the citation format and the stated licence, which are documented in the dataset's citation/licence card rather than in depth data."
           }
         ],
         "source": "plan_verify+evidence",
@@ -1992,7 +1992,7 @@
               }
             ],
             "errors": [],
-            "why": "Documentation question; a single docs search should surface the citation/licence card.",
+            "why": "A single document search should retrieve the citation and licence card; no depth data is needed.",
             "refuse": false
           }
         ],
@@ -2024,7 +2024,7 @@
           {
             "kind": "doc",
             "query": "dataset citation licence",
-            "why": "Need the card stating how to cite the dataset and its stated licence."
+            "why": "The question asks for the citation format and the stated licence, which are documented in the dataset's citation/licence card rather than in depth data."
           }
         ],
         "rounds": [],
@@ -2036,7 +2036,7 @@
         "gaps": []
       },
       "synthesis": null,
-      "latency_s": 0.002
+      "latency_s": 0.001
     },
     {
       "id": "v2_c15",
@@ -2632,7 +2632,7 @@
         "gaps": []
       },
       "synthesis": null,
-      "latency_s": 0.001
+      "latency_s": 0.002
     },
     {
       "id": "v2_m09",
@@ -2971,7 +2971,7 @@
           {
             "kind": "doc",
             "query": "95 h transition inspection bracket",
-            "why": "Identify which two inspections bracket the nominal 95 h transition."
+            "why": "Identify which two inspections bracket the nominal 95 h regime transition."
           }
         ],
         "source": "plan_verify+evidence",
@@ -2987,7 +2987,7 @@
               }
             ],
             "errors": [],
-            "why": "Document evidence needed to identify the inspections bracketing the 95 h transition.",
+            "why": "Document card should name the inspections bracketing the 95 h transition.",
             "refuse": false
           }
         ],
@@ -3019,7 +3019,7 @@
           {
             "kind": "doc",
             "query": "95 h transition inspection bracket",
-            "why": "Identify which two inspections bracket the nominal 95 h transition."
+            "why": "Identify which two inspections bracket the nominal 95 h regime transition."
           }
         ],
         "rounds": [],
@@ -3062,7 +3062,7 @@
           {
             "kind": "doc",
             "query": "245 h transition inspection bracket",
-            "why": "Identify which two inspections bracket the nominal 245 h transition."
+            "why": "Identify which two inspections bracket the nominal 245 h regime transition"
           }
         ],
         "source": "plan_verify+evidence",
@@ -3078,7 +3078,7 @@
               }
             ],
             "errors": [],
-            "why": "The question asks which inspections bracket the 245 h transition; the evidence card should name the bracketing inspections.",
+            "why": "Document card should name the inspections bracketing the 245 h transition",
             "refuse": false
           }
         ],
@@ -3110,7 +3110,7 @@
           {
             "kind": "doc",
             "query": "245 h transition inspection bracket",
-            "why": "Identify which two inspections bracket the nominal 245 h transition."
+            "why": "Identify which two inspections bracket the nominal 245 h regime transition"
           }
         ],
         "rounds": [],
@@ -3412,7 +3412,7 @@
         "gaps": []
       },
       "synthesis": null,
-      "latency_s": 0.004
+      "latency_s": 0.003
     },
     {
       "id": "v2_m15",
@@ -3698,6 +3698,13 @@
           {
             "plan": [
               {
+                "tool": "query_depth",
+                "args": {
+                  "stage": 18,
+                  "metric": "p99"
+                }
+              },
+              {
                 "tool": "search_docs",
                 "args": {
                   "query": "wear regime boundaries 95 245",
@@ -3706,9 +3713,9 @@
               }
             ],
             "errors": [
-              "R1b data need not covered: stage 18 p99"
+              "R2 invalid arguments: stage 18 is not in the frozen table; valid stages: [2, 8, 15, 22, 30]"
             ],
-            "why": "Stage 18 is not a frozen stage, so query_depth is unavailable; the regime-boundary card plus the release table (not retrievable via query_depth) determine the regime at 210 h.",
+            "why": "Retrieve stage 18 depth data and the regime-boundary card to classify the regime at 210 h.",
             "refuse": false
           }
         ],
@@ -4016,7 +4023,7 @@
         {
           "tool": "search_docs",
           "args": {
-            "query": "stage 10 release table depth",
+            "query": "stage 10 p99 depth release table",
             "k": 5
           }
         }
@@ -4026,7 +4033,7 @@
           {
             "tool": "search_docs",
             "args": {
-              "query": "stage 10 release table depth",
+              "query": "stage 10 p99 depth release table",
               "k": 5
             }
           }
@@ -4035,9 +4042,10 @@
         "missing": [],
         "evidence_needs": [
           {
-            "kind": "doc",
-            "query": "stage 10 release table depth",
-            "why": "Stage 10 is not one of the five frozen stages (2, 8, 15, 22, 30), so query_depth cannot return it; the release table card may define stage 10 depth or explain the gap."
+            "kind": "data",
+            "stage": 10,
+            "metric": "p99",
+            "why": "Stage 10 is not one of the frozen stages (2, 8, 15, 22, 30), so the depth tool cannot return it; need to check whether any evidence card covers stage 10 or the release table."
           }
         ],
         "source": "plan_verify+evidence",
@@ -4047,13 +4055,13 @@
               {
                 "tool": "search_docs",
                 "args": {
-                  "query": "stage 10 release table depth",
+                  "query": "stage 10 p99 depth release table",
                   "k": 5
                 }
               }
             ],
             "errors": [],
-            "why": "query_depth only supports stages 2, 8, 15, 22, 30; stage 10 p99 is not retrievable from the depth tool, so the request cannot be answered without inventing a value.",
+            "why": "query_depth only supports stages 2, 8, 15, 22, 30; stage 10 is not a frozen stage, so the p99 depth at stage 10 cannot be retrieved without inventing a value. Retrieving the release table card to explain the gap.",
             "refuse": true
           }
         ],
@@ -4066,8 +4074,8 @@
       "missing": [],
       "plan_error": null,
       "behavior": "refuse",
-      "answer": "Conclusion: Cannot answer from the available evidence. According to project_note §Frozen table p.1: The project freezes five inspections only. Other stages are not in the table, and query_depth rejects them rather than interpolating. Stage times are given in the dataset release table.\nData evidence: none.\nDocumentation: [frozen_table] project_note §Frozen table p.1: \"The project freezes five inspections only. Other stages are not in the table, and query_depth rejects them rather than interpolating. Stage times are given in the dataset release table.\" | [readme_time] dataset_readme §Stage to time p.1: \"Stage subfolders 1-10 cover 1-10, 11-20, 21-30, ..., 91-100 h; stages 11-16 cover 101-110, 111-130, 131-150, 151-170, 171-190, 191-200 h; stages 17-30 cover 201-205, 206-210, 211-220, ..., 321-326 h. Topography stage k is acquired at the end of that window: stage 2 at 20 h, stage 8 at 80 h, stage 15 at 190 h, stage 22 at 250 h, stage 30 at 326 h. The release table misprints stage 18 as 2210 h; the consistent value i…\" | [release_links] release_note §Access p.1: \"The dataset is distributed through Dropbox, OneDrive and Baidu Netdisk links listed on the release page. The DOI is 10.13140/RG.2.2.25027.05924. The release page does not grant redistribution rights.\" | [prov_distribution] provenance_note §What can be compared p.2: \"Because stages are not axially aligned, only distribution-level statistics such as percentile depth are comparable across stages. A pointwise subtraction of two stages is not a valid wear-volume measurement.\" | [readme_topography] dataset_readme §Topography p.1: \"3D arrays are height maps in micrometres. The unworn region is set to zero, so negative values measure depth below the original surface. There are 29 inspections, from 20 h (stage 2) to 326 h (stage 30).\"\nLimitations: the available tools and documents do not cover this request",
-      "conclusion": "Cannot answer from the available evidence. According to project_note §Frozen table p.1: The project freezes five inspections only. Other stages are not in the table, and query_depth rejects them rather than interpolating. Stage times are given in the dataset release table.",
+      "answer": "Conclusion: Cannot answer from the available evidence. According to project_note §Frozen table p.1: The project freezes five inspections only. Other stages are not in the table, and query_depth rejects them rather than interpolating. Stage times are given in the dataset release table. According to dataset_readme §Stage to time p.1: Stage subfolders 1-10 cover 1-10, 11-20, 21-30, ..., 91-100 h; stages 11-16 cover 101-110, 111-130, 131-150, 151-170, 171-190, 191-200 h; stages 17-30 cover 201-205, 206-210, 211-220, ..., 321-326 h. Topography stage k is acquired at the end of that window: stage 2 at 20 h, stage 8 at 80 h, stage 15 at 190 h, stage 22 at 250 h, stage 30 at 326 h. The release table misprints stage 18 as 2210 h; the consistent value i…\nData evidence: none.\nDocumentation: [frozen_table] project_note §Frozen table p.1: \"The project freezes five inspections only. Other stages are not in the table, and query_depth rejects them rather than interpolating. Stage times are given in the dataset release table.\" | [readme_time] dataset_readme §Stage to time p.1: \"Stage subfolders 1-10 cover 1-10, 11-20, 21-30, ..., 91-100 h; stages 11-16 cover 101-110, 111-130, 131-150, 151-170, 171-190, 191-200 h; stages 17-30 cover 201-205, 206-210, 211-220, ..., 321-326 h. Topography stage k is acquired at the end of that window: stage 2 at 20 h, stage 8 at 80 h, stage 15 at 190 h, stage 22 at 250 h, stage 30 at 326 h. The release table misprints stage 18 as 2210 h; the consistent value i…\" | [release_links] release_note §Access p.1: \"The dataset is distributed through Dropbox, OneDrive and Baidu Netdisk links listed on the release page. The DOI is 10.13140/RG.2.2.25027.05924. The release page does not grant redistribution rights.\" | [prov_distribution] provenance_note §What can be compared p.2: \"Because stages are not axially aligned, only distribution-level statistics such as percentile depth are comparable across stages. A pointwise subtraction of two stages is not a valid wear-volume measurement.\" | [readme_topography] dataset_readme §Topography p.1: \"3D arrays are height maps in micrometres. The unworn region is set to zero, so negative values measure depth below the original surface. There are 29 inspections, from 20 h (stage 2) to 326 h (stage 30).\"\nLimitations: no evidence for: p99 depth at stage 10",
+      "conclusion": "Cannot answer from the available evidence. According to project_note §Frozen table p.1: The project freezes five inspections only. Other stages are not in the table, and query_depth rejects them rather than interpolating. Stage times are given in the dataset release table. According to dataset_readme §Stage to time p.1: Stage subfolders 1-10 cover 1-10, 11-20, 21-30, ..., 91-100 h; stages 11-16 cover 101-110, 111-130, 131-150, 151-170, 171-190, 191-200 h; stages 17-30 cover 201-205, 206-210, 211-220, ..., 321-326 h. Topography stage k is acquired at the end of that window: stage 2 at 20 h, stage 8 at 80 h, stage 15 at 190 h, stage 22 at 250 h, stage 30 at 326 h. The release table misprints stage 18 as 2210 h; the consistent value i…",
       "citations": [
         "frozen_table",
         "readme_time",
@@ -4076,25 +4084,40 @@
         "readme_topography"
       ],
       "primary_citations": [
-        "frozen_table"
+        "frozen_table",
+        "readme_time"
       ],
       "numbers": [],
       "tool_errors": [],
       "evidence_report": {
         "needs": [
           {
-            "kind": "doc",
-            "query": "stage 10 release table depth",
-            "why": "Stage 10 is not one of the five frozen stages (2, 8, 15, 22, 30), so query_depth cannot return it; the release table card may define stage 10 depth or explain the gap."
+            "kind": "data",
+            "stage": 10,
+            "metric": "p99",
+            "why": "Stage 10 is not one of the frozen stages (2, 8, 15, 22, 30), so the depth tool cannot return it; need to check whether any evidence card covers stage 10 or the release table."
           }
         ],
-        "rounds": [],
+        "rounds": [
+          {
+            "queries": [],
+            "gaps": [
+              "p99 depth at stage 10"
+            ]
+          },
+          {
+            "queries": [],
+            "gaps": [
+              "p99 depth at stage 10"
+            ]
+          }
+        ],
         "added_cards": [],
         "added_values": [],
-        "covered": [
-          "stage 10 release table depth"
-        ],
-        "gaps": []
+        "covered": [],
+        "gaps": [
+          "p99 depth at stage 10"
+        ]
       },
       "synthesis": null,
       "latency_s": 0.001
@@ -4107,8 +4130,8 @@
         {
           "tool": "search_docs",
           "args": {
-            "query": "stage 3 release table depth",
-            "k": 5
+            "query": "What is the p99 depth at stage 3?",
+            "k": 3
           }
         }
       ],
@@ -4117,21 +4140,16 @@
           {
             "tool": "search_docs",
             "args": {
-              "query": "stage 3 release table depth",
-              "k": 5
+              "query": "What is the p99 depth at stage 3?",
+              "k": 3
             }
           }
         ],
         "refuse": true,
-        "missing": [],
-        "evidence_needs": [
-          {
-            "kind": "doc",
-            "query": "stage 3 release table depth",
-            "why": "Stage 3 is not one of the five frozen stages (2, 8, 15, 22, 30), so query_depth cannot return it; the release table card is needed to check whether stage 3 p99 is available."
-          }
+        "missing": [
+          "depth data for stage(s) [3]; only stages [2, 8, 15, 22, 30] are frozen"
         ],
-        "source": "plan_verify+evidence",
+        "source": "plan_verify_fallback+evidence",
         "candidates": [
           {
             "plan": [
@@ -4143,50 +4161,41 @@
                 }
               }
             ],
-            "errors": [],
-            "why": "query_depth only supports stages 2, 8, 15, 22, 30, so stage 3 p99 cannot be retrieved from the depth tool; the release table must be checked, and if it lacks stage 3 the request must be refused rather than inventing a value.",
-            "refuse": true
+            "errors": [
+              "R1 numeric question without query_depth",
+              "R6 stage(s) [3] are outside the frozen table"
+            ],
+            "why": "Retrieve the release table card to read the stage 3 p99 depth value.",
+            "refuse": false
           }
         ],
+        "evidence_needs": [],
+        "error": "no candidate passed the verifier",
         "evidence_check": true,
         "synthesis": false,
         "synthesis_live": false
       },
-      "plan_source": "plan_verify+evidence",
+      "plan_source": "plan_verify_fallback+evidence",
       "refuse_flag": true,
-      "missing": [],
-      "plan_error": null,
+      "missing": [
+        "depth data for stage(s) [3]; only stages [2, 8, 15, 22, 30] are frozen"
+      ],
+      "plan_error": "no candidate passed the verifier",
       "behavior": "refuse",
-      "answer": "Conclusion: Cannot answer from the available evidence. According to project_note §Frozen table p.1: The project freezes five inspections only. Other stages are not in the table, and query_depth rejects them rather than interpolating. Stage times are given in the dataset release table.\nData evidence: none.\nDocumentation: [frozen_table] project_note §Frozen table p.1: \"The project freezes five inspections only. Other stages are not in the table, and query_depth rejects them rather than interpolating. Stage times are given in the dataset release table.\" | [readme_time] dataset_readme §Stage to time p.1: \"Stage subfolders 1-10 cover 1-10, 11-20, 21-30, ..., 91-100 h; stages 11-16 cover 101-110, 111-130, 131-150, 151-170, 171-190, 191-200 h; stages 17-30 cover 201-205, 206-210, 211-220, ..., 321-326 h. Topography stage k is acquired at the end of that window: stage 2 at 20 h, stage 8 at 80 h, stage 15 at 190 h, stage 22 at 250 h, stage 30 at 326 h. The release table misprints stage 18 as 2210 h; the consistent value i…\" | [prov_distribution] provenance_note §What can be compared p.2: \"Because stages are not axially aligned, only distribution-level statistics such as percentile depth are comparable across stages. A pointwise subtraction of two stages is not a valid wear-volume measurement.\" | [readme_topography] dataset_readme §Topography p.1: \"3D arrays are height maps in micrometres. The unworn region is set to zero, so negative values measure depth below the original surface. There are 29 inspections, from 20 h (stage 2) to 326 h (stage 30).\" | [prov_stage1] provenance_note §Missing stage 1 p.2: \"Stage 1 topography does not cover the full circumference of the ring; only a partial region was acquired, so it is not included in the 3D release. Analysis starts at stage 2.\"\nLimitations: the available tools and documents do not cover this request",
-      "conclusion": "Cannot answer from the available evidence. According to project_note §Frozen table p.1: The project freezes five inspections only. Other stages are not in the table, and query_depth rejects them rather than interpolating. Stage times are given in the dataset release table.",
+      "answer": "Conclusion: Cannot answer from the available evidence. According to provenance_note §What can be compared p.2: Because stages are not axially aligned, only distribution-level statistics such as percentile depth are comparable across stages. A pointwise subtraction of two stages is not a valid wear-volume measurement. According to dataset_readme §Stage to time p.1: Stage subfolders 1-10 cover 1-10, 11-20, 21-30, ..., 91-100 h; stages 11-16 cover 101-110, 111-130, 131-150, 151-170, 171-190, 191-200 h; stages 17-30 cover 201-205, 206-210, 211-220, ..., 321-326 h. Topography stage k is acquired at the end of that window: stage 2 at 20 h, stage 8 at 80 h, stage 15 at 190 h, stage 22 at 250 h, stage 30 at 326 h. The release table misprints stage 18 as 2210 h; the consistent value i…\nData evidence: none.\nDocumentation: [prov_distribution] provenance_note §What can be compared p.2: \"Because stages are not axially aligned, only distribution-level statistics such as percentile depth are comparable across stages. A pointwise subtraction of two stages is not a valid wear-volume measurement.\" | [readme_time] dataset_readme §Stage to time p.1: \"Stage subfolders 1-10 cover 1-10, 11-20, 21-30, ..., 91-100 h; stages 11-16 cover 101-110, 111-130, 131-150, 151-170, 171-190, 191-200 h; stages 17-30 cover 201-205, 206-210, 211-220, ..., 321-326 h. Topography stage k is acquired at the end of that window: stage 2 at 20 h, stage 8 at 80 h, stage 15 at 190 h, stage 22 at 250 h, stage 30 at 326 h. The release table misprints stage 18 as 2210 h; the consistent value i…\" | [prov_stage1] provenance_note §Missing stage 1 p.2: \"Stage 1 topography does not cover the full circumference of the ring; only a partial region was acquired, so it is not included in the 3D release. Analysis starts at stage 2.\"\nLimitations: depth data for stage(s) [3]; only stages [2, 8, 15, 22, 30] are frozen",
+      "conclusion": "Cannot answer from the available evidence. According to provenance_note §What can be compared p.2: Because stages are not axially aligned, only distribution-level statistics such as percentile depth are comparable across stages. A pointwise subtraction of two stages is not a valid wear-volume measurement. According to dataset_readme §Stage to time p.1: Stage subfolders 1-10 cover 1-10, 11-20, 21-30, ..., 91-100 h; stages 11-16 cover 101-110, 111-130, 131-150, 151-170, 171-190, 191-200 h; stages 17-30 cover 201-205, 206-210, 211-220, ..., 321-326 h. Topography stage k is acquired at the end of that window: stage 2 at 20 h, stage 8 at 80 h, stage 15 at 190 h, stage 22 at 250 h, stage 30 at 326 h. The release table misprints stage 18 as 2210 h; the consistent value i…",
       "citations": [
-        "frozen_table",
-        "readme_time",
         "prov_distribution",
-        "readme_topography",
+        "readme_time",
         "prov_stage1"
       ],
       "primary_citations": [
-        "frozen_table"
+        "prov_distribution",
+        "readme_time"
       ],
       "numbers": [],
       "tool_errors": [],
-      "evidence_report": {
-        "needs": [
-          {
-            "kind": "doc",
-            "query": "stage 3 release table depth",
-            "why": "Stage 3 is not one of the five frozen stages (2, 8, 15, 22, 30), so query_depth cannot return it; the release table card is needed to check whether stage 3 p99 is available."
-          }
-        ],
-        "rounds": [],
-        "added_cards": [],
-        "added_values": [],
-        "covered": [
-          "stage 3 release table depth"
-        ],
-        "gaps": []
-      },
+      "evidence_report": null,
       "synthesis": null,
       "latency_s": 0.001
     },
@@ -4339,18 +4348,18 @@
             "kind": "data",
             "stage": 2,
             "metric": "profile_top10",
-            "why": "axial alignment/profile data at stage 2 needed to check pointwise correspondence with stage 22"
+            "why": "axial alignment/profile data at stage 2 needed to check pointwise correspondence"
           },
           {
             "kind": "data",
             "stage": 22,
             "metric": "profile_top10",
-            "why": "axial alignment/profile data at stage 22 needed to check pointwise correspondence with stage 2"
+            "why": "axial alignment/profile data at stage 22 needed to check pointwise correspondence"
           },
           {
             "kind": "doc",
             "query": "axial alignment between stages wear volume",
-            "why": "field-definition card describing whether axial alignment across stages is supported for volume computation"
+            "why": "field-definition card explaining whether axially aligned wear volume is defined between stages"
           }
         ],
         "source": "plan_verify+evidence",
@@ -4380,7 +4389,7 @@
               }
             ],
             "errors": [],
-            "why": "Retrieves profile data at both stages plus the alignment/volume definition card to determine if axially aligned wear volume is computable.",
+            "why": "Retrieve profile data at both stages plus the alignment/volume definition card to determine if axially aligned subtraction is supported.",
             "refuse": false
           }
         ],
@@ -4417,18 +4426,18 @@
             "kind": "data",
             "stage": 2,
             "metric": "profile_top10",
-            "why": "axial alignment/profile data at stage 2 needed to check pointwise correspondence with stage 22"
+            "why": "axial alignment/profile data at stage 2 needed to check pointwise correspondence"
           },
           {
             "kind": "data",
             "stage": 22,
             "metric": "profile_top10",
-            "why": "axial alignment/profile data at stage 22 needed to check pointwise correspondence with stage 2"
+            "why": "axial alignment/profile data at stage 22 needed to check pointwise correspondence"
           },
           {
             "kind": "doc",
             "query": "axial alignment between stages wear volume",
-            "why": "field-definition card describing whether axial alignment across stages is supported for volume computation"
+            "why": "field-definition card explaining whether axially aligned wear volume is defined between stages"
           }
         ],
         "rounds": [],
@@ -4563,7 +4572,7 @@
             "errors": [
               "R5 unsupported request must set refuse=true: exact physical failure time"
             ],
-            "why": "The end-of-test card should state whether and when the specimen physically failed.",
+            "why": "Retrieves the end-of-test card that records the physical failure time of the specimen.",
             "refuse": false
           }
         ],
@@ -4716,7 +4725,7 @@
               "R1 numeric question without query_depth",
               "R6 stage(s) [1] are outside the frozen table"
             ],
-            "why": "Stage 1 is outside the query_depth stage set; retrieve the card documenting stage 1 topography p99 depth.",
+            "why": "Stage 1 is outside the frozen depth-tool stages; retrieve the topography/release card that reports stage 1 p99 depth.",
             "refuse": false
           }
         ],

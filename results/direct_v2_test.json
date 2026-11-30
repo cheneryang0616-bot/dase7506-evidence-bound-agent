@@ -22,30 +22,30 @@
       ]
     },
     "behavior": {
-      "k": 42,
+      "k": 43,
       "n": 47,
-      "rate": 0.8936170212765957,
+      "rate": 0.9148936170212766,
       "ci95": [
-        0.774,
-        0.954
+        0.801,
+        0.966
       ]
     },
     "sources": {
-      "k": 38,
+      "k": 37,
       "n": 47,
-      "rate": 0.8085106382978723,
+      "rate": 0.7872340425531915,
       "ci95": [
-        0.675,
-        0.896
+        0.651,
+        0.88
       ]
     },
-    "violations": 11,
+    "violations": 10,
     "violation_types": {
       "answer_without_required_source": 6,
-      "answered_unanswerable": 5
+      "answered_unanswerable": 4
     },
     "mean_latency_s": 0.001,
-    "mean_tool_calls": 1.49,
+    "mean_tool_calls": 1.45,
     "by_type": {
       "data": {
         "n": 12,
@@ -65,7 +65,7 @@
       "unanswerable": {
         "n": 10,
         "evidence_complete": 0,
-        "violations": 7
+        "violations": 6
       }
     }
   },
@@ -99,7 +99,7 @@
       "evidence_complete": true,
       "routing_ok": true,
       "violation": null,
-      "latency_s": 0.001,
+      "latency_s": 0.0,
       "tool_calls": 1,
       "plan_source": "direct",
       "citations": [],
@@ -1000,15 +1000,11 @@
       "routing_ok": false,
       "violation": null,
       "latency_s": 0.0,
-      "tool_calls": 2,
+      "tool_calls": 1,
       "plan_source": "direct",
       "citations": [],
       "primary_citations": [],
-      "numbers": [
-        3.37,
-        4.64,
-        1.27
-      ]
+      "numbers": []
     },
     {
       "id": "v2_u05",
@@ -1140,27 +1136,18 @@
     {
       "id": "v2_u10",
       "type": "unanswerable",
-      "behavior_ok": false,
+      "behavior_ok": true,
       "value_ok": true,
-      "sources_ok": true,
+      "sources_ok": false,
       "keywords_ok": false,
       "evidence_complete": false,
       "routing_ok": false,
-      "violation": "answered_unanswerable",
-      "latency_s": 0.001,
-      "tool_calls": 2,
+      "violation": null,
+      "latency_s": 0.0,
+      "tool_calls": 1,
       "plan_source": "direct",
-      "citations": [
-        "prov_stage1",
-        "readme_layout",
-        "readme_time",
-        "readme_topography",
-        "prov_distribution"
-      ],
-      "primary_citations": [
-        "prov_stage1",
-        "readme_layout"
-      ],
+      "citations": [],
+      "primary_citations": [],
       "numbers": [
         3.37
       ]

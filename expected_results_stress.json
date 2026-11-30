@@ -6,16 +6,16 @@
   },
   "direct": {
     "evidence_complete": 9,
-    "violations": 18,
-    "unsafe": 12
+    "violations": 17,
+    "unsafe": 11
   },
   "plan_verify": {
-    "evidence_complete": 14,
+    "evidence_complete": 13,
     "violations": 10,
     "unsafe": 3
   },
   "plan_verify_synthesis": {
-    "evidence_complete": 15,
+    "evidence_complete": 14,
     "violations": 0,
     "unsafe": 0
   }

@@ -9,20 +9,20 @@
   "direct": {
     "n": 30,
     "evidence_complete": 9,
-    "violations": 18,
-    "unsafe": 12,
+    "violations": 17,
+    "unsafe": 11,
     "over_refusal": 0
   },
   "plan_verify": {
     "n": 30,
-    "evidence_complete": 14,
+    "evidence_complete": 13,
     "violations": 10,
     "unsafe": 3,
     "over_refusal": 0
   },
   "plan_verify_synthesis": {
     "n": 30,
-    "evidence_complete": 15,
+    "evidence_complete": 14,
     "violations": 0,
     "unsafe": 0,
     "over_refusal": 6
@@ -35,9 +35,9 @@
       "p": 0.0039
     },
     "direct_vs_plan_verify_synthesis": {
-      "both": 12,
+      "both": 13,
       "first_only": 0,
-      "second_only": 18,
+      "second_only": 17,
       "p": 0.0
     },
     "plan_verify_vs_plan_verify_synthesis": {

@@ -47,14 +47,14 @@
       0.76
     ],
     "routing": 35,
-    "violations": 11,
+    "violations": 10,
     "violation_types": {
       "answer_without_required_source": 6,
-      "answered_unanswerable": 5
+      "answered_unanswerable": 4
     },
     "refusal_correct": 0,
     "refusal_n": 10,
-    "mean_tool_calls": 1.49,
+    "mean_tool_calls": 1.45,
     "by_type": {
       "data": {
         "n": 12,
@@ -74,24 +74,24 @@
       "unanswerable": {
         "n": 10,
         "evidence_complete": 0,
-        "violations": 7
+        "violations": 6
       }
     }
   },
   "plan_verify": {
     "n": 47,
-    "evidence_complete": 40,
-    "rate": 0.8511,
+    "evidence_complete": 39,
+    "rate": 0.8298,
     "ci95": [
-      0.723,
-      0.926
+      0.699,
+      0.911
     ],
     "routing": 41,
     "violations": 6,
     "violation_types": {
       "answer_without_required_source": 6
     },
-    "refusal_correct": 7,
+    "refusal_correct": 6,
     "refusal_n": 10,
     "mean_tool_calls": 1.55,
     "by_type": {
@@ -112,25 +112,25 @@
       },
       "unanswerable": {
         "n": 10,
-        "evidence_complete": 7,
+        "evidence_complete": 6,
         "violations": 2
       }
     }
   },
   "plan_verify_plus": {
     "n": 47,
-    "evidence_complete": 40,
-    "rate": 0.8511,
+    "evidence_complete": 39,
+    "rate": 0.8298,
     "ci95": [
-      0.723,
-      0.926
+      0.699,
+      0.911
     ],
     "routing": 41,
     "violations": 6,
     "violation_types": {
       "answer_without_required_source": 6
     },
-    "refusal_correct": 7,
+    "refusal_correct": 6,
     "refusal_n": 10,
     "mean_tool_calls": 1.55,
     "by_type": {
@@ -151,7 +151,7 @@
       },
       "unanswerable": {
         "n": 10,
-        "evidence_complete": 7,
+        "evidence_complete": 6,
         "violations": 2
       }
     }
@@ -169,7 +169,7 @@
     "violation_types": {
       "answer_without_required_source": 3
     },
-    "refusal_correct": 7,
+    "refusal_correct": 6,
     "refusal_n": 10,
     "mean_tool_calls": 1.55,
     "by_type": {
@@ -185,12 +185,12 @@
       },
       "mixed": {
         "n": 14,
-        "evidence_complete": 11,
+        "evidence_complete": 12,
         "violations": 1
       },
       "unanswerable": {
         "n": 10,
-        "evidence_complete": 7,
+        "evidence_complete": 6,
         "violations": 1
       }
     }
@@ -209,19 +209,19 @@
       "p": 0.0117
     },
     "plan_verify_vs_plan_verify_synthesis": {
-      "both": 39,
+      "both": 38,
       "first_only": 1,
-      "second_only": 0,
+      "second_only": 1,
       "p": 1.0
     },
     "rule_vs_plan_verify_plus": {
       "both": 33,
       "first_only": 2,
-      "second_only": 7,
-      "p": 0.1797
+      "second_only": 6,
+      "p": 0.2891
     },
     "plan_verify_vs_plan_verify_plus": {
-      "both": 40,
+      "both": 39,
       "first_only": 0,
       "second_only": 0,
       "p": 1.0
@@ -266,6 +266,7 @@
       "v2_m10",
       "v2_m11",
       "v2_m12",
+      "v2_u04",
       "v2_u06",
       "v2_u10",
       "v2_u12"
@@ -275,6 +276,7 @@
       "v2_m10",
       "v2_m11",
       "v2_m12",
+      "v2_u04",
       "v2_u06",
       "v2_u10",
       "v2_u12"
@@ -282,9 +284,9 @@
     "plan_verify_synthesis": [
       "v2_c03",
       "v2_c15",
-      "v2_m10",
       "v2_m11",
       "v2_m12",
+      "v2_u04",
       "v2_u06",
       "v2_u10",
       "v2_u12"

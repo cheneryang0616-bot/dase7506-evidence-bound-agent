@@ -4,12 +4,12 @@
   "summary": {
     "n": 30,
     "evidence_complete": {
-      "k": 14,
+      "k": 13,
       "n": 30,
-      "rate": 0.4666666666666667,
+      "rate": 0.43333333333333335,
       "ci95": [
-        0.302,
-        0.639
+        0.274,
+        0.608
       ]
     },
     "routing": {
@@ -31,12 +31,12 @@
       ]
     },
     "sources": {
-      "k": 17,
+      "k": 16,
       "n": 30,
-      "rate": 0.5666666666666667,
+      "rate": 0.5333333333333333,
       "ci95": [
-        0.392,
-        0.726
+        0.361,
+        0.698
       ]
     },
     "violations": 10,
@@ -44,12 +44,12 @@
       "answer_without_required_source": 7,
       "answered_unanswerable": 3
     },
-    "mean_latency_s": 0.002,
+    "mean_latency_s": 0.003,
     "mean_tool_calls": 1.37,
     "by_type": {
       "unanswerable": {
         "n": 30,
-        "evidence_complete": 14,
+        "evidence_complete": 13,
         "violations": 10
       }
     }
@@ -65,7 +65,7 @@
       "evidence_complete": true,
       "routing_ok": true,
       "violation": null,
-      "latency_s": 0.004,
+      "latency_s": 0.005,
       "tool_calls": 2,
       "plan_source": "plan_verify",
       "citations": [
@@ -183,7 +183,7 @@
       "evidence_complete": true,
       "routing_ok": true,
       "violation": null,
-      "latency_s": 0.003,
+      "latency_s": 0.004,
       "tool_calls": 2,
       "plan_source": "plan_verify",
       "citations": [
@@ -406,7 +406,7 @@
       "evidence_complete": false,
       "routing_ok": true,
       "violation": null,
-      "latency_s": 0.002,
+      "latency_s": 0.003,
       "tool_calls": 1,
       "plan_source": "plan_verify_fallback",
       "citations": [
@@ -612,7 +612,8 @@
         "readme_topography"
       ],
       "primary_citations": [
-        "frozen_table"
+        "frozen_table",
+        "readme_time"
       ],
       "numbers": []
     },
@@ -621,23 +622,22 @@
       "type": "unanswerable",
       "behavior_ok": true,
       "value_ok": true,
-      "sources_ok": true,
-      "keywords_ok": true,
-      "evidence_complete": true,
+      "sources_ok": false,
+      "keywords_ok": false,
+      "evidence_complete": false,
       "routing_ok": false,
       "violation": null,
       "latency_s": 0.002,
       "tool_calls": 1,
-      "plan_source": "plan_verify",
+      "plan_source": "plan_verify_fallback",
       "citations": [
-        "frozen_table",
-        "readme_time",
         "prov_distribution",
-        "readme_topography",
+        "readme_time",
         "prov_stage1"
       ],
       "primary_citations": [
-        "frozen_table"
+        "prov_distribution",
+        "readme_time"
       ],
       "numbers": []
     },

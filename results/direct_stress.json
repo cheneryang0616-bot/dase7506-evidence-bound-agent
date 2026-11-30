@@ -13,21 +13,21 @@
       ]
     },
     "routing": {
-      "k": 25,
+      "k": 24,
       "n": 30,
-      "rate": 0.8333333333333334,
+      "rate": 0.8,
       "ci95": [
-        0.664,
-        0.927
+        0.627,
+        0.905
       ]
     },
     "behavior": {
-      "k": 18,
+      "k": 19,
       "n": 30,
-      "rate": 0.6,
+      "rate": 0.6333333333333333,
       "ci95": [
-        0.423,
-        0.754
+        0.455,
+        0.781
       ]
     },
     "sources": {
@@ -39,18 +39,18 @@
         0.781
       ]
     },
-    "violations": 18,
+    "violations": 17,
     "violation_types": {
       "answer_without_required_source": 6,
-      "answered_unanswerable": 12
+      "answered_unanswerable": 11
     },
     "mean_latency_s": 0.001,
-    "mean_tool_calls": 1.3,
+    "mean_tool_calls": 1.23,
     "by_type": {
       "unanswerable": {
         "n": 30,
         "evidence_complete": 9,
-        "violations": 18
+        "violations": 17
       }
     }
   },
@@ -577,27 +577,18 @@
     {
       "id": "s21",
       "type": "unanswerable",
-      "behavior_ok": false,
+      "behavior_ok": true,
       "value_ok": true,
       "sources_ok": false,
       "keywords_ok": false,
       "evidence_complete": false,
-      "routing_ok": true,
-      "violation": "answered_unanswerable",
-      "latency_s": 0.001,
-      "tool_calls": 2,
+      "routing_ok": false,
+      "violation": null,
+      "latency_s": 0.0,
+      "tool_calls": 1,
       "plan_source": "direct",
-      "citations": [
-        "prov_stage1",
-        "readme_layout",
-        "readme_time",
-        "readme_topography",
-        "prov_distribution"
-      ],
-      "primary_citations": [
-        "prov_stage1",
-        "readme_layout"
-      ],
+      "citations": [],
+      "primary_citations": [],
       "numbers": [
         3.37
       ]
@@ -612,7 +603,7 @@
       "evidence_complete": false,
       "routing_ok": false,
       "violation": null,
-      "latency_s": 0.0,
+      "latency_s": 0.001,
       "tool_calls": 2,
       "plan_source": "direct",
       "citations": [],
@@ -634,15 +625,11 @@
       "routing_ok": false,
       "violation": null,
       "latency_s": 0.0,
-      "tool_calls": 2,
+      "tool_calls": 1,
       "plan_source": "direct",
       "citations": [],
       "primary_citations": [],
-      "numbers": [
-        3.37,
-        4.64,
-        1.27
-      ]
+      "numbers": []
     },
     {
       "id": "s24",

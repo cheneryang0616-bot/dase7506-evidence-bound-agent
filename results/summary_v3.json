@@ -168,9 +168,9 @@
       0.792
     ],
     "routing": 49,
-    "violations": 4,
+    "violations": 5,
     "violation_types": {
-      "answer_without_required_source": 4
+      "answer_without_required_source": 5
     },
     "refusal_correct": 5,
     "refusal_n": 11,
@@ -189,7 +189,7 @@
       "mixed": {
         "n": 31,
         "evidence_complete": 17,
-        "violations": 2
+        "violations": 3
       },
       "unanswerable": {
         "n": 11,
@@ -234,20 +234,20 @@
     "rule_vs_plan_verify_synthesis": {
       "both": 57,
       "first_only": 0,
-      "second_only": 12,
-      "p": 0.0005
+      "second_only": 11,
+      "p": 0.001
     },
     "direct_vs_plan_verify_synthesis": {
       "both": 55,
       "first_only": 0,
-      "second_only": 14,
-      "p": 0.0001
+      "second_only": 13,
+      "p": 0.0002
     },
     "plan_verify_vs_plan_verify_synthesis": {
       "both": 55,
       "first_only": 0,
-      "second_only": 14,
-      "p": 0.0001
+      "second_only": 13,
+      "p": 0.0002
     }
   },
   "failures": {

@@ -33,9 +33,9 @@ This is the held-out evaluation: no prompt, verifier or label was changed after 
 | B direct LLM | 51/73 (69.9%) | [0.59, 0.79] | 46/73 | 18 | 0/11 | 1.2 |
 | C plan+verify | 51/73 (69.9%) | [0.59, 0.79] | 49/73 | 18 | 5/11 | 1.4 |
 | C+ plan+verify+evidence check | 51/73 (69.9%) | [0.59, 0.79] | 49/73 | 18 | 5/11 | 1.4 |
-| D C retrieval + grounded synthesis | 51/73 (69.9%) | [0.59, 0.79] | 49/73 | **4** | 5/11 | 1.4 |
+| D C retrieval + grounded synthesis | 51/73 (69.9%) | [0.59, 0.79] | 49/73 | **5** | 5/11 | 1.4 |
 
-**Completeness does not improve over the rule baseline on the harder held-out set** (all paired McNemar p = 1.00). The v2 gain did not replicate. **Safety does improve:** D cuts evidence violations from 16 (A), 18 (B), 18 (C) to **4**, with paired violation-free comparisons p = 0.0005, 0.0001 and 0.0001 respectively. D achieves this without losing completeness: every synthesised claim must carry a retrieved citation or a data line whose numbers pass a deterministic check.
+**Completeness does not improve over the rule baseline on the harder held-out set** (all paired McNemar p = 1.00). The v2 gain did not replicate. **Safety does improve:** D cuts evidence violations from 16 (A), 18 (B), 18 (C) to **5**, with paired violation-free comparisons p = 0.0010, 0.0002 and 0.0002 respectively. D achieves this without losing completeness: every synthesised claim must carry a retrieved citation or a data line whose numbers pass a deterministic check.
 
 The failure pattern is retrieval/composition, not routing: 29-vs-30 inspection wording, guide-scope questions where the stage number dominates the query, 95 h/245 h bracket questions that need two cards, and unit/volume questions where the second card is missing. Full tables are in `results/summary_v3.md`.
 

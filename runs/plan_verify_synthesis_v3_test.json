@@ -923,7 +923,7 @@
       "tool_errors": [],
       "evidence_report": null,
       "synthesis": null,
-      "latency_s": 0.0
+      "latency_s": 0.001
     },
     {
       "id": "v3_d19",
@@ -1089,7 +1089,7 @@
         "rejected": [],
         "error": null
       },
-      "latency_s": 0.003
+      "latency_s": 0.005
     },
     {
       "id": "v3_c02",
@@ -1171,7 +1171,7 @@
         "rejected": [],
         "error": null
       },
-      "latency_s": 0.001
+      "latency_s": 0.002
     },
     {
       "id": "v3_c03",
@@ -1417,7 +1417,7 @@
         "rejected": [],
         "error": null
       },
-      "latency_s": 0.001
+      "latency_s": 0.002
     },
     {
       "id": "v3_c07",
@@ -1732,7 +1732,7 @@
         "rejected": [],
         "error": null
       },
-      "latency_s": 0.001
+      "latency_s": 0.002
     },
     {
       "id": "v3_c11",
@@ -1815,7 +1815,7 @@
         "rejected": [],
         "error": null
       },
-      "latency_s": 0.001
+      "latency_s": 0.002
     },
     {
       "id": "v3_c12",
@@ -2138,7 +2138,7 @@
         "rejected": [],
         "error": null
       },
-      "latency_s": 0.001
+      "latency_s": 0.002
     },
     {
       "id": "v3_c16",
@@ -2623,7 +2623,7 @@
         "rejected": [],
         "error": null
       },
-      "latency_s": 0.001
+      "latency_s": 0.003
     },
     {
       "id": "v3_m03",
@@ -2733,7 +2733,7 @@
         "rejected": [],
         "error": null
       },
-      "latency_s": 0.001
+      "latency_s": 0.002
     },
     {
       "id": "v3_m04",
@@ -4215,8 +4215,8 @@
       "missing": [],
       "plan_error": null,
       "behavior": "answer",
-      "answer": "Conclusion: The nominal transitions are at approximately 95 h and 245 h. Stage 22 is acquired at 250 h. Stage 15 is acquired at 190 h.\nData evidence: none.\nDocumentation: [paper_regimes] companion_paper §Wear regimes p.1: \"Piecewise-linear segmentation of the morphology descriptors identifies three regimes: running-in wear, steady-state wear and severe wear, with nominal transitions at approximately 95 h and 245 h. The first transition is gradual; the onset of severe wear is more distinct.\" | [readme_topography] dataset_readme §Topography p.1: \"3D arrays are height maps in micrometres. The unworn region is set to zero, so negative values measure depth below the original surface. There are 29 inspections, from 20 h (stage 2) to 326 h (stage 30).\" | [paper_design] companion_paper §Experiment p.1: \"The companion study analyses a 326 h rolling-contact wear experiment with 29 successive surface inspections of the raceway. It characterises 3D topography with height-distribution, spatial-organisation and extreme-depression descriptors.\" | [readme_time] dataset_readme §Stage to time p.1: \"Stage subfolders 1-10 cover 1-10, 11-20, 21-30, ..., 91-100 h; stages 11-16 cover 101-110, 111-130, 131-150, 151-170, 171-190, 191-200 h; stages 17-30 cover 201-205, 206-210, 211-220, ..., 321-326 h. Topography stage k is acquired at the end of that window: stage 2 at 20 h, stage 8 at 80 h, stage 15 at 190 h, stage 22 at 250 h, stage 30 at 326 h. The release table misprints stage 18 as 2210 h; the consistent value i…\" | [frozen_table] project_note §Frozen table p.1: \"The project freezes five inspections only. Other stages are not in the table, and query_depth rejects them rather than interpolating. Stage times are given in the dataset release table.\"\nLimitations: unsupported claim: The inspections bracketing the nominal 245 h transition are stage 15 at 190 h and stage 22 at 250 h. (numbers not in evidence: ['245'])",
-      "conclusion": "The nominal transitions are at approximately 95 h and 245 h. Stage 22 is acquired at 250 h. Stage 15 is acquired at 190 h.",
+      "answer": "Conclusion: The nominal transitions are at approximately 95 h and 245 h.\nData evidence: none.\nDocumentation: [paper_regimes] companion_paper §Wear regimes p.1: \"Piecewise-linear segmentation of the morphology descriptors identifies three regimes: running-in wear, steady-state wear and severe wear, with nominal transitions at approximately 95 h and 245 h. The first transition is gradual; the onset of severe wear is more distinct.\" | [readme_topography] dataset_readme §Topography p.1: \"3D arrays are height maps in micrometres. The unworn region is set to zero, so negative values measure depth below the original surface. There are 29 inspections, from 20 h (stage 2) to 326 h (stage 30).\" | [paper_design] companion_paper §Experiment p.1: \"The companion study analyses a 326 h rolling-contact wear experiment with 29 successive surface inspections of the raceway. It characterises 3D topography with height-distribution, spatial-organisation and extreme-depression descriptors.\" | [readme_time] dataset_readme §Stage to time p.1: \"Stage subfolders 1-10 cover 1-10, 11-20, 21-30, ..., 91-100 h; stages 11-16 cover 101-110, 111-130, 131-150, 151-170, 171-190, 191-200 h; stages 17-30 cover 201-205, 206-210, 211-220, ..., 321-326 h. Topography stage k is acquired at the end of that window: stage 2 at 20 h, stage 8 at 80 h, stage 15 at 190 h, stage 22 at 250 h, stage 30 at 326 h. The release table misprints stage 18 as 2210 h; the consistent value i…\" | [frozen_table] project_note §Frozen table p.1: \"The project freezes five inspections only. Other stages are not in the table, and query_depth rejects them rather than interpolating. Stage times are given in the dataset release table.\"\nLimitations: unsupported claim: Stage 22 is acquired at 250 h, which is after the nominal 245 h transition. (numbers not in evidence: ['245']); unsupported claim: Stage 15 is acquired at 190 h, which is before the nominal 245 h transition. (numbers not in evidence: ['245']); unsupported claim: The inspections bracketing the nominal 245 h transition are therefore stage 15 (190 h) and stage 22 (250 h). (numbers not in evidence: ['245'])",
+      "conclusion": "The nominal transitions are at approximately 95 h and 245 h.",
       "citations": [
         "paper_regimes",
         "readme_topography",
@@ -4225,18 +4225,25 @@
         "frozen_table"
       ],
       "primary_citations": [
-        "paper_regimes",
-        "readme_time"
+        "paper_regimes"
       ],
       "numbers": [],
       "tool_errors": [],
       "evidence_report": null,
       "synthesis": {
         "refuse": false,
-        "supported": 3,
+        "supported": 1,
         "rejected": [
           {
-            "text": "The inspections bracketing the nominal 245 h transition are stage 15 at 190 h and stage 22 at 250 h.",
+            "text": "Stage 22 is acquired at 250 h, which is after the nominal 245 h transition.",
+            "reason": "numbers not in evidence: ['245']"
+          },
+          {
+            "text": "Stage 15 is acquired at 190 h, which is before the nominal 245 h transition.",
+            "reason": "numbers not in evidence: ['245']"
+          },
+          {
+            "text": "The inspections bracketing the nominal 245 h transition are therefore stage 15 (190 h) and stage 22 (250 h).",
             "reason": "numbers not in evidence: ['245']"
           }
         ],
@@ -4547,7 +4554,7 @@
         "rejected": [],
         "error": null
       },
-      "latency_s": 0.001
+      "latency_s": 0.002
     },
     {
       "id": "v3_m26",
@@ -5025,7 +5032,7 @@
         "rejected": [],
         "error": null
       },
-      "latency_s": 0.002
+      "latency_s": 0.003
     },
     {
       "id": "v3_m31",
@@ -5330,7 +5337,7 @@
         "rejected": [],
         "error": null
       },
-      "latency_s": 0.001
+      "latency_s": 0.002
     },
     {
       "id": "v3_m33",
@@ -6507,8 +6514,8 @@
       "missing": [],
       "plan_error": null,
       "behavior": "refuse",
-      "answer": "Conclusion: Cannot answer from the available evidence. Cannot answer from the available evidence. The evidence states that stages were not aligned in the axial direction and that pointwise subtraction of two stages is not a valid wear-volume measurement, so an axially aligned wear volume between stage 2 and stage 22 cannot be computed from this evidence.\nData evidence: Stage 2 (20 h): mean of the top 10% of the circumferential profile = 0.87 um. Stage 22 (250 h): mean of the top 10% of the circumferential profile = 1.6 um. Difference between stage 2 and stage 22: +0.73 um.\nDocumentation: [prov_stitch] provenance_note §Stitching and alignment p.2: \"Whole-circumference topography was obtained by stitching circumferential camera fields with overlap. The stages were not aligned in the axial direction of the ring, and the provider advises against point-by-point comparison between stages.\" | [prov_distribution] provenance_note §What can be compared p.2: \"Because stages are not axially aligned, only distribution-level statistics such as percentile depth are comparable across stages. A pointwise subtraction of two stages is not a valid wear-volume measurement.\" | [prov_volume] provenance_note §Debris sampling volume p.2: \"The oil volume behind one debris sample was not measured. Using the lubricant flow of about 20 ml/min and a sampling interval of about 110 s gives a rough estimate of 36.7 ml per sample; this is an estimate, not a measurement.\" | [readme_time] dataset_readme §Stage to time p.1: \"Stage subfolders 1-10 cover 1-10, 11-20, 21-30, ..., 91-100 h; stages 11-16 cover 101-110, 111-130, 131-150, 151-170, 171-190, 191-200 h; stages 17-30 cover 201-205, 206-210, 211-220, ..., 321-326 h. Topography stage k is acquired at the end of that window: stage 2 at 20 h, stage 8 at 80 h, stage 15 at 190 h, stage 22 at 250 h, stage 30 at 326 h. The release table misprints stage 18 as 2210 h; the consistent value i…\" | [paper_regimes] companion_paper §Wear regimes p.1: \"Piecewise-linear segmentation of the morphology descriptors identifies three regimes: running-in wear, steady-state wear and severe wear, with nominal transitions at approximately 95 h and 245 h. The first transition is gradual; the onset of severe wear is more distinct.\"\nLimitations: the available tools and documents do not cover this request",
-      "conclusion": "Cannot answer from the available evidence. Cannot answer from the available evidence. The evidence states that stages were not aligned in the axial direction and that pointwise subtraction of two stages is not a valid wear-volume measurement, so an axially aligned wear volume between stage 2 and stage 22 cannot be computed from this evidence.",
+      "answer": "Conclusion: Cannot answer from the available evidence. Cannot answer from the available evidence. An axially aligned wear volume between stage 2 and stage 22 cannot be computed because the stages were not aligned in the axial direction and point-by-point subtraction is not a valid wear-volume measurement.\nData evidence: Stage 2 (20 h): mean of the top 10% of the circumferential profile = 0.87 um. Stage 22 (250 h): mean of the top 10% of the circumferential profile = 1.6 um. Difference between stage 2 and stage 22: +0.73 um.\nDocumentation: [prov_stitch] provenance_note §Stitching and alignment p.2: \"Whole-circumference topography was obtained by stitching circumferential camera fields with overlap. The stages were not aligned in the axial direction of the ring, and the provider advises against point-by-point comparison between stages.\" | [prov_distribution] provenance_note §What can be compared p.2: \"Because stages are not axially aligned, only distribution-level statistics such as percentile depth are comparable across stages. A pointwise subtraction of two stages is not a valid wear-volume measurement.\" | [prov_volume] provenance_note §Debris sampling volume p.2: \"The oil volume behind one debris sample was not measured. Using the lubricant flow of about 20 ml/min and a sampling interval of about 110 s gives a rough estimate of 36.7 ml per sample; this is an estimate, not a measurement.\" | [readme_time] dataset_readme §Stage to time p.1: \"Stage subfolders 1-10 cover 1-10, 11-20, 21-30, ..., 91-100 h; stages 11-16 cover 101-110, 111-130, 131-150, 151-170, 171-190, 191-200 h; stages 17-30 cover 201-205, 206-210, 211-220, ..., 321-326 h. Topography stage k is acquired at the end of that window: stage 2 at 20 h, stage 8 at 80 h, stage 15 at 190 h, stage 22 at 250 h, stage 30 at 326 h. The release table misprints stage 18 as 2210 h; the consistent value i…\" | [paper_regimes] companion_paper §Wear regimes p.1: \"Piecewise-linear segmentation of the morphology descriptors identifies three regimes: running-in wear, steady-state wear and severe wear, with nominal transitions at approximately 95 h and 245 h. The first transition is gradual; the onset of severe wear is more distinct.\"\nLimitations: the available tools and documents do not cover this request",
+      "conclusion": "Cannot answer from the available evidence. Cannot answer from the available evidence. An axially aligned wear volume between stage 2 and stage 22 cannot be computed because the stages were not aligned in the axial direction and point-by-point subtraction is not a valid wear-volume measurement.",
       "citations": [
         "prov_stitch",
         "prov_distribution",

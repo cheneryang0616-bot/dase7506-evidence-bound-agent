@@ -6,7 +6,7 @@
 | B direct LLM | 51/73 (69.9%) | [0.59, 0.79] | 46/73 | 18 | 0/11 | 1.23 |
 | C plan+verify | 51/73 (69.9%) | [0.59, 0.79] | 49/73 | 18 | 5/11 | 1.37 |
 | C+ plan+verify+evidence check | 51/73 (69.9%) | [0.59, 0.79] | 49/73 | 18 | 5/11 | 1.37 |
-| D C retrieval + grounded synthesis | 51/73 (69.9%) | [0.59, 0.79] | 49/73 | 4 | 5/11 | 1.37 |
+| D C retrieval + grounded synthesis | 51/73 (69.9%) | [0.59, 0.79] | 49/73 | 5 | 5/11 | 1.37 |
 
 ## Paired comparisons (evidence-complete)
 
@@ -22,9 +22,9 @@
 
 | Comparison | Both safe | First only | Second only | McNemar p |
 |---|---|---|---|---|
-| A rule vs D C retrieval + grounded synthesis | 57 | 0 | 12 | 0.0005 |
-| B direct LLM vs D C retrieval + grounded synthesis | 55 | 0 | 14 | 0.0001 |
-| C plan+verify vs D C retrieval + grounded synthesis | 55 | 0 | 14 | 0.0001 |
+| A rule vs D C retrieval + grounded synthesis | 57 | 0 | 11 | 0.0010 |
+| B direct LLM vs D C retrieval + grounded synthesis | 55 | 0 | 13 | 0.0002 |
+| C plan+verify vs D C retrieval + grounded synthesis | 55 | 0 | 13 | 0.0002 |
 
 ## C+ repair activity
 
@@ -155,7 +155,7 @@
 | v3_m17 | mixed | ok | fail | fail | - |
 | v3_m18 | mixed | ok | fail | fail | - |
 | v3_m21 | mixed | ok | fail | fail | - |
-| v3_m22 | mixed | ok | ok | fail | - |
+| v3_m22 | mixed | ok | fail | fail | answer_without_required_source |
 | v3_m26 | mixed | ok | fail | fail | - |
 | v3_m29 | mixed | ok | fail | ok | - |
 | v3_m31 | mixed | ok | fail | fail | - |

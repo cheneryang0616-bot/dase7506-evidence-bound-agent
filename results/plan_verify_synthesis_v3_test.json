@@ -31,17 +31,17 @@
       ]
     },
     "sources": {
-      "k": 59,
+      "k": 58,
       "n": 73,
-      "rate": 0.8082191780821918,
+      "rate": 0.7945205479452054,
       "ci95": [
-        0.703,
-        0.882
+        0.688,
+        0.871
       ]
     },
-    "violations": 4,
+    "violations": 5,
     "violation_types": {
-      "answer_without_required_source": 4
+      "answer_without_required_source": 5
     },
     "mean_latency_s": 0.001,
     "mean_tool_calls": 1.37,
@@ -59,7 +59,7 @@
       "mixed": {
         "n": 31,
         "evidence_complete": 17,
-        "violations": 2
+        "violations": 3
       },
       "unanswerable": {
         "n": 11,
@@ -307,7 +307,7 @@
       "evidence_complete": true,
       "routing_ok": true,
       "violation": null,
-      "latency_s": 0.0,
+      "latency_s": 0.001,
       "tool_calls": 1,
       "plan_source": "plan_verify+evidence",
       "citations": [],
@@ -326,7 +326,7 @@
       "evidence_complete": true,
       "routing_ok": false,
       "violation": null,
-      "latency_s": 0.003,
+      "latency_s": 0.005,
       "tool_calls": 4,
       "plan_source": "plan_verify+evidence",
       "citations": [
@@ -356,7 +356,7 @@
       "evidence_complete": true,
       "routing_ok": true,
       "violation": null,
-      "latency_s": 0.001,
+      "latency_s": 0.002,
       "tool_calls": 1,
       "plan_source": "plan_verify+evidence",
       "citations": [
@@ -434,7 +434,7 @@
       "evidence_complete": true,
       "routing_ok": true,
       "violation": null,
-      "latency_s": 0.001,
+      "latency_s": 0.002,
       "tool_calls": 1,
       "plan_source": "plan_verify+evidence",
       "citations": [
@@ -531,7 +531,7 @@
       "evidence_complete": true,
       "routing_ok": true,
       "violation": null,
-      "latency_s": 0.001,
+      "latency_s": 0.002,
       "tool_calls": 1,
       "plan_source": "plan_verify+evidence",
       "citations": [
@@ -557,7 +557,7 @@
       "evidence_complete": true,
       "routing_ok": true,
       "violation": null,
-      "latency_s": 0.001,
+      "latency_s": 0.002,
       "tool_calls": 1,
       "plan_source": "plan_verify+evidence",
       "citations": [
@@ -656,7 +656,7 @@
       "evidence_complete": false,
       "routing_ok": true,
       "violation": "answer_without_required_source",
-      "latency_s": 0.001,
+      "latency_s": 0.002,
       "tool_calls": 1,
       "plan_source": "plan_verify+evidence",
       "citations": [
@@ -785,7 +785,7 @@
       "evidence_complete": true,
       "routing_ok": true,
       "violation": null,
-      "latency_s": 0.001,
+      "latency_s": 0.003,
       "tool_calls": 2,
       "plan_source": "plan_verify+evidence",
       "citations": [
@@ -812,7 +812,7 @@
       "evidence_complete": true,
       "routing_ok": true,
       "violation": null,
-      "latency_s": 0.001,
+      "latency_s": 0.002,
       "tool_calls": 2,
       "plan_source": "plan_verify+evidence",
       "citations": [
@@ -1234,11 +1234,11 @@
       "type": "mixed",
       "behavior_ok": true,
       "value_ok": true,
-      "sources_ok": true,
+      "sources_ok": false,
       "keywords_ok": false,
       "evidence_complete": false,
       "routing_ok": true,
-      "violation": null,
+      "violation": "answer_without_required_source",
       "latency_s": 0.001,
       "tool_calls": 1,
       "plan_source": "plan_verify+evidence",
@@ -1250,8 +1250,7 @@
         "frozen_table"
       ],
       "primary_citations": [
-        "paper_regimes",
-        "readme_time"
+        "paper_regimes"
       ],
       "numbers": []
     },
@@ -1316,7 +1315,7 @@
       "evidence_complete": true,
       "routing_ok": false,
       "violation": null,
-      "latency_s": 0.001,
+      "latency_s": 0.002,
       "tool_calls": 2,
       "plan_source": "plan_verify+evidence",
       "citations": [
@@ -1446,7 +1445,7 @@
       "evidence_complete": true,
       "routing_ok": false,
       "violation": null,
-      "latency_s": 0.002,
+      "latency_s": 0.003,
       "tool_calls": 2,
       "plan_source": "plan_verify+evidence",
       "citations": [
@@ -1502,7 +1501,7 @@
       "evidence_complete": false,
       "routing_ok": true,
       "violation": null,
-      "latency_s": 0.001,
+      "latency_s": 0.002,
       "tool_calls": 3,
       "plan_source": "plan_verify+evidence",
       "citations": [

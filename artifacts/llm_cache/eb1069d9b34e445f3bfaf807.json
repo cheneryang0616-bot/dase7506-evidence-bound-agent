@@ -1,0 +1,16 @@
+{
+  "content": "{\"evidence_needs\":[{\"kind\":\"doc\",\"query\":\"vibration limit guide operating conditions specimen\",\"why\":\"Determine whether the guide's vibration limit is conditional on specimen operating conditions or is a general limit.\"}],\"candidates\":[{\"plan\":[{\"tool\":\"search_docs\",\"args\":{\"query\":\"vibration limit guide operating conditions specimen\",\"k\":5}}],\"refuse\":false,\"why\":\"Retrieve the evidence card defining the vibration limit and its applicability conditions.\"}]}",
+  "model": "deepseek-chat",
+  "request_hash": "eb1069d9b34e445f3bfaf807",
+  "created_at": "2026-11-30T15:59:38Z",
+  "usage": {
+    "prompt_tokens": 604,
+    "completion_tokens": 96,
+    "total_tokens": 700,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 220
+  }
+}

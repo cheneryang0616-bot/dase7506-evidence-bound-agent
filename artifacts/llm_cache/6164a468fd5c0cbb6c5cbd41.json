@@ -1,0 +1,16 @@
+{
+  "content": "{\"evidence_needs\":[{\"kind\":\"doc\",\"query\":\"stage 1 missing 3D topography release\",\"why\":\"Need the release/scope card explaining why stage 1 is absent from the 3D topography release.\"}],\"candidates\":[{\"plan\":[{\"tool\":\"search_docs\",\"args\":{\"query\":\"stage 1 missing 3D topography release\",\"k\":5}}],\"refuse\":false,\"why\":\"The release-scope card should state whether stage 1 was excluded from the 3D topography release and the reason.\"}]}",
+  "model": "deepseek-chat",
+  "request_hash": "6164a468fd5c0cbb6c5cbd41",
+  "created_at": "2026-11-30T15:58:58Z",
+  "usage": {
+    "prompt_tokens": 603,
+    "completion_tokens": 112,
+    "total_tokens": 715,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 219
+  }
+}

@@ -1,12 +1,12 @@
 {
-  "content": "{\"evidence_needs\":[{\"kind\":\"doc\",\"query\":\"245 h transition inspection bracket\",\"why\":\"Identify which two inspections bracket the nominal 245 h transition.\"}],\"candidates\":[{\"plan\":[{\"tool\":\"search_docs\",\"args\":{\"query\":\"245 h transition inspection bracket\",\"k\":5}}],\"refuse\":false,\"why\":\"The question asks which inspections bracket the 245 h transition; the evidence card should name the bracketing inspections.\"}]}",
+  "content": "{\"evidence_needs\":[{\"kind\":\"doc\",\"query\":\"245 h transition inspection bracket\",\"why\":\"Identify which two inspections bracket the nominal 245 h regime transition\"}],\"candidates\":[{\"plan\":[{\"tool\":\"search_docs\",\"args\":{\"query\":\"245 h transition inspection bracket\",\"k\":5}}],\"refuse\":false,\"why\":\"Document card should name the inspections bracketing the 245 h transition\"}]}",
   "model": "deepseek-chat",
   "request_hash": "2acf07ab7c402217d318e87c",
-  "created_at": "2026-11-30T15:41:52Z",
+  "created_at": "2026-11-30T15:59:42Z",
   "usage": {
     "prompt_tokens": 600,
-    "completion_tokens": 93,
-    "total_tokens": 693,
+    "completion_tokens": 85,
+    "total_tokens": 685,
     "prompt_tokens_details": {
       "cached_tokens": 384
     },

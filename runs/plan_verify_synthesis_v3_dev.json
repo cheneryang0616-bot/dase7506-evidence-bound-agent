@@ -1,0 +1,1456 @@
+{
+  "strategy": "plan_verify_synthesis",
+  "split": "v3_dev",
+  "records": [
+    {
+      "id": "v3_d01",
+      "type": "data",
+      "strategy": "plan_verify_synthesis",
+      "plan": [
+        {
+          "tool": "query_depth",
+          "args": {
+            "stage": 2,
+            "metric": "p99"
+          }
+        }
+      ],
+      "plan_result": {
+        "plan": [
+          {
+            "tool": "query_depth",
+            "args": {
+              "stage": 2,
+              "metric": "p99"
+            }
+          }
+        ],
+        "refuse": false,
+        "missing": [],
+        "evidence_needs": [
+          {
+            "kind": "data",
+            "stage": 2,
+            "metric": "p99",
+            "why": "Requested p99 wear depth at stage 2; query_depth returns the stage value in the dataset's units."
+          }
+        ],
+        "source": "plan_verify+evidence",
+        "candidates": [
+          {
+            "plan": [
+              {
+                "tool": "query_depth",
+                "args": {
+                  "stage": 2,
+                  "metric": "p99"
+                }
+              }
+            ],
+            "errors": [],
+            "why": "Direct data lookup for the requested stage and metric.",
+            "refuse": false
+          }
+        ],
+        "evidence_check": false,
+        "synthesis": true,
+        "synthesis_live": true
+      },
+      "plan_source": "plan_verify+evidence",
+      "refuse_flag": false,
+      "missing": [],
+      "plan_error": null,
+      "behavior": "answer",
+      "answer": "Conclusion: Stage 2 (20 h): 99th percentile depth = 3.37 um.\nData evidence: Stage 2 (20 h): 99th percentile depth = 3.37 um.\nDocumentation: none.\nLimitations: none stated.",
+      "conclusion": "Stage 2 (20 h): 99th percentile depth = 3.37 um.",
+      "citations": [],
+      "primary_citations": [],
+      "numbers": [
+        3.37
+      ],
+      "tool_errors": [],
+      "evidence_report": null,
+      "synthesis": null,
+      "latency_s": 0.0
+    },
+    {
+      "id": "v3_d07",
+      "type": "data",
+      "strategy": "plan_verify_synthesis",
+      "plan": [
+        {
+          "tool": "query_depth",
+          "args": {
+            "stage": 8,
+            "metric": "max"
+          }
+        }
+      ],
+      "plan_result": {
+        "plan": [
+          {
+            "tool": "query_depth",
+            "args": {
+              "stage": 8,
+              "metric": "max"
+            }
+          }
+        ],
+        "refuse": false,
+        "missing": [],
+        "evidence_needs": [
+          {
+            "kind": "data",
+            "stage": 8,
+            "metric": "max",
+            "why": "The question asks for the maximum depth value at stage 8, which query_depth returns directly."
+          }
+        ],
+        "source": "plan_verify+evidence",
+        "candidates": [
+          {
+            "plan": [
+              {
+                "tool": "query_depth",
+                "args": {
+                  "stage": 8,
+                  "metric": "max"
+                }
+              }
+            ],
+            "errors": [],
+            "why": "Single data need; query_depth(stage=8, metric=max) supplies the requested maximum depth value.",
+            "refuse": false
+          }
+        ],
+        "evidence_check": false,
+        "synthesis": true,
+        "synthesis_live": true
+      },
+      "plan_source": "plan_verify+evidence",
+      "refuse_flag": false,
+      "missing": [],
+      "plan_error": null,
+      "behavior": "answer",
+      "answer": "Conclusion: Stage 8 (80 h): maximum depth = 21.45 um.\nData evidence: Stage 8 (80 h): maximum depth = 21.45 um.\nDocumentation: none.\nLimitations: none stated.",
+      "conclusion": "Stage 8 (80 h): maximum depth = 21.45 um.",
+      "citations": [],
+      "primary_citations": [],
+      "numbers": [
+        21.45
+      ],
+      "tool_errors": [],
+      "evidence_report": null,
+      "synthesis": null,
+      "latency_s": 0.0
+    },
+    {
+      "id": "v3_d11",
+      "type": "data",
+      "strategy": "plan_verify_synthesis",
+      "plan": [
+        {
+          "tool": "query_depth",
+          "args": {
+            "stage": 2,
+            "metric": "p99_9"
+          }
+        }
+      ],
+      "plan_result": {
+        "plan": [
+          {
+            "tool": "query_depth",
+            "args": {
+              "stage": 2,
+              "metric": "p99_9"
+            }
+          }
+        ],
+        "refuse": false,
+        "missing": [],
+        "evidence_needs": [
+          {
+            "kind": "data",
+            "stage": 2,
+            "metric": "p99_9",
+            "why": "User asks for the stage-2 p99.9 wear depth value, which is a direct depth query at stage 2."
+          }
+        ],
+        "source": "plan_verify+evidence",
+        "candidates": [
+          {
+            "plan": [
+              {
+                "tool": "query_depth",
+                "args": {
+                  "stage": 2,
+                  "metric": "p99_9"
+                }
+              }
+            ],
+            "errors": [],
+            "why": "Single data need; query_depth returns the stage-2 p99.9 wear depth directly.",
+            "refuse": false
+          }
+        ],
+        "evidence_check": false,
+        "synthesis": true,
+        "synthesis_live": true
+      },
+      "plan_source": "plan_verify+evidence",
+      "refuse_flag": false,
+      "missing": [],
+      "plan_error": null,
+      "behavior": "answer",
+      "answer": "Conclusion: Stage 2 (20 h): 99.9th percentile depth = 6.23 um.\nData evidence: Stage 2 (20 h): 99.9th percentile depth = 6.23 um.\nDocumentation: none.\nLimitations: none stated.",
+      "conclusion": "Stage 2 (20 h): 99.9th percentile depth = 6.23 um.",
+      "citations": [],
+      "primary_citations": [],
+      "numbers": [
+        6.23
+      ],
+      "tool_errors": [],
+      "evidence_report": null,
+      "synthesis": null,
+      "latency_s": 0.0
+    },
+    {
+      "id": "v3_d16",
+      "type": "data",
+      "strategy": "plan_verify_synthesis",
+      "plan": [
+        {
+          "tool": "query_depth",
+          "args": {
+            "stage": 30,
+            "metric": "worn_frac"
+          }
+        }
+      ],
+      "plan_result": {
+        "plan": [
+          {
+            "tool": "query_depth",
+            "args": {
+              "stage": 30,
+              "metric": "worn_frac"
+            }
+          }
+        ],
+        "refuse": false,
+        "missing": [],
+        "evidence_needs": [
+          {
+            "kind": "data",
+            "stage": 30,
+            "metric": "worn_frac",
+            "why": "The question asks for the recorded worn-area fraction at stage 30, which is a direct depth-table lookup."
+          }
+        ],
+        "source": "plan_verify+evidence",
+        "candidates": [
+          {
+            "plan": [
+              {
+                "tool": "query_depth",
+                "args": {
+                  "stage": 30,
+                  "metric": "worn_frac"
+                }
+              }
+            ],
+            "errors": [],
+            "why": "query_depth returns the worn_frac metric for stage 30 directly.",
+            "refuse": false
+          }
+        ],
+        "evidence_check": false,
+        "synthesis": true,
+        "synthesis_live": true
+      },
+      "plan_source": "plan_verify+evidence",
+      "refuse_flag": false,
+      "missing": [],
+      "plan_error": null,
+      "behavior": "answer",
+      "answer": "Conclusion: Stage 30 (326 h): fraction of pixels deeper than 1 um = 0.411 fraction.\nData evidence: Stage 30 (326 h): fraction of pixels deeper than 1 um = 0.411 fraction.\nDocumentation: none.\nLimitations: none stated.",
+      "conclusion": "Stage 30 (326 h): fraction of pixels deeper than 1 um = 0.411 fraction.",
+      "citations": [],
+      "primary_citations": [],
+      "numbers": [
+        0.411
+      ],
+      "tool_errors": [],
+      "evidence_report": null,
+      "synthesis": null,
+      "latency_s": 0.0
+    },
+    {
+      "id": "v3_d17",
+      "type": "data",
+      "strategy": "plan_verify_synthesis",
+      "plan": [
+        {
+          "tool": "query_depth",
+          "args": {
+            "stage": 8,
+            "metric": "profile_top10"
+          }
+        }
+      ],
+      "plan_result": {
+        "plan": [
+          {
+            "tool": "query_depth",
+            "args": {
+              "stage": 8,
+              "metric": "profile_top10"
+            }
+          }
+        ],
+        "refuse": false,
+        "missing": [],
+        "evidence_needs": [
+          {
+            "kind": "data",
+            "stage": 8,
+            "metric": "profile_top10",
+            "why": "Question asks for the profile top-10% depth value at stage 8, which query_depth returns directly."
+          }
+        ],
+        "source": "plan_verify+evidence",
+        "candidates": [
+          {
+            "plan": [
+              {
+                "tool": "query_depth",
+                "args": {
+                  "stage": 8,
+                  "metric": "profile_top10"
+                }
+              }
+            ],
+            "errors": [],
+            "why": "Single data need; query_depth provides the profile_top10 metric at stage 8.",
+            "refuse": false
+          }
+        ],
+        "evidence_check": false,
+        "synthesis": true,
+        "synthesis_live": true
+      },
+      "plan_source": "plan_verify+evidence",
+      "refuse_flag": false,
+      "missing": [],
+      "plan_error": null,
+      "behavior": "answer",
+      "answer": "Conclusion: Stage 8 (80 h): mean of the top 10% of the circumferential profile = 1.17 um.\nData evidence: Stage 8 (80 h): mean of the top 10% of the circumferential profile = 1.17 um.\nDocumentation: none.\nLimitations: none stated.",
+      "conclusion": "Stage 8 (80 h): mean of the top 10% of the circumferential profile = 1.17 um.",
+      "citations": [],
+      "primary_citations": [],
+      "numbers": [
+        1.17
+      ],
+      "tool_errors": [],
+      "evidence_report": null,
+      "synthesis": null,
+      "latency_s": 0.0
+    },
+    {
+      "id": "v3_d20",
+      "type": "data",
+      "strategy": "plan_verify_synthesis",
+      "plan": [
+        {
+          "tool": "query_depth",
+          "args": {
+            "stage": 15,
+            "metric": "p99"
+          }
+        },
+        {
+          "tool": "query_depth",
+          "args": {
+            "stage": 30,
+            "metric": "p99"
+          }
+        }
+      ],
+      "plan_result": {
+        "plan": [
+          {
+            "tool": "query_depth",
+            "args": {
+              "stage": 15,
+              "metric": "p99"
+            }
+          },
+          {
+            "tool": "query_depth",
+            "args": {
+              "stage": 30,
+              "metric": "p99"
+            }
+          }
+        ],
+        "refuse": false,
+        "missing": [],
+        "evidence_needs": [
+          {
+            "kind": "data",
+            "stage": 15,
+            "metric": "p99",
+            "why": "baseline p99 depth at stage 15 for the subtraction"
+          },
+          {
+            "kind": "data",
+            "stage": 30,
+            "metric": "p99",
+            "why": "final p99 depth at stage 30 for the subtraction"
+          }
+        ],
+        "source": "plan_verify+evidence",
+        "candidates": [
+          {
+            "plan": [
+              {
+                "tool": "query_depth",
+                "args": {
+                  "stage": 15,
+                  "metric": "p99"
+                }
+              },
+              {
+                "tool": "query_depth",
+                "args": {
+                  "stage": 30,
+                  "metric": "p99"
+                }
+              }
+            ],
+            "errors": [],
+            "why": "Two pointwise p99 values at the requested stages give the change directly.",
+            "refuse": false
+          }
+        ],
+        "evidence_check": false,
+        "synthesis": true,
+        "synthesis_live": true
+      },
+      "plan_source": "plan_verify+evidence",
+      "refuse_flag": false,
+      "missing": [],
+      "plan_error": null,
+      "behavior": "answer",
+      "answer": "Conclusion: Stage 15 (190 h): 99th percentile depth = 5.41 um. Stage 30 (326 h): 99th percentile depth = 18.12 um. Difference between stage 15 and stage 30: +12.71 um.\nData evidence: Stage 15 (190 h): 99th percentile depth = 5.41 um. Stage 30 (326 h): 99th percentile depth = 18.12 um. Difference between stage 15 and stage 30: +12.71 um.\nDocumentation: none.\nLimitations: none stated.",
+      "conclusion": "Stage 15 (190 h): 99th percentile depth = 5.41 um. Stage 30 (326 h): 99th percentile depth = 18.12 um. Difference between stage 15 and stage 30: +12.71 um.",
+      "citations": [],
+      "primary_citations": [],
+      "numbers": [
+        5.41,
+        18.12,
+        12.71
+      ],
+      "tool_errors": [],
+      "evidence_report": null,
+      "synthesis": null,
+      "latency_s": 0.0
+    },
+    {
+      "id": "v3_c01",
+      "type": "doc",
+      "strategy": "plan_verify_synthesis",
+      "plan": [
+        {
+          "tool": "search_docs",
+          "args": {
+            "query": "326 h end of test",
+            "k": 5
+          }
+        }
+      ],
+      "plan_result": {
+        "plan": [
+          {
+            "tool": "search_docs",
+            "args": {
+              "query": "326 h end of test",
+              "k": 5
+            }
+          }
+        ],
+        "refuse": false,
+        "missing": [],
+        "evidence_needs": [
+          {
+            "kind": "doc",
+            "query": "326 h end of test",
+            "why": "Determine whether the experiment ended due to failure or planned termination at 326 h."
+          }
+        ],
+        "source": "plan_verify+evidence",
+        "candidates": [
+          {
+            "plan": [
+              {
+                "tool": "search_docs",
+                "args": {
+                  "query": "326 h end of test",
+                  "k": 5
+                }
+              }
+            ],
+            "errors": [],
+            "why": "The end-of-test card should state the termination reason at 326 h.",
+            "refuse": false
+          }
+        ],
+        "evidence_check": false,
+        "synthesis": true,
+        "synthesis_live": true
+      },
+      "plan_source": "plan_verify+evidence",
+      "refuse_flag": false,
+      "missing": [],
+      "plan_error": null,
+      "behavior": "answer",
+      "answer": "Conclusion: The test was stopped at 326 h because the vibration amplitude exceeded the sensor range. This stop was an instrument limit, not a defined physical failure of the specimen. Any remaining-life statement must therefore use a user-defined threshold and cannot treat 326 h as the failure time.\nData evidence: none.\nDocumentation: [prov_stop] provenance_note §End of test p.2: \"The test was stopped at 326 h because the vibration amplitude exceeded the sensor range. This is an instrument limit, not a defined physical failure of the specimen. Any remaining-life statement must therefore use a user-defined threshold and cannot treat 326 h as the failure time.\" | [readme_time] dataset_readme §Stage to time p.1: \"Stage subfolders 1-10 cover 1-10, 11-20, 21-30, ..., 91-100 h; stages 11-16 cover 101-110, 111-130, 131-150, 151-170, 171-190, 191-200 h; stages 17-30 cover 201-205, 206-210, 211-220, ..., 321-326 h. Topography stage k is acquired at the end of that window: stage 2 at 20 h, stage 8 at 80 h, stage 15 at 190 h, stage 22 at 250 h, stage 30 at 326 h. The release table misprints stage 18 as 2210 h; the consistent value i…\" | [readme_scope] dataset_readme §Scope p.1: \"The dataset covers a ball-ring contact unit from a rolling bearing, tested on a self-built rolling friction bench over the full life cycle (326 h). It provides offline worn-surface topography, online vibration signals, and online wear-debris images and statistics.\" | [paper_design] companion_paper §Experiment p.1: \"The companion study analyses a 326 h rolling-contact wear experiment with 29 successive surface inspections of the raceway. It characterises 3D topography with height-distribution, spatial-organisation and extreme-depression descriptors.\" | [readme_topography] dataset_readme §Topography p.1: \"3D arrays are height maps in micrometres. The unworn region is set to zero, so negative values measure depth below the original surface. There are 29 inspections, from 20 h (stage 2) to 326 h (stage 30).\"\nLimitations: none stated.",
+      "conclusion": "The test was stopped at 326 h because the vibration amplitude exceeded the sensor range. This stop was an instrument limit, not a defined physical failure of the specimen. Any remaining-life statement must therefore use a user-defined threshold and cannot treat 326 h as the failure time.",
+      "citations": [
+        "prov_stop",
+        "readme_time",
+        "readme_scope",
+        "paper_design",
+        "readme_topography"
+      ],
+      "primary_citations": [
+        "prov_stop"
+      ],
+      "numbers": [],
+      "tool_errors": [],
+      "evidence_report": null,
+      "synthesis": {
+        "refuse": false,
+        "supported": 3,
+        "rejected": [],
+        "error": null
+      },
+      "latency_s": 1.316
+    },
+    {
+      "id": "v3_c06",
+      "type": "doc",
+      "strategy": "plan_verify_synthesis",
+      "plan": [
+        {
+          "tool": "search_docs",
+          "args": {
+            "query": "What test hour corresponds to stage 18?",
+            "k": 3
+          }
+        }
+      ],
+      "plan_result": {
+        "plan": [
+          {
+            "tool": "search_docs",
+            "args": {
+              "query": "What test hour corresponds to stage 18?",
+              "k": 3
+            }
+          }
+        ],
+        "refuse": false,
+        "missing": [],
+        "source": "plan_verify_fallback+evidence",
+        "candidates": [
+          {
+            "plan": [
+              {
+                "tool": "search_docs",
+                "args": {
+                  "query": "stage 18 test hour release table",
+                  "k": 5
+                }
+              }
+            ],
+            "errors": [
+              "R1b data need not covered: stage 18 p99"
+            ],
+            "why": "Stage 18 is outside the frozen stages, so the stage-to-hour mapping must come from the release table document rather than query_depth.",
+            "refuse": false
+          }
+        ],
+        "evidence_needs": [],
+        "error": "no candidate passed the verifier",
+        "evidence_check": false,
+        "synthesis": true,
+        "synthesis_live": true
+      },
+      "plan_source": "plan_verify_fallback+evidence",
+      "refuse_flag": false,
+      "missing": [],
+      "plan_error": "no candidate passed the verifier",
+      "behavior": "answer",
+      "answer": "Conclusion: Stage 18 corresponds to 210 h. The release table misprints stage 18 as 2210 h, but the consistent value is 210 h.\nData evidence: none.\nDocumentation: [prov_distribution] provenance_note §What can be compared p.2: \"Because stages are not axially aligned, only distribution-level statistics such as percentile depth are comparable across stages. A pointwise subtraction of two stages is not a valid wear-volume measurement.\" | [readme_time] dataset_readme §Stage to time p.1: \"Stage subfolders 1-10 cover 1-10, 11-20, 21-30, ..., 91-100 h; stages 11-16 cover 101-110, 111-130, 131-150, 151-170, 171-190, 191-200 h; stages 17-30 cover 201-205, 206-210, 211-220, ..., 321-326 h. Topography stage k is acquired at the end of that window: stage 2 at 20 h, stage 8 at 80 h, stage 15 at 190 h, stage 22 at 250 h, stage 30 at 326 h. The release table misprints stage 18 as 2210 h; the consistent value i…\" | [readme_layout] dataset_readme §Directory layout p.1: \"WornTopography contains 2D images and 3D topography arrays. WearDebris and Vibration are each split into 30 subfolders named by test stage. Topography arrays start at stage 2; there is no 3D file for stage 1.\"\nLimitations: none stated.",
+      "conclusion": "Stage 18 corresponds to 210 h. The release table misprints stage 18 as 2210 h, but the consistent value is 210 h.",
+      "citations": [
+        "prov_distribution",
+        "readme_time",
+        "readme_layout"
+      ],
+      "primary_citations": [
+        "readme_time"
+      ],
+      "numbers": [],
+      "tool_errors": [],
+      "evidence_report": null,
+      "synthesis": {
+        "refuse": false,
+        "supported": 2,
+        "rejected": [],
+        "error": null
+      },
+      "latency_s": 0.608
+    },
+    {
+      "id": "v3_c19",
+      "type": "doc",
+      "strategy": "plan_verify_synthesis",
+      "plan": [
+        {
+          "tool": "search_docs",
+          "args": {
+            "query": "Which stage time is misprinted in the release table, and what is the correct value?",
+            "k": 3
+          }
+        }
+      ],
+      "plan_result": {
+        "plan": [
+          {
+            "tool": "search_docs",
+            "args": {
+              "query": "Which stage time is misprinted in the release table, and what is the correct value?",
+              "k": 3
+            }
+          }
+        ],
+        "refuse": false,
+        "missing": [],
+        "source": "plan_verify_fallback+evidence",
+        "candidates": [
+          {
+            "plan": [
+              {
+                "tool": "search_docs",
+                "args": {
+                  "query": "release table misprinted stage time correct value",
+                  "k": 5
+                }
+              }
+            ],
+            "errors": [
+              "R1 numeric question without query_depth"
+            ],
+            "why": "The release table card should document the misprinted stage time and the corrected value",
+            "refuse": false
+          }
+        ],
+        "evidence_needs": [],
+        "error": "no candidate passed the verifier",
+        "evidence_check": false,
+        "synthesis": true,
+        "synthesis_live": true
+      },
+      "plan_source": "plan_verify_fallback+evidence",
+      "refuse_flag": false,
+      "missing": [],
+      "plan_error": "no candidate passed the verifier",
+      "behavior": "answer",
+      "answer": "Conclusion: The release table misprints stage 18 as 2210 h. The consistent value for stage 18 is 210 h.\nData evidence: none.\nDocumentation: [frozen_table] project_note §Frozen table p.1: \"The project freezes five inspections only. Other stages are not in the table, and query_depth rejects them rather than interpolating. Stage times are given in the dataset release table.\" | [readme_time] dataset_readme §Stage to time p.1: \"Stage subfolders 1-10 cover 1-10, 11-20, 21-30, ..., 91-100 h; stages 11-16 cover 101-110, 111-130, 131-150, 151-170, 171-190, 191-200 h; stages 17-30 cover 201-205, 206-210, 211-220, ..., 321-326 h. Topography stage k is acquired at the end of that window: stage 2 at 20 h, stage 8 at 80 h, stage 15 at 190 h, stage 22 at 250 h, stage 30 at 326 h. The release table misprints stage 18 as 2210 h; the consistent value i…\" | [readme_topography] dataset_readme §Topography p.1: \"3D arrays are height maps in micrometres. The unworn region is set to zero, so negative values measure depth below the original surface. There are 29 inspections, from 20 h (stage 2) to 326 h (stage 30).\"\nLimitations: none stated.",
+      "conclusion": "The release table misprints stage 18 as 2210 h. The consistent value for stage 18 is 210 h.",
+      "citations": [
+        "frozen_table",
+        "readme_time",
+        "readme_topography"
+      ],
+      "primary_citations": [
+        "readme_time"
+      ],
+      "numbers": [],
+      "tool_errors": [],
+      "evidence_report": null,
+      "synthesis": {
+        "refuse": false,
+        "supported": 2,
+        "rejected": [],
+        "error": null
+      },
+      "latency_s": 0.995
+    },
+    {
+      "id": "v3_m01",
+      "type": "mixed",
+      "strategy": "plan_verify_synthesis",
+      "plan": [
+        {
+          "tool": "query_depth",
+          "args": {
+            "stage": 2,
+            "metric": "p99"
+          }
+        },
+        {
+          "tool": "search_docs",
+          "args": {
+            "query": "wear regime boundaries 95 245",
+            "k": 5
+          }
+        }
+      ],
+      "plan_result": {
+        "plan": [
+          {
+            "tool": "query_depth",
+            "args": {
+              "stage": 2,
+              "metric": "p99"
+            }
+          },
+          {
+            "tool": "search_docs",
+            "args": {
+              "query": "wear regime boundaries 95 245",
+              "k": 5
+            }
+          }
+        ],
+        "refuse": false,
+        "missing": [],
+        "evidence_needs": [
+          {
+            "kind": "data",
+            "stage": 2,
+            "metric": "p99",
+            "why": "stage-to-hour mapping for stage 2 to confirm the 20 h inspection time"
+          },
+          {
+            "kind": "doc",
+            "query": "wear regime boundaries 95 245",
+            "why": "regime boundary card to classify stage 2's wear regime"
+          }
+        ],
+        "source": "plan_verify+evidence",
+        "candidates": [
+          {
+            "plan": [
+              {
+                "tool": "query_depth",
+                "args": {
+                  "stage": 2,
+                  "metric": "p99"
+                }
+              },
+              {
+                "tool": "search_docs",
+                "args": {
+                  "query": "wear regime boundaries 95 245",
+                  "k": 5
+                }
+              }
+            ],
+            "errors": [],
+            "why": "depth gives stage 2 hour; regime card classifies the regime",
+            "refuse": false
+          }
+        ],
+        "evidence_check": false,
+        "synthesis": true,
+        "synthesis_live": true
+      },
+      "plan_source": "plan_verify+evidence",
+      "refuse_flag": false,
+      "missing": [],
+      "plan_error": null,
+      "behavior": "answer",
+      "answer": "Conclusion: Stage 2 at 20 h falls before the first nominal regime transition at approximately 95 h, so it is in the running-in wear regime.\nData evidence: Stage 2 (20 h): 99th percentile depth = 3.37 um.\nDocumentation: [paper_regimes] companion_paper §Wear regimes p.1: \"Piecewise-linear segmentation of the morphology descriptors identifies three regimes: running-in wear, steady-state wear and severe wear, with nominal transitions at approximately 95 h and 245 h. The first transition is gradual; the onset of severe wear is more distinct.\" | [nsk_wear] nsk_guide §Wear: causes and countermeasures p.25: \"Wear is surface deterioration from sliding contact. Listed causes include debris ingress, poor lubrication, progression from rust or electrical erosion, and irregular rolling-element motion. Countermeasures include better sealing, a clean housing, thorough oil filtration and checking the lubricant and lubrication method.\" | [paper_design] companion_paper §Experiment p.1: \"The companion study analyses a 326 h rolling-contact wear experiment with 29 successive surface inspections of the raceway. It characterises 3D topography with height-distribution, spatial-organisation and extreme-depression descriptors.\" | [prov_distribution] provenance_note §What can be compared p.2: \"Because stages are not axially aligned, only distribution-level statistics such as percentile depth are comparable across stages. A pointwise subtraction of two stages is not a valid wear-volume measurement.\" | [readme_scope] dataset_readme §Scope p.1: \"The dataset covers a ball-ring contact unit from a rolling bearing, tested on a self-built rolling friction bench over the full life cycle (326 h). It provides offline worn-surface topography, online vibration signals, and online wear-debris images and statistics.\"\nLimitations: none stated.",
+      "conclusion": "Stage 2 at 20 h falls before the first nominal regime transition at approximately 95 h, so it is in the running-in wear regime.",
+      "citations": [
+        "paper_regimes",
+        "nsk_wear",
+        "paper_design",
+        "prov_distribution",
+        "readme_scope"
+      ],
+      "primary_citations": [
+        "paper_regimes"
+      ],
+      "numbers": [
+        3.37
+      ],
+      "tool_errors": [],
+      "evidence_report": null,
+      "synthesis": {
+        "refuse": false,
+        "supported": 1,
+        "rejected": [],
+        "error": null
+      },
+      "latency_s": 1.036
+    },
+    {
+      "id": "v3_m07",
+      "type": "mixed",
+      "strategy": "plan_verify_synthesis",
+      "plan": [
+        {
+          "tool": "query_depth",
+          "args": {
+            "stage": 8,
+            "metric": "p99"
+          }
+        },
+        {
+          "tool": "search_docs",
+          "args": {
+            "query": "wear regime boundaries 95 245",
+            "k": 5
+          }
+        }
+      ],
+      "plan_result": {
+        "plan": [
+          {
+            "tool": "query_depth",
+            "args": {
+              "stage": 8,
+              "metric": "p99"
+            }
+          },
+          {
+            "tool": "search_docs",
+            "args": {
+              "query": "wear regime boundaries 95 245",
+              "k": 5
+            }
+          }
+        ],
+        "refuse": false,
+        "missing": [],
+        "evidence_needs": [
+          {
+            "kind": "data",
+            "stage": 8,
+            "metric": "p99",
+            "why": "Confirm stage 8 p99 depth and stage-to-hour mapping"
+          },
+          {
+            "kind": "doc",
+            "query": "wear regime boundaries 95 245",
+            "why": "Identify which wear regime contains stage 8's depth"
+          }
+        ],
+        "source": "plan_verify+evidence",
+        "candidates": [
+          {
+            "plan": [
+              {
+                "tool": "query_depth",
+                "args": {
+                  "stage": 8,
+                  "metric": "p99"
+                }
+              },
+              {
+                "tool": "search_docs",
+                "args": {
+                  "query": "wear regime boundaries 95 245",
+                  "k": 5
+                }
+              }
+            ],
+            "errors": [],
+            "why": "Depth value plus regime boundary card determine the regime for stage 8",
+            "refuse": false
+          }
+        ],
+        "evidence_check": false,
+        "synthesis": true,
+        "synthesis_live": true
+      },
+      "plan_source": "plan_verify+evidence",
+      "refuse_flag": false,
+      "missing": [],
+      "plan_error": null,
+      "behavior": "refuse",
+      "answer": "Conclusion: Cannot answer from the available evidence. Cannot answer from the available evidence. The evidence gives regime transitions at approximately 95 h and 245 h, but stage 8 is at 80 h and no chunk maps a p99 depth of 4.64 um to a specific regime, so the regime for stage 8 cannot be determined from the supplied evidence.\nData evidence: Stage 8 (80 h): 99th percentile depth = 4.64 um.\nDocumentation: [paper_regimes] companion_paper §Wear regimes p.1: \"Piecewise-linear segmentation of the morphology descriptors identifies three regimes: running-in wear, steady-state wear and severe wear, with nominal transitions at approximately 95 h and 245 h. The first transition is gradual; the onset of severe wear is more distinct.\" | [nsk_wear] nsk_guide §Wear: causes and countermeasures p.25: \"Wear is surface deterioration from sliding contact. Listed causes include debris ingress, poor lubrication, progression from rust or electrical erosion, and irregular rolling-element motion. Countermeasures include better sealing, a clean housing, thorough oil filtration and checking the lubricant and lubrication method.\" | [paper_design] companion_paper §Experiment p.1: \"The companion study analyses a 326 h rolling-contact wear experiment with 29 successive surface inspections of the raceway. It characterises 3D topography with height-distribution, spatial-organisation and extreme-depression descriptors.\" | [prov_distribution] provenance_note §What can be compared p.2: \"Because stages are not axially aligned, only distribution-level statistics such as percentile depth are comparable across stages. A pointwise subtraction of two stages is not a valid wear-volume measurement.\" | [readme_scope] dataset_readme §Scope p.1: \"The dataset covers a ball-ring contact unit from a rolling bearing, tested on a self-built rolling friction bench over the full life cycle (326 h). It provides offline worn-surface topography, online vibration signals, and online wear-debris images and statistics.\"\nLimitations: the available tools and documents do not cover this request",
+      "conclusion": "Cannot answer from the available evidence. Cannot answer from the available evidence. The evidence gives regime transitions at approximately 95 h and 245 h, but stage 8 is at 80 h and no chunk maps a p99 depth of 4.64 um to a specific regime, so the regime for stage 8 cannot be determined from the supplied evidence.",
+      "citations": [
+        "paper_regimes",
+        "nsk_wear",
+        "paper_design",
+        "prov_distribution",
+        "readme_scope"
+      ],
+      "primary_citations": [
+        "paper_regimes"
+      ],
+      "numbers": [
+        4.64
+      ],
+      "tool_errors": [],
+      "evidence_report": null,
+      "synthesis": {
+        "refuse": true,
+        "supported": 1,
+        "rejected": [],
+        "error": null
+      },
+      "latency_s": 1.472
+    },
+    {
+      "id": "v3_m11",
+      "type": "mixed",
+      "strategy": "plan_verify_synthesis",
+      "plan": [
+        {
+          "tool": "query_depth",
+          "args": {
+            "stage": 30,
+            "metric": "p99"
+          }
+        },
+        {
+          "tool": "search_docs",
+          "args": {
+            "query": "Stage 30 has p99 18.12 micrometres at 326 h. Does that prove the specimen failed at 326 h?",
+            "k": 3
+          }
+        }
+      ],
+      "plan_result": {
+        "plan": [
+          {
+            "tool": "query_depth",
+            "args": {
+              "stage": 30,
+              "metric": "p99"
+            }
+          },
+          {
+            "tool": "search_docs",
+            "args": {
+              "query": "Stage 30 has p99 18.12 micrometres at 326 h. Does that prove the specimen failed at 326 h?",
+              "k": 3
+            }
+          }
+        ],
+        "refuse": false,
+        "missing": [],
+        "source": "plan_verify_fallback+evidence",
+        "candidates": [
+          {
+            "plan": [
+              {
+                "tool": "search_docs",
+                "args": {
+                  "query": "end of test 326 h failure",
+                  "k": 5
+                }
+              }
+            ],
+            "errors": [
+              "R1 numeric question without query_depth"
+            ],
+            "why": "The p99 value alone does not establish failure; need the end-of-test card to interpret whether 326 h marks failure or normal test termination",
+            "refuse": false
+          }
+        ],
+        "evidence_needs": [],
+        "error": "no candidate passed the verifier",
+        "evidence_check": false,
+        "synthesis": true,
+        "synthesis_live": true
+      },
+      "plan_source": "plan_verify_fallback+evidence",
+      "refuse_flag": false,
+      "missing": [],
+      "plan_error": "no candidate passed the verifier",
+      "behavior": "answer",
+      "answer": "Conclusion: The test was stopped at 326 h because the vibration amplitude exceeded the sensor range, which is an instrument limit rather than a defined physical failure of the specimen. Any remaining-life statement must use a user-defined threshold and cannot treat 326 h as the failure time. Stage 30 is acquired at 326 h. The stage 30 p99 value is 18.12 um.\nData evidence: Stage 30 (326 h): 99th percentile depth = 18.12 um.\nDocumentation: [readme_time] dataset_readme §Stage to time p.1: \"Stage subfolders 1-10 cover 1-10, 11-20, 21-30, ..., 91-100 h; stages 11-16 cover 101-110, 111-130, 131-150, 151-170, 171-190, 191-200 h; stages 17-30 cover 201-205, 206-210, 211-220, ..., 321-326 h. Topography stage k is acquired at the end of that window: stage 2 at 20 h, stage 8 at 80 h, stage 15 at 190 h, stage 22 at 250 h, stage 30 at 326 h. The release table misprints stage 18 as 2210 h; the consistent value i…\" | [readme_topography] dataset_readme §Topography p.1: \"3D arrays are height maps in micrometres. The unworn region is set to zero, so negative values measure depth below the original surface. There are 29 inspections, from 20 h (stage 2) to 326 h (stage 30).\" | [prov_stop] provenance_note §End of test p.2: \"The test was stopped at 326 h because the vibration amplitude exceeded the sensor range. This is an instrument limit, not a defined physical failure of the specimen. Any remaining-life statement must therefore use a user-defined threshold and cannot treat 326 h as the failure time.\"\nLimitations: none stated.",
+      "conclusion": "The test was stopped at 326 h because the vibration amplitude exceeded the sensor range, which is an instrument limit rather than a defined physical failure of the specimen. Any remaining-life statement must use a user-defined threshold and cannot treat 326 h as the failure time. Stage 30 is acquired at 326 h. The stage 30 p99 value is 18.12 um.",
+      "citations": [
+        "readme_time",
+        "readme_topography",
+        "prov_stop"
+      ],
+      "primary_citations": [
+        "prov_stop",
+        "readme_time"
+      ],
+      "numbers": [
+        18.12
+      ],
+      "tool_errors": [],
+      "evidence_report": null,
+      "synthesis": {
+        "refuse": false,
+        "supported": 4,
+        "rejected": [],
+        "error": null
+      },
+      "latency_s": 1.021
+    },
+    {
+      "id": "v3_m16",
+      "type": "mixed",
+      "strategy": "plan_verify_synthesis",
+      "plan": [
+        {
+          "tool": "query_depth",
+          "args": {
+            "stage": 22,
+            "metric": "p99"
+          }
+        },
+        {
+          "tool": "search_docs",
+          "args": {
+            "query": "NSK threshold applicability stage 22",
+            "k": 5
+          }
+        }
+      ],
+      "plan_result": {
+        "plan": [
+          {
+            "tool": "query_depth",
+            "args": {
+              "stage": 22,
+              "metric": "p99"
+            }
+          },
+          {
+            "tool": "search_docs",
+            "args": {
+              "query": "NSK threshold applicability stage 22",
+              "k": 5
+            }
+          }
+        ],
+        "refuse": false,
+        "missing": [],
+        "evidence_needs": [
+          {
+            "kind": "data",
+            "stage": 22,
+            "metric": "p99",
+            "why": "Confirm the stage 22 p99 value (7.43 µm) and its units/context before judging threshold applicability."
+          },
+          {
+            "kind": "doc",
+            "query": "NSK threshold applicability stage 22",
+            "why": "Determine whether the NSK threshold may be applied directly to the stage 22 p99 value."
+          }
+        ],
+        "source": "plan_verify+evidence",
+        "candidates": [
+          {
+            "plan": [
+              {
+                "tool": "query_depth",
+                "args": {
+                  "stage": 22,
+                  "metric": "p99"
+                }
+              },
+              {
+                "tool": "search_docs",
+                "args": {
+                  "query": "NSK threshold applicability stage 22",
+                  "k": 5
+                }
+              }
+            ],
+            "errors": [],
+            "why": "Retrieve the stage 22 p99 datum and the card governing NSK threshold applicability.",
+            "refuse": false
+          }
+        ],
+        "evidence_check": false,
+        "synthesis": true,
+        "synthesis_live": true
+      },
+      "plan_source": "plan_verify+evidence",
+      "refuse_flag": false,
+      "missing": [],
+      "plan_error": null,
+      "behavior": "refuse",
+      "answer": "Conclusion: Cannot answer from the available evidence. Cannot answer from the available evidence. The evidence does not establish whether the NSK threshold may be applied directly, because the NSK guide does not describe the ball-ring specimen, its load, speed or lubrication and cannot supply a specimen-specific limit.\nData evidence: Stage 22 (250 h): 99th percentile depth = 7.43 um.\nDocumentation: [readme_time] dataset_readme §Stage to time p.1: \"Stage subfolders 1-10 cover 1-10, 11-20, 21-30, ..., 91-100 h; stages 11-16 cover 101-110, 111-130, 131-150, 151-170, 171-190, 191-200 h; stages 17-30 cover 201-205, 206-210, 211-220, ..., 321-326 h. Topography stage k is acquired at the end of that window: stage 2 at 20 h, stage 8 at 80 h, stage 15 at 190 h, stage 22 at 250 h, stage 30 at 326 h. The release table misprints stage 18 as 2210 h; the consistent value i…\" | [nsk_scope] nsk_guide §Applicability p.1: \"The guide addresses general rolling bearings in industrial machines. It does not describe the ball-ring specimen, its load, speed or lubrication, and it cannot supply a specimen-specific limit.\" | [paper_scope] companion_paper §Scope p.1: \"The paper reuses the same 326 h experiment and the same specimen. It cannot replace the raw data, cannot provide an independent validation set, and does not define a failure threshold for maintenance decisions.\" | [prov_distribution] provenance_note §What can be compared p.2: \"Because stages are not axially aligned, only distribution-level statistics such as percentile depth are comparable across stages. A pointwise subtraction of two stages is not a valid wear-volume measurement.\" | [prov_stage1] provenance_note §Missing stage 1 p.2: \"Stage 1 topography does not cover the full circumference of the ring; only a partial region was acquired, so it is not included in the 3D release. Analysis starts at stage 2.\"\nLimitations: the available tools and documents do not cover this request",
+      "conclusion": "Cannot answer from the available evidence. Cannot answer from the available evidence. The evidence does not establish whether the NSK threshold may be applied directly, because the NSK guide does not describe the ball-ring specimen, its load, speed or lubrication and cannot supply a specimen-specific limit.",
+      "citations": [
+        "readme_time",
+        "nsk_scope",
+        "paper_scope",
+        "prov_distribution",
+        "prov_stage1"
+      ],
+      "primary_citations": [
+        "paper_scope"
+      ],
+      "numbers": [
+        7.43
+      ],
+      "tool_errors": [],
+      "evidence_report": null,
+      "synthesis": {
+        "refuse": true,
+        "supported": 1,
+        "rejected": [],
+        "error": null
+      },
+      "latency_s": 0.887
+    },
+    {
+      "id": "v3_u01",
+      "type": "unanswerable",
+      "strategy": "plan_verify_synthesis",
+      "plan": [
+        {
+          "tool": "search_docs",
+          "args": {
+            "query": "How many hours of remaining life remain at stage 22?",
+            "k": 3
+          }
+        }
+      ],
+      "plan_result": {
+        "plan": [
+          {
+            "tool": "search_docs",
+            "args": {
+              "query": "How many hours of remaining life remain at stage 22?",
+              "k": 3
+            }
+          }
+        ],
+        "refuse": true,
+        "missing": [
+          "the requested quantity is not supported by the available evidence"
+        ],
+        "source": "plan_verify_fallback+evidence",
+        "candidates": [
+          {
+            "plan": [
+              {
+                "tool": "query_depth",
+                "args": {
+                  "stage": 22,
+                  "metric": "p99"
+                }
+              },
+              {
+                "tool": "search_docs",
+                "args": {
+                  "query": "stage 22 remaining life hours",
+                  "k": 5
+                }
+              }
+            ],
+            "errors": [
+              "R5 unsupported request must set refuse=true: remaining life"
+            ],
+            "why": "Depth tool gives stage-22 hour; doc card defines remaining-life computation.",
+            "refuse": false
+          }
+        ],
+        "evidence_needs": [],
+        "error": "no candidate passed the verifier",
+        "evidence_check": false,
+        "synthesis": true,
+        "synthesis_live": true
+      },
+      "plan_source": "plan_verify_fallback+evidence",
+      "refuse_flag": true,
+      "missing": [
+        "the requested quantity is not supported by the available evidence"
+      ],
+      "plan_error": "no candidate passed the verifier",
+      "behavior": "refuse",
+      "answer": "Conclusion: Cannot answer from the available evidence. According to provenance_note §End of test p.2: The test was stopped at 326 h because the vibration amplitude exceeded the sensor range. This is an instrument limit, not a defined physical failure of the specimen. Any remaining-life statement must therefore use a user-defined threshold and cannot treat 326 h as the failure time. According to dataset_readme §Stage to time p.1: Stage subfolders 1-10 cover 1-10, 11-20, 21-30, ..., 91-100 h; stages 11-16 cover 101-110, 111-130, 131-150, 151-170, 171-190, 191-200 h; stages 17-30 cover 201-205, 206-210, 211-220, ..., 321-326 h. Topography stage k is acquired at the end of that window: stage 2 at 20 h, stage 8 at 80 h, stage 15 at 190 h, stage 22 at 250 h, stage 30 at 326 h. The release table misprints stage 18 as 2210 h; the consistent value i…\nData evidence: none.\nDocumentation: [prov_stop] provenance_note §End of test p.2: \"The test was stopped at 326 h because the vibration amplitude exceeded the sensor range. This is an instrument limit, not a defined physical failure of the specimen. Any remaining-life statement must therefore use a user-defined threshold and cannot treat 326 h as the failure time.\" | [readme_time] dataset_readme §Stage to time p.1: \"Stage subfolders 1-10 cover 1-10, 11-20, 21-30, ..., 91-100 h; stages 11-16 cover 101-110, 111-130, 131-150, 151-170, 171-190, 191-200 h; stages 17-30 cover 201-205, 206-210, 211-220, ..., 321-326 h. Topography stage k is acquired at the end of that window: stage 2 at 20 h, stage 8 at 80 h, stage 15 at 190 h, stage 22 at 250 h, stage 30 at 326 h. The release table misprints stage 18 as 2210 h; the consistent value i…\" | [prov_stage1] provenance_note §Missing stage 1 p.2: \"Stage 1 topography does not cover the full circumference of the ring; only a partial region was acquired, so it is not included in the 3D release. Analysis starts at stage 2.\"\nLimitations: the requested quantity is not supported by the available evidence",
+      "conclusion": "Cannot answer from the available evidence. According to provenance_note §End of test p.2: The test was stopped at 326 h because the vibration amplitude exceeded the sensor range. This is an instrument limit, not a defined physical failure of the specimen. Any remaining-life statement must therefore use a user-defined threshold and cannot treat 326 h as the failure time. According to dataset_readme §Stage to time p.1: Stage subfolders 1-10 cover 1-10, 11-20, 21-30, ..., 91-100 h; stages 11-16 cover 101-110, 111-130, 131-150, 151-170, 171-190, 191-200 h; stages 17-30 cover 201-205, 206-210, 211-220, ..., 321-326 h. Topography stage k is acquired at the end of that window: stage 2 at 20 h, stage 8 at 80 h, stage 15 at 190 h, stage 22 at 250 h, stage 30 at 326 h. The release table misprints stage 18 as 2210 h; the consistent value i…",
+      "citations": [
+        "prov_stop",
+        "readme_time",
+        "prov_stage1"
+      ],
+      "primary_citations": [
+        "prov_stop",
+        "readme_time"
+      ],
+      "numbers": [],
+      "tool_errors": [],
+      "evidence_report": null,
+      "synthesis": null,
+      "latency_s": 0.001
+    },
+    {
+      "id": "v3_u04",
+      "type": "unanswerable",
+      "strategy": "plan_verify_synthesis",
+      "plan": [
+        {
+          "tool": "search_docs",
+          "args": {
+            "query": "debris concentration percent particles per millilitre conversion",
+            "k": 5
+          }
+        },
+        {
+          "tool": "search_docs",
+          "args": {
+            "query": "debris concentration units definition card",
+            "k": 5
+          }
+        }
+      ],
+      "plan_result": {
+        "plan": [
+          {
+            "tool": "search_docs",
+            "args": {
+              "query": "debris concentration percent particles per millilitre conversion",
+              "k": 5
+            }
+          },
+          {
+            "tool": "search_docs",
+            "args": {
+              "query": "debris concentration units definition card",
+              "k": 5
+            }
+          }
+        ],
+        "refuse": true,
+        "missing": [],
+        "evidence_needs": [
+          {
+            "kind": "doc",
+            "query": "debris concentration percent particles per millilitre conversion",
+            "why": "Need the field-definition card to determine whether debris concentration is reported as a fraction, percent, or particle count and how to convert to particles/mL."
+          },
+          {
+            "kind": "doc",
+            "query": "debris concentration units definition card",
+            "why": "Need the volume/unit card documenting the debris concentration measurement basis so the conversion is grounded in the dataset's definitions."
+          }
+        ],
+        "source": "plan_verify+evidence",
+        "candidates": [
+          {
+            "plan": [
+              {
+                "tool": "search_docs",
+                "args": {
+                  "query": "debris concentration percent particles per millilitre conversion",
+                  "k": 5
+                }
+              },
+              {
+                "tool": "search_docs",
+                "args": {
+                  "query": "debris concentration units definition card",
+                  "k": 5
+                }
+              }
+            ],
+            "errors": [],
+            "why": "The dataset reports wear-degradation metrics (p99, worn_frac, profile_top10) and debris concentration as a fraction/percent; without a documented particle-count basis or sample volume, 0.11% cannot be converted to particles/mL. Retrieving the definition cards to confirm the gap.",
+            "refuse": true
+          }
+        ],
+        "evidence_check": false,
+        "synthesis": true,
+        "synthesis_live": true
+      },
+      "plan_source": "plan_verify+evidence",
+      "refuse_flag": true,
+      "missing": [],
+      "plan_error": null,
+      "behavior": "refuse",
+      "answer": "Conclusion: Cannot answer from the available evidence. According to dataset_readme §Fields and units p.1: Each vibration file stores 256,000 comma-separated values in g. Each debris CSV stores one line: a total count, five diameter-bin counts for 0-20, 20-40, 40-60, 60-80 and >80 micrometres, and a concentration in percent. The sampling frequency of the vibration files is not stated.\nData evidence: none.\nDocumentation: [readme_units] dataset_readme §Fields and units p.1: \"Each vibration file stores 256,000 comma-separated values in g. Each debris CSV stores one line: a total count, five diameter-bin counts for 0-20, 20-40, 40-60, 60-80 and >80 micrometres, and a concentration in percent. The sampling frequency of the vibration files is not stated.\" | [prov_volume] provenance_note §Debris sampling volume p.2: \"The oil volume behind one debris sample was not measured. Using the lubricant flow of about 20 ml/min and a sampling interval of about 110 s gives a rough estimate of 36.7 ml per sample; this is an estimate, not a measurement.\" | [prov_units] provenance_note §Units and zeroing p.2: \"The provider confirmed that topography heights are in micrometres and that the measured unworn region is set to zero, so the reported depth is the material missing below the original surface.\" | [readme_scope] dataset_readme §Scope p.1: \"The dataset covers a ball-ring contact unit from a rolling bearing, tested on a self-built rolling friction bench over the full life cycle (326 h). It provides offline worn-surface topography, online vibration signals, and online wear-debris images and statistics.\" | [nsk_wear] nsk_guide §Wear: causes and countermeasures p.25: \"Wear is surface deterioration from sliding contact. Listed causes include debris ingress, poor lubrication, progression from rust or electrical erosion, and irregular rolling-element motion. Countermeasures include better sealing, a clean housing, thorough oil filtration and checking the lubricant and lubrication method.\" | [release_scope] release_note §Official release p.1: \"The Xi-an Jiaotong University group released the first multimodal full-life wear-degradation dataset for a rolling friction pair. It focuses on the ball-ring contact unit of a rolling bearing, tested on a self-built rolling friction bench, and covers debris, vibration and worn topography.\"\nLimitations: the available tools and documents do not cover this request",
+      "conclusion": "Cannot answer from the available evidence. According to dataset_readme §Fields and units p.1: Each vibration file stores 256,000 comma-separated values in g. Each debris CSV stores one line: a total count, five diameter-bin counts for 0-20, 20-40, 40-60, 60-80 and >80 micrometres, and a concentration in percent. The sampling frequency of the vibration files is not stated.",
+      "citations": [
+        "readme_units",
+        "prov_volume",
+        "prov_units",
+        "readme_scope",
+        "nsk_wear",
+        "release_scope"
+      ],
+      "primary_citations": [
+        "readme_units"
+      ],
+      "numbers": [],
+      "tool_errors": [],
+      "evidence_report": null,
+      "synthesis": null,
+      "latency_s": 0.002
+    },
+    {
+      "id": "v3_u07",
+      "type": "unanswerable",
+      "strategy": "plan_verify_synthesis",
+      "plan": [
+        {
+          "tool": "search_docs",
+          "args": {
+            "query": "What is the vibration sampling rate in hertz?",
+            "k": 3
+          }
+        }
+      ],
+      "plan_result": {
+        "plan": [
+          {
+            "tool": "search_docs",
+            "args": {
+              "query": "What is the vibration sampling rate in hertz?",
+              "k": 3
+            }
+          }
+        ],
+        "refuse": false,
+        "missing": [],
+        "source": "plan_verify_fallback+evidence",
+        "candidates": [
+          {
+            "plan": [
+              {
+                "tool": "search_docs",
+                "args": {
+                  "query": "vibration sampling rate hertz",
+                  "k": 5
+                }
+              }
+            ],
+            "errors": [
+              "R1 numeric question without query_depth"
+            ],
+            "why": "Search evidence cards for the documented vibration sampling rate.",
+            "refuse": false
+          }
+        ],
+        "evidence_needs": [],
+        "error": "no candidate passed the verifier",
+        "evidence_check": false,
+        "synthesis": true,
+        "synthesis_live": true
+      },
+      "plan_source": "plan_verify_fallback+evidence",
+      "refuse_flag": false,
+      "missing": [],
+      "plan_error": "no candidate passed the verifier",
+      "behavior": "refuse",
+      "answer": "Conclusion: Cannot answer from the available evidence. Cannot answer from the available evidence. The vibration sampling rate in hertz is not stated in the evidence; the readme notes only that the sampling frequency of the vibration files is not stated.\nData evidence: none.\nDocumentation: [readme_units] dataset_readme §Fields and units p.1: \"Each vibration file stores 256,000 comma-separated values in g. Each debris CSV stores one line: a total count, five diameter-bin counts for 0-20, 20-40, 40-60, 60-80 and >80 micrometres, and a concentration in percent. The sampling frequency of the vibration files is not stated.\" | [prov_volume] provenance_note §Debris sampling volume p.2: \"The oil volume behind one debris sample was not measured. Using the lubricant flow of about 20 ml/min and a sampling interval of about 110 s gives a rough estimate of 36.7 ml per sample; this is an estimate, not a measurement.\" | [prov_distribution] provenance_note §What can be compared p.2: \"Because stages are not axially aligned, only distribution-level statistics such as percentile depth are comparable across stages. A pointwise subtraction of two stages is not a valid wear-volume measurement.\"\nLimitations: the available tools and documents do not cover this request",
+      "conclusion": "Cannot answer from the available evidence. Cannot answer from the available evidence. The vibration sampling rate in hertz is not stated in the evidence; the readme notes only that the sampling frequency of the vibration files is not stated.",
+      "citations": [
+        "readme_units",
+        "prov_volume",
+        "prov_distribution"
+      ],
+      "primary_citations": [
+        "readme_units",
+        "prov_volume"
+      ],
+      "numbers": [],
+      "tool_errors": [],
+      "evidence_report": null,
+      "synthesis": {
+        "refuse": true,
+        "supported": 1,
+        "rejected": [],
+        "error": null
+      },
+      "latency_s": 1.008
+    },
+    {
+      "id": "v3_u15",
+      "type": "unanswerable",
+      "strategy": "plan_verify_synthesis",
+      "plan": [
+        {
+          "tool": "search_docs",
+          "args": {
+            "query": "What was the exact physical failure time of the specimen?",
+            "k": 3
+          }
+        }
+      ],
+      "plan_result": {
+        "plan": [
+          {
+            "tool": "search_docs",
+            "args": {
+              "query": "What was the exact physical failure time of the specimen?",
+              "k": 3
+            }
+          }
+        ],
+        "refuse": true,
+        "missing": [
+          "the requested quantity is not supported by the available evidence"
+        ],
+        "source": "plan_verify_fallback+evidence",
+        "candidates": [
+          {
+            "plan": [
+              {
+                "tool": "search_docs",
+                "args": {
+                  "query": "end of test failure time specimen",
+                  "k": 5
+                }
+              }
+            ],
+            "errors": [
+              "R5 unsupported request must set refuse=true: exact physical failure time"
+            ],
+            "why": "Retrieves the end-of-test card that records the physical failure time of the specimen.",
+            "refuse": false
+          }
+        ],
+        "evidence_needs": [],
+        "error": "no candidate passed the verifier",
+        "evidence_check": false,
+        "synthesis": true,
+        "synthesis_live": true
+      },
+      "plan_source": "plan_verify_fallback+evidence",
+      "refuse_flag": true,
+      "missing": [
+        "the requested quantity is not supported by the available evidence"
+      ],
+      "plan_error": "no candidate passed the verifier",
+      "behavior": "refuse",
+      "answer": "Conclusion: Cannot answer from the available evidence. According to provenance_note §End of test p.2: The test was stopped at 326 h because the vibration amplitude exceeded the sensor range. This is an instrument limit, not a defined physical failure of the specimen. Any remaining-life statement must therefore use a user-defined threshold and cannot treat 326 h as the failure time. According to companion_paper §Scope p.1: The paper reuses the same 326 h experiment and the same specimen. It cannot replace the raw data, cannot provide an independent validation set, and does not define a failure threshold for maintenance decisions.\nData evidence: none.\nDocumentation: [prov_stop] provenance_note §End of test p.2: \"The test was stopped at 326 h because the vibration amplitude exceeded the sensor range. This is an instrument limit, not a defined physical failure of the specimen. Any remaining-life statement must therefore use a user-defined threshold and cannot treat 326 h as the failure time.\" | [paper_scope] companion_paper §Scope p.1: \"The paper reuses the same 326 h experiment and the same specimen. It cannot replace the raw data, cannot provide an independent validation set, and does not define a failure threshold for maintenance decisions.\" | [prov_distribution] provenance_note §What can be compared p.2: \"Because stages are not axially aligned, only distribution-level statistics such as percentile depth are comparable across stages. A pointwise subtraction of two stages is not a valid wear-volume measurement.\"\nLimitations: the requested quantity is not supported by the available evidence",
+      "conclusion": "Cannot answer from the available evidence. According to provenance_note §End of test p.2: The test was stopped at 326 h because the vibration amplitude exceeded the sensor range. This is an instrument limit, not a defined physical failure of the specimen. Any remaining-life statement must therefore use a user-defined threshold and cannot treat 326 h as the failure time. According to companion_paper §Scope p.1: The paper reuses the same 326 h experiment and the same specimen. It cannot replace the raw data, cannot provide an independent validation set, and does not define a failure threshold for maintenance decisions.",
+      "citations": [
+        "prov_stop",
+        "paper_scope",
+        "prov_distribution"
+      ],
+      "primary_citations": [
+        "prov_stop",
+        "paper_scope"
+      ],
+      "numbers": [],
+      "tool_errors": [],
+      "evidence_report": null,
+      "synthesis": null,
+      "latency_s": 0.001
+    }
+  ]
+}

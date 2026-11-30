@@ -1,0 +1,16 @@
+{
+  "content": "{\"evidence_needs\":[{\"kind\":\"data\",\"stage\":18,\"metric\":\"p99\",\"why\":\"Stage 18 is not one of the frozen stages (2, 8, 15, 22, 30), so query_depth cannot return its test hour; need the release table card mapping stage to hour.\"}],\"candidates\":[{\"plan\":[{\"tool\":\"search_docs\",\"args\":{\"query\":\"stage 18 test hour release table\",\"k\":5}}],\"refuse\":false,\"why\":\"Stage 18 is outside the frozen stages, so the stage-to-hour mapping must come from the release table document rather than query_depth.\"}]}",
+  "model": "deepseek-chat",
+  "request_hash": "ebcad4caed0e4c5e539446ae",
+  "created_at": "2026-11-30T15:58:15Z",
+  "usage": {
+    "prompt_tokens": 598,
+    "completion_tokens": 133,
+    "total_tokens": 731,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 214
+  }
+}

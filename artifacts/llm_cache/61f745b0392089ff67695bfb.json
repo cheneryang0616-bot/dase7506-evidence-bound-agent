@@ -1,0 +1,16 @@
+{
+  "content": "{\"evidence_needs\":[{\"kind\":\"doc\",\"query\":\"concentration particles per ml field definition\",\"why\":\"Need the field-definition card to know the reported concentration unit and how to convert to particles per ml.\"},{\"kind\":\"doc\",\"query\":\"concentration volume unit conversion card\",\"why\":\"Need the volume/unit card to determine the particles-per-ml correspondence.\"}],\"candidates\":[{\"plan\":[{\"tool\":\"search_docs\",\"args\":{\"query\":\"concentration particles per ml field definition\",\"k\":5}},{\"tool\":\"search_docs\",\"args\":{\"query\":\"concentration volume unit conversion card\",\"k\":5}}],\"refuse\":false,\"why\":\"Retrieve field-definition and volume/unit cards to resolve the concentration-to-particles-per-ml conversion.\"}]}",
+  "model": "deepseek-chat",
+  "request_hash": "61f745b0392089ff67695bfb",
+  "created_at": "2026-11-30T16:00:09Z",
+  "usage": {
+    "prompt_tokens": 600,
+    "completion_tokens": 159,
+    "total_tokens": 759,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 216
+  }
+}

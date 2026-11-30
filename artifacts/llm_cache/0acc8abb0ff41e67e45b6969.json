@@ -1,12 +1,12 @@
 {
-  "content": "{\"evidence_needs\":[{\"kind\":\"doc\",\"query\":\"stage 10 release table depth\",\"why\":\"Stage 10 is not one of the five frozen stages (2, 8, 15, 22, 30), so query_depth cannot return it; the release table card may define stage 10 depth or explain the gap.\"}],\"candidates\":[{\"plan\":[{\"tool\":\"search_docs\",\"args\":{\"query\":\"stage 10 release table depth\",\"k\":5}}],\"refuse\":true,\"why\":\"query_depth only supports stages 2, 8, 15, 22, 30; stage 10 p99 is not retrievable from the depth tool, so the request cannot be answered without inventing a value.\"}]}",
+  "content": "{\"evidence_needs\":[{\"kind\":\"data\",\"stage\":10,\"metric\":\"p99\",\"why\":\"Stage 10 is not one of the frozen stages (2, 8, 15, 22, 30), so the depth tool cannot return it; need to check whether any evidence card covers stage 10 or the release table.\"}],\"candidates\":[{\"plan\":[{\"tool\":\"search_docs\",\"args\":{\"query\":\"stage 10 p99 depth release table\",\"k\":5}}],\"refuse\":true,\"why\":\"query_depth only supports stages 2, 8, 15, 22, 30; stage 10 is not a frozen stage, so the p99 depth at stage 10 cannot be retrieved without inventing a value. Retrieving the release table card to explain the gap.\"}]}",
   "model": "deepseek-chat",
   "request_hash": "0acc8abb0ff41e67e45b6969",
-  "created_at": "2026-11-30T15:49:23Z",
+  "created_at": "2026-11-30T16:00:16Z",
   "usage": {
     "prompt_tokens": 600,
-    "completion_tokens": 155,
-    "total_tokens": 755,
+    "completion_tokens": 170,
+    "total_tokens": 770,
     "prompt_tokens_details": {
       "cached_tokens": 384
     },

@@ -1,0 +1,16 @@
+{
+  "content": "{\"evidence_needs\":[{\"kind\":\"doc\",\"query\":\"axial alignment between stages wear volume\",\"why\":\"Determines whether surfaces from different stages are axially aligned, which is required before any pointwise subtraction.\"},{\"kind\":\"doc\",\"query\":\"wear volume field definition computation\",\"why\":\"Defines how wear volume is computed and whether it relies on aligned surface differences.\"}],\"candidates\":[{\"plan\":[{\"tool\":\"search_docs\",\"args\":{\"query\":\"axial alignment between stages wear volume\",\"k\":5}},{\"tool\":\"search_docs\",\"args\":{\"query\":\"wear volume field definition computation\",\"k\":5}}],\"refuse\":false,\"why\":\"Two document needs cover alignment requirements and the volume definition; no depth query is needed since no stage metric is requested.\"}]}",
+  "model": "deepseek-chat",
+  "request_hash": "057b6c7cc5a2c556374f3289",
+  "created_at": "2026-11-30T16:00:01Z",
+  "usage": {
+    "prompt_tokens": 604,
+    "completion_tokens": 157,
+    "total_tokens": 761,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 220
+  }
+}

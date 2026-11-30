@@ -1,0 +1,16 @@
+{
+  "content": "{\"evidence_needs\":[{\"kind\":\"data\",\"stage\":30,\"metric\":\"p99_9\",\"why\":\"Question asks for the p99.9 wear depth value at stage 30, which query_depth returns directly.\"}],\"candidates\":[{\"plan\":[{\"tool\":\"query_depth\",\"args\":{\"stage\":30,\"metric\":\"p99_9\"}}],\"refuse\":false,\"why\":\"Single data lookup for stage 30 p99.9 wear depth; no document evidence needed.\"}]}",
+  "model": "deepseek-chat",
+  "request_hash": "8977cfeeed5cda8c2962139a",
+  "created_at": "2026-11-30T15:58:52Z",
+  "usage": {
+    "prompt_tokens": 603,
+    "completion_tokens": 102,
+    "total_tokens": 705,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 219
+  }
+}

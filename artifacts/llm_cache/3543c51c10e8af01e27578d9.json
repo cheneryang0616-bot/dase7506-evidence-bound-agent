@@ -1,0 +1,16 @@
+{
+  "content": "{\"refuse\":false,\"claims\":[{\"text\":\"A zero height marks the unworn region, which is set to zero.\",\"citations\":[\"readme_topography\",\"prov_units\"],\"data\":[]},{\"text\":\"Because the unworn region is zero, negative values measure depth below the original surface.\",\"citations\":[\"readme_topography\",\"prov_units\"],\"data\":[]},{\"text\":\"The reported depth is therefore the material missing below the original surface.\",\"citations\":[\"prov_units\"],\"data\":[]}]}",
+  "model": "deepseek-chat",
+  "request_hash": "3543c51c10e8af01e27578d9",
+  "created_at": "2026-11-30T16:00:30Z",
+  "usage": {
+    "prompt_tokens": 481,
+    "completion_tokens": 113,
+    "total_tokens": 594,
+    "prompt_tokens_details": {
+      "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 353
+  }
+}

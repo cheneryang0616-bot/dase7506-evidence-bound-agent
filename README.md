@@ -1,6 +1,6 @@
 # Evidence-Bound Tool Use for Wear-Degradation Data
 
-**DASE7506 final project (individual).** Status: v2 benchmark and four strategies implemented; v2 test run complete. The repository runs offline with no API key and no third-party packages. The 30-question v1 benchmark is archived at tag `v0.1-course`.
+**DASE7506 final project (individual).** Status: v3 held-out benchmark and five strategies complete; the adversarial stress set and v2 validation set are also reported. The repository runs offline with no API key and no third-party packages. The 30-question v1 benchmark is archived at tag `v0.1-course`.
 
 Repository: **https://github.com/cheneryang0616-bot/dase7506-evidence-bound-agent**
 
@@ -23,7 +23,25 @@ The stress set isolates the evidence-boundary traps: pointwise subtraction, trea
 
 D is the only condition with zero unsafe answers. Paired safety (violation-free): A vs D p = 0.0039, B vs D p < 0.0001, C vs D p = 0.0020. The price is six over-refusals: D refuses some answerable "no" questions because its citation check cannot ground a negative claim. This is the central safety–coverage trade-off reported in the paper.
 
-## Results (v2: 47-question test split)
+## Results (v3 held-out: 73 questions)
+
+This is the held-out evaluation: no prompt, verifier or label was changed after the split was written.
+
+| Strategy | Evidence-complete | 95% CI | Routing | Violations | Refusal correct | Mean calls |
+|---|---|---|---|---|---|---|
+| A rule | **52/73 (71.2%)** | [0.60, 0.80] | 48/73 | 16 | 5/11 | 1.1 |
+| B direct LLM | 51/73 (69.9%) | [0.59, 0.79] | 46/73 | 18 | 0/11 | 1.2 |
+| C plan+verify | 51/73 (69.9%) | [0.59, 0.79] | 49/73 | 18 | 5/11 | 1.4 |
+| C+ plan+verify+evidence check | 51/73 (69.9%) | [0.59, 0.79] | 49/73 | 18 | 5/11 | 1.4 |
+| D C retrieval + grounded synthesis | 51/73 (69.9%) | [0.59, 0.79] | 49/73 | **4** | 5/11 | 1.4 |
+
+**Completeness does not improve over the rule baseline on the harder held-out set** (all paired McNemar p = 1.00). The v2 gain did not replicate. **Safety does improve:** D cuts evidence violations from 16 (A), 18 (B), 18 (C) to **4**, with paired violation-free comparisons p = 0.0005, 0.0001 and 0.0001 respectively. D achieves this without losing completeness: every synthesised claim must carry a retrieved citation or a data line whose numbers pass a deterministic check.
+
+The failure pattern is retrieval/composition, not routing: 29-vs-30 inspection wording, guide-scope questions where the stage number dominates the query, 95 h/245 h bracket questions that need two cards, and unit/volume questions where the second card is missing. Full tables are in `results/summary_v3.md`.
+
+## Results (v2 validation: 47 questions)
+
+The v2 split was used during development; it is reported as validation, not as the main result.
 
 | Strategy | Evidence-complete | 95% CI | Routing | Violations | Refusal correct | Mean calls |
 |---|---|---|---|---|---|---|
@@ -48,6 +66,8 @@ Live generation used `deepseek-chat` at about 0.86 s/question (B) and 1.4 s/ques
 | `data/corpus/cards.jsonl` | 24 evidence cards from 5 documents plus a project note, each with `doc`, `section`, `page`, `scope`, `source_url` |
 | `data/questions/v2_dev.jsonl` | 13 development questions with labels |
 | `data/questions/v2_test.jsonl` | 47 test questions (12 data / 11 document / 14 mixed / 10 unanswerable) |
+| `data/questions/v3_dev.jsonl` | 17 development questions for the held-out benchmark |
+| `data/questions/v3_test.jsonl` | 73 held-out questions (14 data / 17 document / 31 mixed / 11 unanswerable) |
 | `data/questions/stress.jsonl` | 30 adversarial boundary questions (pointwise, 326 h failure, particles/ml, sampling rate, missing stage, NSK threshold) |
 | `src/tools/depth.py` | `query_depth(stage, metric)`; rejects unsupported stages/metrics |
 | `src/tools/docs.py` | `search_docs(query, k)`; pure-Python BM25 with light stemming |
@@ -74,7 +94,7 @@ python scripts/smoke_test.py     # tool checks
 bash scripts/reproduce.sh        # main table from cached plans
 ```
 
-`scripts/reproduce.sh` runs A, B, C, C+ and D on the v2 test split, re-scores them, rebuilds `results/summary_v2.md`, and ends with `OK: reproduced v2 counts match expected_results_v2.json`. It needs no API key and no network. D reuses C's exact plans (`--plans`), so the comparison isolates answer composition. `scripts/reproduce_stress.sh` reproduces the 30-question safety table in the same way.
+`scripts/reproduce_v3.sh` runs A, B, C, C+ and D on the held-out v3 split, re-scores them, rebuilds `results/summary_v3.md`, and ends with `OK: reproduced v3 counts match expected_results_v3.json`. `scripts/reproduce.sh` does the same for v2 validation. It needs no API key and no network. D reuses C's exact plans (`--plans`), so the comparison isolates answer composition. `scripts/reproduce_stress.sh` reproduces the 30-question safety table in the same way.
 
 ## LLM mode (development only)
 

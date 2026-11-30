@@ -1,0 +1,16 @@
+{
+  "content": "{\"refuse\":false,\"claims\":[{\"text\":\"The NSK guide addresses general rolling bearings in industrial machines and does not describe the ball-ring specimen, its load, speed or lubrication.\",\"citations\":[\"nsk_scope\"],\"data\":[]},{\"text\":\"The dataset covers a ball-ring contact unit from a rolling bearing tested on a self-built rolling friction bench over the full life cycle (326 h).\",\"citations\":[\"readme_scope\"],\"data\":[]},{\"text\":\"The released dataset focuses on the ball-ring contact unit of a rolling bearing, tested on a self-built rolling friction bench, covering debris, vibration and worn topography.\",\"citations\":[\"release_scope\"],\"data\":[]}]}",
+  "model": "deepseek-chat",
+  "request_hash": "0c32be27a33ef7dda636bc29",
+  "created_at": "2026-11-30T16:01:08Z",
+  "usage": {
+    "prompt_tokens": 529,
+    "completion_tokens": 148,
+    "total_tokens": 677,
+    "prompt_tokens_details": {
+      "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 401
+  }
+}

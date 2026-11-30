@@ -1,0 +1,16 @@
+{
+  "content": "{\"evidence_needs\":[{\"kind\":\"data\",\"stage\":22,\"metric\":\"max\",\"why\":\"Question asks for the maximum depth recorded at stage 22, which query_depth returns directly.\"}],\"candidates\":[{\"plan\":[{\"tool\":\"query_depth\",\"args\":{\"stage\":22,\"metric\":\"max\"}}],\"refuse\":false,\"why\":\"Single data need; query_depth(stage 22, max) supplies the requested maximum depth.\"}]}",
+  "model": "deepseek-chat",
+  "request_hash": "018f8945e4d453c79ccdb2c7",
+  "created_at": "2026-11-30T15:58:48Z",
+  "usage": {
+    "prompt_tokens": 599,
+    "completion_tokens": 92,
+    "total_tokens": 691,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 215
+  }
+}

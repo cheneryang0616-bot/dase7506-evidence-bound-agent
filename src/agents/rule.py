@@ -24,7 +24,7 @@ REFUSE_WORDS = (
 
 
 def _stages(q: str) -> list[int]:
-    return [int(x) for x in re.findall(r"stage\s*(\d+)", q)]
+    return [int(x) for x in re.findall(r"stage[-\s]*(\d+)", q)]
 
 
 def _metric(q: str) -> str:
@@ -54,7 +54,7 @@ def plan(question: str) -> dict:
         if bad:
             refuse = True
             missing.append(f"depth data for stage(s) {bad}; only stages {list(VALID_STAGES)} are frozen")
-        elif "highest" in q or "maximum p99" in q or "which stage" in q:
+        elif "highest" in q or "maximum p99" in q:
             calls.extend({"tool": "query_depth", "args": {"stage": s, "metric": metric}} for s in VALID_STAGES)
         elif len(stages) >= 2:
             calls.extend({"tool": "query_depth", "args": {"stage": s, "metric": metric}} for s in stages[:2])

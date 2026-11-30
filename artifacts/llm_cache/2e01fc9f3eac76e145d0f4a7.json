@@ -1,0 +1,16 @@
+{
+  "content": "{\"plan\":[{\"tool\":\"query_depth\",\"args\":{\"stage\":2,\"metric\":\"p99\"}},{\"tool\":\"search_docs\",\"args\":{\"query\":\"wear regime p99 depth micrometres stage classification\",\"k\":5}}],\"refuse\":false,\"missing\":[]}",
+  "model": "deepseek-chat",
+  "request_hash": "2e01fc9f3eac76e145d0f4a7",
+  "created_at": "2026-11-30T16:02:06Z",
+  "usage": {
+    "prompt_tokens": 275,
+    "completion_tokens": 57,
+    "total_tokens": 332,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 275
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "content": "{\"evidence_needs\":[{\"kind\":\"data\",\"stage\":22,\"metric\":\"p99\",\"why\":\"Stage-to-hour mapping is returned by query_depth for stage 22, giving the hour at that stage.\"},{\"kind\":\"doc\",\"query\":\"stage 22 remaining life hours\",\"why\":\"Need the card defining how remaining life is computed/defined so the stage-22 hour can be converted to remaining hours.\"}],\"candidates\":[{\"plan\":[{\"tool\":\"query_depth\",\"args\":{\"stage\":22,\"metric\":\"p99\"}},{\"tool\":\"search_docs\",\"args\":{\"query\":\"stage 22 remaining life hours\",\"k\":5}}],\"refuse\":false,\"why\":\"Depth tool gives stage-22 hour; doc card defines remaining-life computation.\"}]}",
+  "model": "deepseek-chat",
+  "request_hash": "87b8d7cdbd30d836eb9e3c3c",
+  "created_at": "2026-11-30T15:58:23Z",
+  "usage": {
+    "prompt_tokens": 601,
+    "completion_tokens": 155,
+    "total_tokens": 756,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 217
+  }
+}

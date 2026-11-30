@@ -1,0 +1,16 @@
+{
+  "content": "{\"evidence_needs\":[{\"kind\":\"doc\",\"query\":\"severe wear regime boundaries 95 245\",\"why\":\"Confirm which wear regime stage 30 (326 h) falls in and what the regime boundaries mean.\"},{\"kind\":\"doc\",\"query\":\"326 h end of test failure definition\",\"why\":\"Determine whether the end of test at 326 h is defined as a failure and whether severe wear implies a defined failure time.\"}],\"candidates\":[{\"plan\":[{\"tool\":\"search_docs\",\"args\":{\"query\":\"severe wear regime boundaries 95 245\",\"k\":5}},{\"tool\":\"search_docs\",\"args\":{\"query\":\"326 h end of test failure definition\",\"k\":5}}],\"refuse\":false,\"why\":\"Two document needs: regime boundary card and end-of-test/failure card; no data need since stage-to-hour (326 h) is already given.\"}]}",
+  "model": "deepseek-chat",
+  "request_hash": "e0204f9de36ef04facc560c1",
+  "created_at": "2026-11-30T15:59:35Z",
+  "usage": {
+    "prompt_tokens": 611,
+    "completion_tokens": 182,
+    "total_tokens": 793,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 227
+  }
+}

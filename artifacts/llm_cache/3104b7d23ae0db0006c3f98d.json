@@ -1,0 +1,16 @@
+{
+  "content": "{\"refuse\":false,\"claims\":[{\"text\":\"Adding Rq to a time-based RMS model reduces temporally blocked cross-validation RMSE by 27.8%.\",\"citations\":[\"paper_vibration\"],\"data\":[]}]}",
+  "model": "deepseek-chat",
+  "request_hash": "3104b7d23ae0db0006c3f98d",
+  "created_at": "2026-11-30T16:00:34Z",
+  "usage": {
+    "prompt_tokens": 357,
+    "completion_tokens": 49,
+    "total_tokens": 406,
+    "prompt_tokens_details": {
+      "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 229
+  }
+}

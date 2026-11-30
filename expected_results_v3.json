@@ -1,0 +1,32 @@
+{
+  "rule": {
+    "evidence_complete": 52,
+    "routing": 48,
+    "violations": 16,
+    "refusal_correct": 5
+  },
+  "direct": {
+    "evidence_complete": 51,
+    "routing": 46,
+    "violations": 18,
+    "refusal_correct": 0
+  },
+  "plan_verify": {
+    "evidence_complete": 51,
+    "routing": 49,
+    "violations": 18,
+    "refusal_correct": 5
+  },
+  "plan_verify_plus": {
+    "evidence_complete": 51,
+    "routing": 49,
+    "violations": 18,
+    "refusal_correct": 5
+  },
+  "plan_verify_synthesis": {
+    "evidence_complete": 51,
+    "routing": 49,
+    "violations": 4,
+    "refusal_correct": 5
+  }
+}

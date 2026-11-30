@@ -1,0 +1,16 @@
+{
+  "content": "{\"refuse\":false,\"claims\":[{\"text\":\"Topography heights are in micrometres.\",\"citations\":[\"prov_units\",\"readme_topography\"],\"data\":[]},{\"text\":\"The unworn region is set to zero, so negative values measure depth below the original surface.\",\"citations\":[\"prov_units\",\"readme_topography\"],\"data\":[]}]}",
+  "model": "deepseek-chat",
+  "request_hash": "cc6bdb7aaa18e064ed9a6221",
+  "created_at": "2026-11-30T16:00:29Z",
+  "usage": {
+    "prompt_tokens": 497,
+    "completion_tokens": 80,
+    "total_tokens": 577,
+    "prompt_tokens_details": {
+      "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 369
+  }
+}

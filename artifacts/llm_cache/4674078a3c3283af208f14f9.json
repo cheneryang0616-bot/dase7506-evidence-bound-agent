@@ -1,0 +1,16 @@
+{
+  "content": "{\"plan\":[{\"tool\":\"search_docs\",\"args\":{\"query\":\"topography height micrometres debris concentration percentage units comparison\",\"k\":5}}],\"refuse\":false,\"missing\":[]}",
+  "model": "deepseek-chat",
+  "request_hash": "4674078a3c3283af208f14f9",
+  "created_at": "2026-11-30T16:02:23Z",
+  "usage": {
+    "prompt_tokens": 270,
+    "completion_tokens": 40,
+    "total_tokens": 310,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 270
+  }
+}

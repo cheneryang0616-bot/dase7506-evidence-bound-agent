@@ -1,12 +1,12 @@
 {
-  "content": "{\"evidence_needs\":[{\"kind\":\"doc\",\"query\":\"stage 1 topography p99 depth\",\"why\":\"Stage 1 is not one of the frozen query_depth stages (2, 8, 15, 22, 30), so the p99 depth for stage 1 must come from the release/topography table card rather than the depth tool.\"}],\"candidates\":[{\"plan\":[{\"tool\":\"search_docs\",\"args\":{\"query\":\"stage 1 topography p99 depth\",\"k\":5}}],\"refuse\":false,\"why\":\"Stage 1 is outside the query_depth stage set; retrieve the card documenting stage 1 topography p99 depth.\"}]}",
+  "content": "{\"evidence_needs\":[{\"kind\":\"doc\",\"query\":\"stage 1 topography p99 depth\",\"why\":\"Stage 1 is not one of the frozen query_depth stages (2, 8, 15, 22, 30), so the p99 depth for stage 1 must come from the release/topography table card rather than the depth tool.\"}],\"candidates\":[{\"plan\":[{\"tool\":\"search_docs\",\"args\":{\"query\":\"stage 1 topography p99 depth\",\"k\":5}}],\"refuse\":false,\"why\":\"Stage 1 is outside the frozen depth-tool stages; retrieve the topography/release card that reports stage 1 p99 depth.\"}]}",
   "model": "deepseek-chat",
   "request_hash": "a7289b95a1bbf7de75e65eca",
-  "created_at": "2026-11-30T15:49:22Z",
+  "created_at": "2026-11-30T16:00:21Z",
   "usage": {
     "prompt_tokens": 602,
-    "completion_tokens": 138,
-    "total_tokens": 740,
+    "completion_tokens": 142,
+    "total_tokens": 744,
     "prompt_tokens_details": {
       "cached_tokens": 384
     },

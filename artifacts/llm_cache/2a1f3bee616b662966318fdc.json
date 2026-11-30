@@ -1,0 +1,16 @@
+{
+  "content": "{\"refuse\":false,\"claims\":[{\"text\":\"The test was stopped at 326 h because the vibration amplitude exceeded the sensor range, which is an instrument limit rather than a defined physical failure of the specimen.\",\"citations\":[\"prov_stop\"]},{\"text\":\"Any remaining-life statement must use a user-defined threshold and cannot treat 326 h as the failure time.\",\"citations\":[\"prov_stop\"]},{\"text\":\"Stage 30 is acquired at 326 h.\",\"citations\":[\"readme_time\"]},{\"text\":\"The stage 30 p99 value is 18.12 um.\",\"citations\":[],\"data\":[\"stage 30 (326 h) p99 = 18.12 um\"]}]}",
+  "model": "deepseek-chat",
+  "request_hash": "2a1f3bee616b662966318fdc",
+  "created_at": "2026-11-30T15:58:34Z",
+  "usage": {
+    "prompt_tokens": 530,
+    "completion_tokens": 151,
+    "total_tokens": 681,
+    "prompt_tokens_details": {
+      "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 402
+  }
+}

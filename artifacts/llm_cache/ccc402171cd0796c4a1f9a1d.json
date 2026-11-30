@@ -1,0 +1,16 @@
+{
+  "content": "{\"evidence_needs\":[{\"kind\":\"doc\",\"query\":\"partial correlation Rq vibration RMS\",\"why\":\"The question asks for a reported partial correlation statistic between Rq and vibration RMS, which would be stated in a document/evidence card rather than a depth metric.\"}],\"candidates\":[{\"plan\":[{\"tool\":\"search_docs\",\"args\":{\"query\":\"partial correlation Rq vibration RMS\",\"k\":5}}],\"refuse\":false,\"why\":\"Search evidence cards for the reported partial correlation value between Rq and vibration RMS.\"}]}",
+  "model": "deepseek-chat",
+  "request_hash": "ccc402171cd0796c4a1f9a1d",
+  "created_at": "2026-11-30T15:59:05Z",
+  "usage": {
+    "prompt_tokens": 602,
+    "completion_tokens": 109,
+    "total_tokens": 711,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 218
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "content": "{\"evidence_needs\":[{\"kind\":\"data\",\"stage\":2,\"metric\":\"p99\",\"why\":\"stage-to-hour mapping for stage 2 to confirm the 20 h inspection time\"},{\"kind\":\"doc\",\"query\":\"wear regime boundaries 95 245\",\"why\":\"regime boundary card to classify stage 2's wear regime\"}],\"candidates\":[{\"plan\":[{\"tool\":\"query_depth\",\"args\":{\"stage\":2,\"metric\":\"p99\"}},{\"tool\":\"search_docs\",\"args\":{\"query\":\"wear regime boundaries 95 245\",\"k\":5}}],\"refuse\":false,\"why\":\"depth gives stage 2 hour; regime card classifies the regime\"}]}",
+  "model": "deepseek-chat",
+  "request_hash": "f6011711ee2f2bd3d18258f2",
+  "created_at": "2026-11-30T15:58:17Z",
+  "usage": {
+    "prompt_tokens": 606,
+    "completion_tokens": 140,
+    "total_tokens": 746,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 222
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "content": "{\"plan\":[{\"tool\":\"query_depth\",\"args\":{\"stage\":30,\"metric\":\"max\"}}],\"refuse\":false,\"missing\":[]}",
+  "model": "deepseek-chat",
+  "request_hash": "2103b2440b45c5dbff0c82e4",
+  "created_at": "2026-11-30T16:01:39Z",
+  "usage": {
+    "prompt_tokens": 261,
+    "completion_tokens": 30,
+    "total_tokens": 291,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 261
+  }
+}

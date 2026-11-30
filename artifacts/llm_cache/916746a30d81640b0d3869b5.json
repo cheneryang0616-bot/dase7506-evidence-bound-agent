@@ -1,0 +1,16 @@
+{
+  "content": "{\"refuse\":true,\"claims\":[{\"text\":\"The evidence does not map p99 depth values to the three named regimes (running-in, steady-state, severe), so it cannot determine which regime a stage 2 p99 of 3.37 um falls in; only nominal time transitions at approximately 95 h and 245 h are given.\",\"citations\":[\"paper_regimes\",\"prov_distribution\"]}]}",
+  "model": "deepseek-chat",
+  "request_hash": "916746a30d81640b0d3869b5",
+  "created_at": "2026-11-30T16:00:54Z",
+  "usage": {
+    "prompt_tokens": 513,
+    "completion_tokens": 86,
+    "total_tokens": 599,
+    "prompt_tokens_details": {
+      "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 385
+  }
+}

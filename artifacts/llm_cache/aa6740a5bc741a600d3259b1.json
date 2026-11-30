@@ -1,0 +1,16 @@
+{
+  "content": "{\"evidence_needs\":[{\"kind\":\"data\",\"stage\":15,\"metric\":\"p99\",\"why\":\"Stage-to-hour mapping to confirm stage 15 corresponds to 190 h\"},{\"kind\":\"doc\",\"query\":\"wear regime boundaries 95 245\",\"why\":\"Regime boundary card to determine which wear regime contains 190 h\"}],\"candidates\":[{\"plan\":[{\"tool\":\"query_depth\",\"args\":{\"stage\":15,\"metric\":\"p99\"}},{\"tool\":\"search_docs\",\"args\":{\"query\":\"wear regime boundaries 95 245\",\"k\":5}}],\"refuse\":false,\"why\":\"Depth tool gives stage 15 hour; regime boundary card classifies 190 h into a wear regime\"}]}",
+  "model": "deepseek-chat",
+  "request_hash": "aa6740a5bc741a600d3259b1",
+  "created_at": "2026-11-30T15:59:22Z",
+  "usage": {
+    "prompt_tokens": 606,
+    "completion_tokens": 146,
+    "total_tokens": 752,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 222
+  }
+}

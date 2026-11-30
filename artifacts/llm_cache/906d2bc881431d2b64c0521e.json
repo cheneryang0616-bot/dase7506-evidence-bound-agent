@@ -1,0 +1,16 @@
+{
+  "content": "{\"refuse\":false,\"claims\":[{\"text\":\"The NSK guide gives no universal replacement threshold; measured data vary with operating conditions and pickup location, so evaluation standards must be determined for the application.\",\"citations\":[\"nsk_vibration\"],\"data\":[]},{\"text\":\"The guide instead directs inspection during operation and maintenance, deciding whether the bearing can be reused or should be replaced.\",\"citations\":[\"nsk_inspect\"],\"data\":[]},{\"text\":\"The guide addresses general rolling bearings in industrial machines and cannot supply a specimen-specific limit.\",\"citations\":[\"nsk_scope\"],\"data\":[]},{\"text\":\"The companion paper does not define a failure threshold for maintenance decisions.\",\"citations\":[\"paper_scope\"],\"data\":[]},{\"text\":\"The test was stopped at 326 h because the vibration amplitude exceeded the sensor range, an instrument limit rather than a defined physical failure, so any remaining-life statement must use a user-defined threshold.\",\"citations\":[\"prov_stop\"],\"data\":[]}]}",
+  "model": "deepseek-chat",
+  "request_hash": "906d2bc881431d2b64c0521e",
+  "created_at": "2026-11-30T16:01:06Z",
+  "usage": {
+    "prompt_tokens": 473,
+    "completion_tokens": 214,
+    "total_tokens": 687,
+    "prompt_tokens_details": {
+      "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 345
+  }
+}

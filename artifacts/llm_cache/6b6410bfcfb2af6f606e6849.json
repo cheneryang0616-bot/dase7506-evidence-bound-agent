@@ -1,0 +1,16 @@
+{
+  "content": "{\"refuse\":false,\"claims\":[{\"text\":\"Nominal transitions in the morphology descriptors occur at approximately 95 h and 245 h.\",\"citations\":[\"paper_regimes\"]},{\"text\":\"Stage 30 is at 326 h, which is later than the nominal 245 h transition.\",\"citations\":[\"paper_regimes\",\"paper_design\"],\"data\":[\"stage 30 (326 h) p99 = 18.12 um\"]}]}",
+  "model": "deepseek-chat",
+  "request_hash": "6b6410bfcfb2af6f606e6849",
+  "created_at": "2026-11-30T16:01:13Z",
+  "usage": {
+    "prompt_tokens": 507,
+    "completion_tokens": 96,
+    "total_tokens": 603,
+    "prompt_tokens_details": {
+      "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 379
+  }
+}

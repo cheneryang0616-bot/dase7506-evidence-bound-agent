@@ -121,10 +121,9 @@ Live calls write a cache entry keyed by the SHA-256 of the provider, endpoint an
 
 ## Next
 
-1. A stricter coverage test for C+: the current acceptance rule is too lenient, so the repair loop never fires. The next version should require a distinctive-term match, not just a token overlap.
-2. A genuinely held-out v3 test after that change; v2_test has now been used for diagnosis and is treated as validation.
-3. A v3 held-out test after the next change; v2_test is now validation.
-4. IEEE two-column report (8 pages) with this repository linked in the abstract, plus a figure by question type.
+1. Ablations: retrieval top-k (1/3/5), synthesis without claim verification, `deepseek-reasoner` vs `deepseek-chat`, and a distractor-card condition.
+2. An 8-page IEEE report with the v3 held-out table, the v2 validation table, the stress safety table, and a failure taxonomy.
+3. Optional: recover the full 29-stage topography series for a richer data channel; the current five stages are a documented limitation.
 
 ## Licence and disclosure
 

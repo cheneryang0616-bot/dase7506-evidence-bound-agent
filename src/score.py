@@ -21,7 +21,7 @@ def wilson(k: int, n: int, z: float = 1.96) -> tuple[float, float]:
 
 
 def score_record(rec: dict, label: dict) -> dict:
-    answer = rec.get("conclusion", rec["answer"]).lower()
+    answer = (rec.get("conclusion") or rec.get("answer") or "").lower()
     behavior_ok = rec["behavior"] == label["expected_behavior"]
     value_ok = True
     if label.get("expected_value") is not None:

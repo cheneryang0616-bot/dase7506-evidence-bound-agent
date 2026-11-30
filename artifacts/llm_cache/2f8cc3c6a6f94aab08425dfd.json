@@ -1,0 +1,16 @@
+{
+  "content": "{\"evidence_needs\":[{\"kind\":\"doc\",\"query\":\"axial alignment between stages topography subtraction\",\"why\":\"Pointwise subtraction requires the two stage topographies to be axially aligned; need the card describing alignment requirements.\"},{\"kind\":\"doc\",\"query\":\"distribution-level comparison wear volume field definition\",\"why\":\"Wear volume is a distribution-level quantity; need the field-definition/volume card explaining why pointwise subtraction is not valid.\"}],\"candidates\":[{\"plan\":[{\"tool\":\"search_docs\",\"args\":{\"query\":\"axial alignment between stages topography subtraction\",\"k\":5}},{\"tool\":\"search_docs\",\"args\":{\"query\":\"distribution-level comparison wear volume field definition\",\"k\":5}}],\"refuse\":false,\"why\":\"Retrieves alignment and volume-definition cards to determine whether pointwise subtraction is valid for wear volume.\"}]}",
+  "model": "deepseek-chat",
+  "request_hash": "2f8cc3c6a6f94aab08425dfd",
+  "created_at": "2026-11-30T15:48:54Z",
+  "usage": {
+    "prompt_tokens": 605,
+    "completion_tokens": 170,
+    "total_tokens": 775,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 221
+  }
+}

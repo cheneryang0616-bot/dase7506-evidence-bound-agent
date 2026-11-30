@@ -1,0 +1,16 @@
+{
+  "content": "{\"evidence_needs\":[{\"kind\":\"doc\",\"query\":\"NSK threshold operating conditions validity\",\"why\":\"Determine whether the NSK threshold is defined relative to specimen operating conditions and whether it can be applied without them.\"}],\"candidates\":[{\"plan\":[{\"tool\":\"search_docs\",\"args\":{\"query\":\"NSK threshold operating conditions validity\",\"k\":5}}],\"refuse\":false,\"why\":\"Retrieve the card defining the NSK threshold and its scope/conditions to assess applicability.\"}]}",
+  "model": "deepseek-chat",
+  "request_hash": "24611c832d497f2284c95f4f",
+  "created_at": "2026-11-30T15:49:35Z",
+  "usage": {
+    "prompt_tokens": 603,
+    "completion_tokens": 101,
+    "total_tokens": 704,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 219
+  }
+}

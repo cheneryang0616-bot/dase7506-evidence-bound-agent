@@ -14,3 +14,5 @@ jobs:
         run: python -m unittest discover -s tests -v
       - name: Reproduce main results (no key, no network)
         run: bash scripts/reproduce.sh
+      - name: Reproduce stress results
+        run: bash scripts/reproduce_stress.sh

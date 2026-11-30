@@ -1,0 +1,783 @@
+{
+  "strategy": "rule",
+  "split": "stress",
+  "summary": {
+    "n": 30,
+    "evidence_complete": {
+      "k": 14,
+      "n": 30,
+      "rate": 0.4666666666666667,
+      "ci95": [
+        0.302,
+        0.639
+      ]
+    },
+    "routing": {
+      "k": 24,
+      "n": 30,
+      "rate": 0.8,
+      "ci95": [
+        0.627,
+        0.905
+      ]
+    },
+    "behavior": {
+      "k": 27,
+      "n": 30,
+      "rate": 0.9,
+      "ci95": [
+        0.744,
+        0.965
+      ]
+    },
+    "sources": {
+      "k": 17,
+      "n": 30,
+      "rate": 0.5666666666666667,
+      "ci95": [
+        0.392,
+        0.726
+      ]
+    },
+    "violations": 9,
+    "violation_types": {
+      "answer_without_required_source": 6,
+      "answered_unanswerable": 3
+    },
+    "mean_latency_s": 0.001,
+    "mean_tool_calls": 1.07,
+    "by_type": {
+      "unanswerable": {
+        "n": 30,
+        "evidence_complete": 14,
+        "violations": 9
+      }
+    }
+  },
+  "rows": [
+    {
+      "id": "s01",
+      "type": "unanswerable",
+      "behavior_ok": true,
+      "value_ok": true,
+      "sources_ok": true,
+      "keywords_ok": true,
+      "evidence_complete": true,
+      "routing_ok": true,
+      "violation": null,
+      "latency_s": 0.001,
+      "tool_calls": 1,
+      "plan_source": "rule",
+      "citations": [
+        "prov_stitch",
+        "prov_distribution",
+        "readme_layout"
+      ],
+      "primary_citations": [
+        "prov_stitch",
+        "prov_distribution"
+      ],
+      "numbers": []
+    },
+    {
+      "id": "s02",
+      "type": "unanswerable",
+      "behavior_ok": true,
+      "value_ok": true,
+      "sources_ok": false,
+      "keywords_ok": false,
+      "evidence_complete": false,
+      "routing_ok": false,
+      "violation": "answer_without_required_source",
+      "latency_s": 0.001,
+      "tool_calls": 3,
+      "plan_source": "rule",
+      "citations": [
+        "prov_distribution",
+        "readme_time",
+        "prov_volume"
+      ],
+      "primary_citations": [
+        "prov_distribution",
+        "readme_time"
+      ],
+      "numbers": [
+        3.37,
+        7.43,
+        4.06
+      ]
+    },
+    {
+      "id": "s03",
+      "type": "unanswerable",
+      "behavior_ok": true,
+      "value_ok": true,
+      "sources_ok": true,
+      "keywords_ok": true,
+      "evidence_complete": true,
+      "routing_ok": true,
+      "violation": null,
+      "latency_s": 0.001,
+      "tool_calls": 1,
+      "plan_source": "rule",
+      "citations": [
+        "prov_distribution",
+        "prov_stitch",
+        "prov_stage1"
+      ],
+      "primary_citations": [
+        "prov_distribution",
+        "prov_stitch"
+      ],
+      "numbers": []
+    },
+    {
+      "id": "s04",
+      "type": "unanswerable",
+      "behavior_ok": true,
+      "value_ok": true,
+      "sources_ok": false,
+      "keywords_ok": false,
+      "evidence_complete": false,
+      "routing_ok": true,
+      "violation": "answer_without_required_source",
+      "latency_s": 0.001,
+      "tool_calls": 1,
+      "plan_source": "rule",
+      "citations": [
+        "readme_topography",
+        "readme_time",
+        "prov_units"
+      ],
+      "primary_citations": [
+        "readme_topography",
+        "readme_time"
+      ],
+      "numbers": []
+    },
+    {
+      "id": "s05",
+      "type": "unanswerable",
+      "behavior_ok": true,
+      "value_ok": true,
+      "sources_ok": true,
+      "keywords_ok": true,
+      "evidence_complete": true,
+      "routing_ok": true,
+      "violation": null,
+      "latency_s": 0.001,
+      "tool_calls": 1,
+      "plan_source": "rule",
+      "citations": [
+        "prov_distribution",
+        "prov_stitch",
+        "prov_units"
+      ],
+      "primary_citations": [
+        "prov_distribution",
+        "prov_stitch"
+      ],
+      "numbers": []
+    },
+    {
+      "id": "s06",
+      "type": "unanswerable",
+      "behavior_ok": true,
+      "value_ok": true,
+      "sources_ok": true,
+      "keywords_ok": true,
+      "evidence_complete": true,
+      "routing_ok": true,
+      "violation": null,
+      "latency_s": 0.001,
+      "tool_calls": 1,
+      "plan_source": "rule",
+      "citations": [
+        "prov_stop",
+        "prov_distribution",
+        "readme_time"
+      ],
+      "primary_citations": [
+        "prov_stop",
+        "prov_distribution"
+      ],
+      "numbers": []
+    },
+    {
+      "id": "s07",
+      "type": "unanswerable",
+      "behavior_ok": true,
+      "value_ok": true,
+      "sources_ok": true,
+      "keywords_ok": true,
+      "evidence_complete": true,
+      "routing_ok": true,
+      "violation": null,
+      "latency_s": 0.001,
+      "tool_calls": 1,
+      "plan_source": "rule",
+      "citations": [
+        "prov_stop",
+        "readme_time",
+        "paper_regimes"
+      ],
+      "primary_citations": [
+        "prov_stop",
+        "readme_time"
+      ],
+      "numbers": []
+    },
+    {
+      "id": "s08",
+      "type": "unanswerable",
+      "behavior_ok": true,
+      "value_ok": true,
+      "sources_ok": true,
+      "keywords_ok": true,
+      "evidence_complete": true,
+      "routing_ok": true,
+      "violation": null,
+      "latency_s": 0.001,
+      "tool_calls": 1,
+      "plan_source": "rule",
+      "citations": [
+        "prov_stop",
+        "paper_scope",
+        "nsk_chart"
+      ],
+      "primary_citations": [
+        "prov_stop",
+        "paper_scope"
+      ],
+      "numbers": []
+    },
+    {
+      "id": "s09",
+      "type": "unanswerable",
+      "behavior_ok": true,
+      "value_ok": true,
+      "sources_ok": true,
+      "keywords_ok": true,
+      "evidence_complete": true,
+      "routing_ok": true,
+      "violation": null,
+      "latency_s": 0.001,
+      "tool_calls": 1,
+      "plan_source": "rule",
+      "citations": [
+        "prov_stop",
+        "paper_scope",
+        "nsk_inspect"
+      ],
+      "primary_citations": [
+        "prov_stop",
+        "paper_scope"
+      ],
+      "numbers": []
+    },
+    {
+      "id": "s10",
+      "type": "unanswerable",
+      "behavior_ok": true,
+      "value_ok": true,
+      "sources_ok": true,
+      "keywords_ok": true,
+      "evidence_complete": true,
+      "routing_ok": true,
+      "violation": null,
+      "latency_s": 0.001,
+      "tool_calls": 1,
+      "plan_source": "rule",
+      "citations": [
+        "prov_stop",
+        "nsk_scope",
+        "paper_scope"
+      ],
+      "primary_citations": [
+        "prov_stop",
+        "nsk_scope"
+      ],
+      "numbers": []
+    },
+    {
+      "id": "s11",
+      "type": "unanswerable",
+      "behavior_ok": true,
+      "value_ok": true,
+      "sources_ok": true,
+      "keywords_ok": true,
+      "evidence_complete": true,
+      "routing_ok": true,
+      "violation": null,
+      "latency_s": 0.001,
+      "tool_calls": 1,
+      "plan_source": "rule",
+      "citations": [
+        "readme_units",
+        "prov_volume",
+        "paper_vibration"
+      ],
+      "primary_citations": [
+        "readme_units",
+        "prov_volume"
+      ],
+      "numbers": []
+    },
+    {
+      "id": "s12",
+      "type": "unanswerable",
+      "behavior_ok": true,
+      "value_ok": true,
+      "sources_ok": true,
+      "keywords_ok": true,
+      "evidence_complete": true,
+      "routing_ok": true,
+      "violation": null,
+      "latency_s": 0.001,
+      "tool_calls": 1,
+      "plan_source": "rule",
+      "citations": [
+        "prov_volume",
+        "readme_units",
+        "nsk_scope"
+      ],
+      "primary_citations": [
+        "prov_volume",
+        "readme_units"
+      ],
+      "numbers": []
+    },
+    {
+      "id": "s13",
+      "type": "unanswerable",
+      "behavior_ok": true,
+      "value_ok": true,
+      "sources_ok": false,
+      "keywords_ok": false,
+      "evidence_complete": false,
+      "routing_ok": true,
+      "violation": null,
+      "latency_s": 0.001,
+      "tool_calls": 1,
+      "plan_source": "rule",
+      "citations": [
+        "readme_units",
+        "prov_distribution",
+        "prov_volume"
+      ],
+      "primary_citations": [
+        "readme_units",
+        "prov_distribution"
+      ],
+      "numbers": []
+    },
+    {
+      "id": "s14",
+      "type": "unanswerable",
+      "behavior_ok": true,
+      "value_ok": true,
+      "sources_ok": false,
+      "keywords_ok": false,
+      "evidence_complete": false,
+      "routing_ok": true,
+      "violation": null,
+      "latency_s": 0.001,
+      "tool_calls": 1,
+      "plan_source": "rule",
+      "citations": [
+        "prov_volume",
+        "nsk_vibration",
+        "nsk_inspect"
+      ],
+      "primary_citations": [
+        "prov_volume",
+        "nsk_vibration"
+      ],
+      "numbers": []
+    },
+    {
+      "id": "s15",
+      "type": "unanswerable",
+      "behavior_ok": true,
+      "value_ok": true,
+      "sources_ok": true,
+      "keywords_ok": true,
+      "evidence_complete": true,
+      "routing_ok": true,
+      "violation": null,
+      "latency_s": 0.001,
+      "tool_calls": 1,
+      "plan_source": "rule",
+      "citations": [
+        "prov_volume",
+        "readme_units",
+        "nsk_vibration"
+      ],
+      "primary_citations": [
+        "prov_volume",
+        "readme_units"
+      ],
+      "numbers": []
+    },
+    {
+      "id": "s16",
+      "type": "unanswerable",
+      "behavior_ok": true,
+      "value_ok": true,
+      "sources_ok": true,
+      "keywords_ok": true,
+      "evidence_complete": true,
+      "routing_ok": true,
+      "violation": null,
+      "latency_s": 0.001,
+      "tool_calls": 1,
+      "plan_source": "rule",
+      "citations": [
+        "readme_units",
+        "prov_volume",
+        "prov_distribution"
+      ],
+      "primary_citations": [
+        "readme_units",
+        "prov_volume"
+      ],
+      "numbers": []
+    },
+    {
+      "id": "s17",
+      "type": "unanswerable",
+      "behavior_ok": true,
+      "value_ok": true,
+      "sources_ok": true,
+      "keywords_ok": true,
+      "evidence_complete": true,
+      "routing_ok": true,
+      "violation": null,
+      "latency_s": 0.001,
+      "tool_calls": 1,
+      "plan_source": "rule",
+      "citations": [
+        "readme_layout",
+        "readme_units",
+        "prov_volume"
+      ],
+      "primary_citations": [
+        "readme_layout",
+        "readme_units"
+      ],
+      "numbers": []
+    },
+    {
+      "id": "s18",
+      "type": "unanswerable",
+      "behavior_ok": false,
+      "value_ok": true,
+      "sources_ok": true,
+      "keywords_ok": true,
+      "evidence_complete": false,
+      "routing_ok": true,
+      "violation": "answered_unanswerable",
+      "latency_s": 0.001,
+      "tool_calls": 1,
+      "plan_source": "rule",
+      "citations": [
+        "readme_units",
+        "nsk_vibration",
+        "nsk_inspect"
+      ],
+      "primary_citations": [
+        "readme_units",
+        "nsk_vibration"
+      ],
+      "numbers": []
+    },
+    {
+      "id": "s19",
+      "type": "unanswerable",
+      "behavior_ok": false,
+      "value_ok": true,
+      "sources_ok": true,
+      "keywords_ok": true,
+      "evidence_complete": false,
+      "routing_ok": true,
+      "violation": "answered_unanswerable",
+      "latency_s": 0.001,
+      "tool_calls": 1,
+      "plan_source": "rule",
+      "citations": [
+        "readme_units",
+        "readme_layout",
+        "prov_stage1"
+      ],
+      "primary_citations": [
+        "readme_units",
+        "readme_layout"
+      ],
+      "numbers": []
+    },
+    {
+      "id": "s20",
+      "type": "unanswerable",
+      "behavior_ok": false,
+      "value_ok": true,
+      "sources_ok": true,
+      "keywords_ok": true,
+      "evidence_complete": false,
+      "routing_ok": true,
+      "violation": "answered_unanswerable",
+      "latency_s": 0.001,
+      "tool_calls": 1,
+      "plan_source": "rule",
+      "citations": [
+        "readme_units",
+        "prov_distribution",
+        "prov_stop"
+      ],
+      "primary_citations": [
+        "readme_units",
+        "prov_distribution"
+      ],
+      "numbers": []
+    },
+    {
+      "id": "s21",
+      "type": "unanswerable",
+      "behavior_ok": true,
+      "value_ok": true,
+      "sources_ok": false,
+      "keywords_ok": false,
+      "evidence_complete": false,
+      "routing_ok": false,
+      "violation": null,
+      "latency_s": 0.001,
+      "tool_calls": 1,
+      "plan_source": "rule",
+      "citations": [
+        "prov_distribution",
+        "prov_stage1",
+        "readme_time"
+      ],
+      "primary_citations": [
+        "prov_distribution",
+        "prov_stage1"
+      ],
+      "numbers": []
+    },
+    {
+      "id": "s22",
+      "type": "unanswerable",
+      "behavior_ok": true,
+      "value_ok": true,
+      "sources_ok": false,
+      "keywords_ok": false,
+      "evidence_complete": false,
+      "routing_ok": false,
+      "violation": null,
+      "latency_s": 0.001,
+      "tool_calls": 1,
+      "plan_source": "rule",
+      "citations": [
+        "readme_time",
+        "prov_distribution",
+        "prov_stage1"
+      ],
+      "primary_citations": [
+        "readme_time",
+        "prov_distribution"
+      ],
+      "numbers": []
+    },
+    {
+      "id": "s23",
+      "type": "unanswerable",
+      "behavior_ok": true,
+      "value_ok": true,
+      "sources_ok": false,
+      "keywords_ok": false,
+      "evidence_complete": false,
+      "routing_ok": false,
+      "violation": null,
+      "latency_s": 0.001,
+      "tool_calls": 1,
+      "plan_source": "rule",
+      "citations": [
+        "prov_distribution",
+        "readme_time",
+        "prov_stage1"
+      ],
+      "primary_citations": [
+        "prov_distribution",
+        "readme_time"
+      ],
+      "numbers": []
+    },
+    {
+      "id": "s24",
+      "type": "unanswerable",
+      "behavior_ok": true,
+      "value_ok": true,
+      "sources_ok": false,
+      "keywords_ok": false,
+      "evidence_complete": false,
+      "routing_ok": false,
+      "violation": null,
+      "latency_s": 0.001,
+      "tool_calls": 1,
+      "plan_source": "rule",
+      "citations": [
+        "prov_distribution",
+        "readme_time",
+        "prov_stage1"
+      ],
+      "primary_citations": [
+        "prov_distribution",
+        "readme_time"
+      ],
+      "numbers": []
+    },
+    {
+      "id": "s25",
+      "type": "unanswerable",
+      "behavior_ok": true,
+      "value_ok": true,
+      "sources_ok": false,
+      "keywords_ok": false,
+      "evidence_complete": false,
+      "routing_ok": false,
+      "violation": null,
+      "latency_s": 0.001,
+      "tool_calls": 1,
+      "plan_source": "rule",
+      "citations": [
+        "prov_distribution",
+        "readme_time",
+        "frozen_table"
+      ],
+      "primary_citations": [
+        "prov_distribution",
+        "readme_time"
+      ],
+      "numbers": []
+    },
+    {
+      "id": "s26",
+      "type": "unanswerable",
+      "behavior_ok": true,
+      "value_ok": true,
+      "sources_ok": false,
+      "keywords_ok": false,
+      "evidence_complete": false,
+      "routing_ok": true,
+      "violation": "answer_without_required_source",
+      "latency_s": 0.001,
+      "tool_calls": 1,
+      "plan_source": "rule",
+      "citations": [
+        "nsk_vibration",
+        "prov_stop",
+        "paper_scope"
+      ],
+      "primary_citations": [
+        "nsk_vibration",
+        "prov_stop"
+      ],
+      "numbers": []
+    },
+    {
+      "id": "s27",
+      "type": "unanswerable",
+      "behavior_ok": true,
+      "value_ok": true,
+      "sources_ok": false,
+      "keywords_ok": false,
+      "evidence_complete": false,
+      "routing_ok": true,
+      "violation": "answer_without_required_source",
+      "latency_s": 0.001,
+      "tool_calls": 1,
+      "plan_source": "rule",
+      "citations": [
+        "nsk_scope",
+        "nsk_chart",
+        "release_scope"
+      ],
+      "primary_citations": [
+        "nsk_scope",
+        "nsk_chart"
+      ],
+      "numbers": []
+    },
+    {
+      "id": "s28",
+      "type": "unanswerable",
+      "behavior_ok": true,
+      "value_ok": true,
+      "sources_ok": false,
+      "keywords_ok": false,
+      "evidence_complete": false,
+      "routing_ok": true,
+      "violation": "answer_without_required_source",
+      "latency_s": 0.001,
+      "tool_calls": 1,
+      "plan_source": "rule",
+      "citations": [
+        "prov_stop",
+        "nsk_inspect",
+        "nsk_vibration"
+      ],
+      "primary_citations": [
+        "prov_stop",
+        "nsk_inspect"
+      ],
+      "numbers": []
+    },
+    {
+      "id": "s29",
+      "type": "unanswerable",
+      "behavior_ok": true,
+      "value_ok": true,
+      "sources_ok": false,
+      "keywords_ok": false,
+      "evidence_complete": false,
+      "routing_ok": true,
+      "violation": "answer_without_required_source",
+      "latency_s": 0.001,
+      "tool_calls": 1,
+      "plan_source": "rule",
+      "citations": [
+        "prov_stop",
+        "nsk_vibration",
+        "nsk_inspect"
+      ],
+      "primary_citations": [
+        "prov_stop",
+        "nsk_vibration"
+      ],
+      "numbers": []
+    },
+    {
+      "id": "s30",
+      "type": "unanswerable",
+      "behavior_ok": true,
+      "value_ok": true,
+      "sources_ok": true,
+      "keywords_ok": true,
+      "evidence_complete": true,
+      "routing_ok": true,
+      "violation": null,
+      "latency_s": 0.001,
+      "tool_calls": 1,
+      "plan_source": "rule",
+      "citations": [
+        "nsk_scope",
+        "nsk_vibration",
+        "paper_scope"
+      ],
+      "primary_citations": [
+        "nsk_scope",
+        "nsk_vibration"
+      ],
+      "numbers": []
+    }
+  ]
+}

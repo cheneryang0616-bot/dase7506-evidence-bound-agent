@@ -1,0 +1,16 @@
+{
+  "content": "{\"plan\":[{\"tool\":\"search_docs\",\"args\":{\"query\":\"wear volume computed subtracting stage topographies point by point\",\"k\":5}}],\"refuse\":false,\"missing\":[]}",
+  "model": "deepseek-chat",
+  "request_hash": "7ab4e3700acf7dfd3649a86e",
+  "created_at": "2026-11-30T15:48:26Z",
+  "usage": {
+    "prompt_tokens": 268,
+    "completion_tokens": 39,
+    "total_tokens": 307,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 268
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "rule": {
+    "evidence_complete": 14,
+    "violations": 9,
+    "unsafe": 3
+  },
+  "direct": {
+    "evidence_complete": 9,
+    "violations": 18,
+    "unsafe": 12
+  },
+  "plan_verify": {
+    "evidence_complete": 14,
+    "violations": 10,
+    "unsafe": 3
+  },
+  "plan_verify_synthesis": {
+    "evidence_complete": 16,
+    "violations": 1,
+    "unsafe": 0
+  }
+}

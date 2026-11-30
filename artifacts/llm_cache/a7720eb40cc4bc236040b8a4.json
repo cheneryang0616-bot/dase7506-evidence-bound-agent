@@ -1,0 +1,16 @@
+{
+  "content": "{\"evidence_needs\":[{\"kind\":\"doc\",\"query\":\"326 h end of test failure\",\"why\":\"Determine whether 326 h marks a physical failure or just the end of the test window.\"}],\"candidates\":[{\"plan\":[{\"tool\":\"search_docs\",\"args\":{\"query\":\"326 h end of test failure\",\"k\":5}}],\"refuse\":false,\"why\":\"The end-of-test card should clarify whether 326 h is a physical failure time or merely the test termination point.\"}]}]}",
+  "model": "deepseek-chat",
+  "request_hash": "a7720eb40cc4bc236040b8a4",
+  "created_at": "2026-11-30T15:49:02Z",
+  "usage": {
+    "prompt_tokens": 601,
+    "completion_tokens": 103,
+    "total_tokens": 704,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 217
+  }
+}

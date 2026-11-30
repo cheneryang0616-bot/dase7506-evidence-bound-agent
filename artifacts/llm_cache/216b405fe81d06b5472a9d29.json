@@ -1,0 +1,16 @@
+{
+  "content": "{\"refuse\":false,\"claims\":[{\"text\":\"A pointwise subtraction between stage 2 and stage 22 is not a valid wear-volume measurement because the stages are not axially aligned and only distribution-level statistics are comparable across stages.\",\"citations\":[\"prov_distribution\",\"prov_stitch\"],\"data\":[]},{\"text\":\"The provider advises against point-by-point comparison between stages.\",\"citations\":[\"prov_stitch\"],\"data\":[]},{\"text\":\"A comparable distribution-level statistic is percentile depth: stage 2 (20 h) p99 = 3.37 um and stage 22 (250 h) p99 = 7.43 um.\",\"citations\":[\"prov_distribution\",\"readme_time\"],\"data\":[\"stage 2 (20 h) p99 = 3.37 um\",\"stage 22 (250 h) p99 = 7.43 um\"]}]}",
+  "model": "deepseek-chat",
+  "request_hash": "216b405fe81d06b5472a9d29",
+  "created_at": "2026-11-30T15:49:39Z",
+  "usage": {
+    "prompt_tokens": 831,
+    "completion_tokens": 189,
+    "total_tokens": 1020,
+    "prompt_tokens_details": {
+      "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 703
+  }
+}

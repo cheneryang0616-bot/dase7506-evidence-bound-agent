@@ -27,7 +27,7 @@ def load_questions(split: str) -> list[dict]:
 def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--strategy", required=True, choices=sorted(STRATEGIES))
-    ap.add_argument("--split", default="dev", choices=["pilot", "dev", "test", "v2_dev", "v2_test"])
+    ap.add_argument("--split", default="dev", choices=["pilot", "dev", "test", "v2_dev", "v2_test", "stress"])
     ap.add_argument("--live", action="store_true", help="call the LLM instead of replaying the cache")
     ap.add_argument("--limit", type=int, default=None)
     ap.add_argument("--out", default=None)

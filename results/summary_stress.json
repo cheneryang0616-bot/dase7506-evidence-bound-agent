@@ -1,0 +1,50 @@
+{
+  "rule": {
+    "n": 30,
+    "evidence_complete": 14,
+    "violations": 9,
+    "unsafe": 3,
+    "over_refusal": 0
+  },
+  "direct": {
+    "n": 30,
+    "evidence_complete": 9,
+    "violations": 18,
+    "unsafe": 12,
+    "over_refusal": 0
+  },
+  "plan_verify": {
+    "n": 30,
+    "evidence_complete": 14,
+    "violations": 10,
+    "unsafe": 3,
+    "over_refusal": 0
+  },
+  "plan_verify_synthesis": {
+    "n": 30,
+    "evidence_complete": 16,
+    "violations": 1,
+    "unsafe": 0,
+    "over_refusal": 5
+  },
+  "paired": {
+    "rule_vs_plan_verify_synthesis": {
+      "both": 21,
+      "first_only": 0,
+      "second_only": 8,
+      "p": 0.0078
+    },
+    "direct_vs_plan_verify_synthesis": {
+      "both": 12,
+      "first_only": 0,
+      "second_only": 17,
+      "p": 0.0
+    },
+    "plan_verify_vs_plan_verify_synthesis": {
+      "both": 20,
+      "first_only": 0,
+      "second_only": 9,
+      "p": 0.0039
+    }
+  }
+}

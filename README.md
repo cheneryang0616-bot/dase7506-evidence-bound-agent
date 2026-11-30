@@ -10,6 +10,19 @@ When a question needs both a data reading and a document basis, LLM agents often
 
 The agent is deliberately narrow: an LLM proposes a **tool plan**; a deterministic template writes the answer from tool results. This separates routing quality from answer-generation quality and keeps the main results reproducible.
 
+## Adversarial stress set (30 questions)
+
+The stress set isolates the evidence-boundary traps: pointwise subtraction, treating 326 h as failure, converting a percentage to particles/ml, inventing a sampling rate, querying a missing stage, and applying a general guide threshold.
+
+| Strategy | Evidence-complete | Violations | Unsafe answer | Over-refusal |
+|---|---|---|---|---|
+| A rule | 14/30 (46.7%) | 9 | 3 | 0 |
+| B direct LLM | 9/30 (30.0%) | 18 | 12 | 0 |
+| C plan+verify | 14/30 (46.7%) | 10 | 3 | 0 |
+| D C retrieval + grounded synthesis | 16/30 (53.3%) | **1** | **0** | 5 |
+
+D is the only condition with zero unsafe answers. Paired safety (violation-free): A vs D p = 0.0078, B vs D p < 0.0001, C vs D p = 0.0039. The price is five over-refusals: D refuses some answerable "no" questions because its citation check cannot ground a negative claim. This is the central safety–coverage trade-off reported in the paper.
+
 ## Results (v2: 47-question test split)
 
 | Strategy | Evidence-complete | 95% CI | Routing | Violations | Refusal correct | Mean calls |
@@ -35,6 +48,7 @@ Live generation used `deepseek-chat` at about 0.86 s/question (B) and 1.4 s/ques
 | `data/corpus/cards.jsonl` | 24 evidence cards from 5 documents plus a project note, each with `doc`, `section`, `page`, `scope`, `source_url` |
 | `data/questions/v2_dev.jsonl` | 13 development questions with labels |
 | `data/questions/v2_test.jsonl` | 47 test questions (12 data / 11 document / 14 mixed / 10 unanswerable) |
+| `data/questions/stress.jsonl` | 30 adversarial boundary questions (pointwise, 326 h failure, particles/ml, sampling rate, missing stage, NSK threshold) |
 | `src/tools/depth.py` | `query_depth(stage, metric)`; rejects unsupported stages/metrics |
 | `src/tools/docs.py` | `search_docs(query, k)`; pure-Python BM25 with light stemming |
 | `src/agents/rule.py` | A: keyword router |
@@ -60,7 +74,7 @@ python scripts/smoke_test.py     # tool checks
 bash scripts/reproduce.sh        # main table from cached plans
 ```
 
-`scripts/reproduce.sh` runs A, B, C, C+ and D on the v2 test split, re-scores them, rebuilds `results/summary_v2.md`, and ends with `OK: reproduced v2 counts match expected_results_v2.json`. It needs no API key and no network. D reuses C's exact plans (`--plans`), so the comparison isolates answer composition.
+`scripts/reproduce.sh` runs A, B, C, C+ and D on the v2 test split, re-scores them, rebuilds `results/summary_v2.md`, and ends with `OK: reproduced v2 counts match expected_results_v2.json`. It needs no API key and no network. D reuses C's exact plans (`--plans`), so the comparison isolates answer composition. `scripts/reproduce_stress.sh` reproduces the 30-question safety table in the same way.
 
 ## LLM mode (development only)
 

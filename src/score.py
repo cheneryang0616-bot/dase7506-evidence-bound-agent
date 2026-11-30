@@ -92,7 +92,7 @@ def summarize(rows: list[dict]) -> dict:
 def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--run", required=True)
-    ap.add_argument("--split", required=True, choices=["dev", "test", "pilot", "v2_dev", "v2_test"])
+    ap.add_argument("--split", required=True, choices=["dev", "test", "pilot", "v2_dev", "v2_test", "stress"])
     ap.add_argument("--out", default=None)
     args = ap.parse_args()
 

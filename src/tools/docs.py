@@ -1,0 +1,74 @@
+"""Deterministic BM25 retrieval over the evidence-card corpus."""
+from __future__ import annotations
+
+import json
+import math
+import re
+from collections import Counter
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[2]
+CORPUS = ROOT / "data" / "corpus" / "cards.jsonl"
+
+_WORD = re.compile(r"[a-z0-9]+")
+_CJK = re.compile(r"[\u4e00-\u9fff]")
+
+
+def _tokens(text: str) -> list[str]:
+    text = text.lower()
+    toks = _WORD.findall(text)
+    # Character bigrams for CJK text; harmless for English-only corpora.
+    cjk = _CJK.findall(text)
+    toks.extend("".join(pair) for pair in zip(cjk, cjk[1:]))
+    return toks
+
+
+def _load() -> list[dict]:
+    with CORPUS.open(encoding="utf-8") as fh:
+        return [json.loads(line) for line in fh if line.strip()]
+
+
+class _BM25:
+    def __init__(self, docs: list[dict], k1: float = 1.5, b: float = 0.75):
+        self.docs = docs
+        self.k1, self.b = k1, b
+        self.tfs = [Counter(_tokens(d["text"] + " " + d["section"])) for d in docs]
+        self.lengths = [sum(tf.values()) for tf in self.tfs]
+        self.avg = sum(self.lengths) / max(len(self.lengths), 1)
+        self.df = Counter()
+        for tf in self.tfs:
+            self.df.update(tf.keys())
+        self.n = len(docs)
+
+    def idf(self, term: str) -> float:
+        df = self.df.get(term, 0)
+        return math.log(1 + (self.n - df + 0.5) / (df + 0.5))
+
+    def search(self, query: str, k: int = 3) -> list[dict]:
+        q = _tokens(query)
+        scored = []
+        for i, tf in enumerate(self.tfs):
+            score = 0.0
+            dl = self.lengths[i]
+            for term in q:
+                f = tf.get(term, 0)
+                if not f:
+                    continue
+                denom = f + self.k1 * (1 - self.b + self.b * dl / max(self.avg, 1e-9))
+                score += self.idf(term) * f * (self.k1 + 1) / denom
+            if score > 0:
+                scored.append((score, i))
+        scored.sort(reverse=True)
+        out = []
+        for score, i in scored[:k]:
+            d = dict(self.docs[i])
+            d["score"] = round(score, 3)
+            out.append(d)
+        return out
+
+
+def search_docs(query: str, k: int = 3) -> list[dict]:
+    """Return the top-k evidence cards, each with doc, section, page, scope and URL."""
+    if not isinstance(query, str) or not query.strip():
+        raise ValueError("query must be a non-empty string")
+    return _BM25(_load()).search(query, k=max(1, min(int(k), 10)))

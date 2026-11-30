@@ -5,6 +5,8 @@ on:
 jobs:
   test:
     runs-on: ubuntu-latest
+    env:
+      STRICT_LLM_REPLAY: "1"
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -18,3 +20,5 @@ jobs:
         run: bash scripts/reproduce.sh
       - name: Reproduce stress results
         run: bash scripts/reproduce_stress.sh
+      - name: Reproduce v4 coverage, probe, pilot, and annotation smoke test
+        run: bash scripts/reproduce_v4.sh

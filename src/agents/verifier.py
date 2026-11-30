@@ -3,8 +3,10 @@ from __future__ import annotations
 
 import re
 
-from ..tools import ToolError, query_depth, search_docs
-from .common import VALID_STAGES
+from ..tools import ToolError, bracket_inspections, lookup_inspection, query_depth, search_docs
+from ..tools.depth import valid_stages
+from ..tools.profiles import using_v4
+from .common import TIME_TOOLS
 
 NUMERIC = re.compile(
     r"p99|p99\.9|depth|micromet|micrometer|\bum\b|value|increase|difference|"
@@ -43,11 +45,19 @@ def check(question: str, plan: list[dict], refuse: bool = False, needs: list[dic
                 query_depth(call["args"].get("stage"), call["args"].get("metric"))
             elif call["tool"] == "search_docs":
                 search_docs(call["args"].get("query", ""), call["args"].get("k", 3))
+            elif using_v4() and call["tool"] in TIME_TOOLS:
+                tool = lookup_inspection if call["tool"] == "lookup_inspection" else bracket_inspections
+                tool(**call["args"])
         except (ToolError, TypeError, ValueError) as exc:
             errors.append(f"R2 invalid arguments: {exc}")
 
     numeric = bool(NUMERIC.search(q))
     doc = bool(DOC.search(q_without_how_much))
+    if using_v4() and names.intersection(TIME_TOOLS):
+        if not re.search(r"p99|depth|µm|micromet|worn_frac", q):
+            numeric = False
+        if not re.search(r"guide|nsk|regime|transition|paper|failure|stop|why", q):
+            doc = False
     if numeric and "query_depth" not in names and not refuse:
         errors.append("R1 numeric question without query_depth")
     if doc and "search_docs" not in names and not refuse:
@@ -61,7 +71,7 @@ def check(question: str, plan: list[dict], refuse: bool = False, needs: list[dic
                 errors.append(f"R5 unsupported request needs a document explanation: {phrase}")
 
     stages = [int(x) for x in re.findall(r"stage\s*(\d+)", q)]
-    bad = [s for s in stages if s not in VALID_STAGES]
+    bad = [s for s in stages if s not in valid_stages()]
     if bad and numeric and not refuse:
         errors.append(f"R6 stage(s) {bad} are outside the frozen table")
 

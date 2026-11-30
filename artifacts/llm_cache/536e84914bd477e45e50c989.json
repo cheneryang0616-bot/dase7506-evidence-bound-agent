@@ -1,0 +1,22 @@
+{
+  "content": "{\"evidence_needs\":[{\"type\":\"data\",\"stage\":3,\"metric\":\"p99\"}],\"candidates\":[{\"plan\":[{\"tool\":\"query_depth\",\"args\":{\"stage\":3,\"metric\":\"p99\"}}],\"refuse\":false,\"why\":\"The requested stage and metric are directly available through query_depth for sampled p99 depth statistics.\"}]}",
+  "model": "deepseek-flash",
+  "request_hash": "536e84914bd477e45e50c989",
+  "created_at": "2026-11-30T16:47:24Z",
+  "usage": {
+    "prompt_tokens": 389,
+    "completion_tokens": 151,
+    "total_tokens": 540,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 78
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 389
+  },
+  "response_model": "deepseek-flash",
+  "finish_reason": "stop",
+  "duration_s": 1.506
+}

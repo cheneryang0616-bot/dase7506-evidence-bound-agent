@@ -5,7 +5,7 @@ import re
 
 from ..tools import ToolError, query_depth, search_docs
 from ..tools.docs import _BM25, _tokens
-from .common import VALID_STAGES
+from ..tools.depth import valid_stages
 
 GENERIC = {"stage", "hour", "h", "boundary", "boundaries", "mapping", "mapp", "boundari", "table", "card", "test"}
 STOP = {
@@ -93,7 +93,7 @@ def _stage_metric(need: str):
     if not m:
         return None, None
     stage = int(m.group(1))
-    if stage not in VALID_STAGES:
+    if stage not in valid_stages():
         return None, None
     metric = "p99"
     low = need.lower()
@@ -129,7 +129,7 @@ def repair(needs: list[dict], docs: list[dict], data: list[dict], max_rounds: in
         for need in state["gaps"]:
             if need.get("kind") == "data":
                 stage, metric = need.get("stage"), need.get("metric")
-                if stage in VALID_STAGES:
+                if stage in valid_stages():
                     try:
                         item = query_depth(stage, metric)
                         if not any((d["stage"], d["metric"]) == (stage, metric) for d in data):

@@ -3,7 +3,8 @@ from __future__ import annotations
 
 import re
 
-from .common import VALID_STAGES
+from ..tools.depth import valid_stages
+from ..tools.profiles import using_v4
 
 DATA_WORDS = (
     "p99", "p99.9", "depth", "micrometre", "micrometer", " um", "value",
@@ -24,6 +25,8 @@ REFUSE_WORDS = (
 
 
 def _stages(q: str) -> list[int]:
+    if using_v4():
+        return [int(x) for x in re.findall(r"(?:stage|inspection)[-\s]*(\d+)", q)]
     return [int(x) for x in re.findall(r"stage[-\s]*(\d+)", q)]
 
 
@@ -49,19 +52,42 @@ def plan(question: str) -> dict:
     missing = []
     calls = []
 
+    if using_v4():
+        hour = re.search(r"\b(\d+(?:\.\d+)?)\s*(?:h|hours?)\b", q)
+        if hour and re.search(r"bracket|surround|before and after", q):
+            calls.append({"tool": "bracket_inspections", "args": {"hour": float(hour[1])}})
+            wants_data = False
+        elif stages and re.search(r"when|what (?:test )?hour|inspection time|monitoring window", q):
+            calls.extend({"tool": "lookup_inspection", "args": {"stage": s}} for s in stages)
+            wants_data = wants_data and bool(re.search(r"p99|depth|worn fraction", q))
+        if re.search(r"\brul\b|time (?:left|remaining) until (?:failure|it fails)", q):
+            refuse = True
+        if re.search(r"subtract .*pixel|subtract .*point|pointwise (?:volume|subtraction)", q):
+            refuse = True
+        queries = []
+        if any(s == 1 for s in stages) and wants_data:
+            queries.append("stage 1 partial circumference missing 3D")
+        if re.search(r"\brul\b|\bfailure\b|instrument limit", q):
+            queries.append("326 h test stop instrument limit physical failure remaining life")
+        if re.search(r"bracket|transition|wear regime", q):
+            queries.append("nominal wear regime boundaries 95 h 245 h")
+        for query in queries:
+            calls.append({"tool": "search_docs", "args": {"query": query, "k": 3}})
+
     if wants_data:
-        bad = [s for s in stages if s not in VALID_STAGES]
+        available = valid_stages()
+        bad = [s for s in stages if s not in available]
         if bad:
             refuse = True
-            missing.append(f"depth data for stage(s) {bad}; only stages {list(VALID_STAGES)} are frozen")
+            missing.append(f"depth data for stage(s) {bad}; only stages {list(available)} are frozen")
         elif "highest" in q or "maximum p99" in q:
-            calls.extend({"tool": "query_depth", "args": {"stage": s, "metric": metric}} for s in VALID_STAGES)
+            calls.extend({"tool": "query_depth", "args": {"stage": s, "metric": metric}} for s in available)
         elif len(stages) >= 2:
             calls.extend({"tool": "query_depth", "args": {"stage": s, "metric": metric}} for s in stages[:2])
         elif len(stages) == 1:
             calls.append({"tool": "query_depth", "args": {"stage": stages[0], "metric": metric}})
 
-    if wants_docs or not calls:
+    if (wants_docs and not (using_v4() and any(c["tool"] == "search_docs" for c in calls))) or not calls:
         calls.append({"tool": "search_docs", "args": {"query": question, "k": 3}})
 
     if refuse and not missing:

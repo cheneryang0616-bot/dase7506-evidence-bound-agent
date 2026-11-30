@@ -4,3 +4,7 @@ __pycache__/
 *.pyc
 data/raw/
 .DS_Store
+/report/main.aux
+/report/main.log
+/report/main.out
+/report/missfont.log

@@ -1,0 +1,401 @@
+{
+  "annotation_status": "ai_simulated",
+  "annotator_ids": [],
+  "simulated_annotator_id": "reviewer-a",
+  "annotation_provenance": {
+    "method": "ai_simulated",
+    "evidence_packet": "reviewer-a.zip"
+  },
+  "snapshot": {
+    "data/questions/maintenance_public.jsonl": "44fb9c4111d5287c3cf3e1595fb1f43cf0521d007c340c1201d3e41da3119117",
+    "data/corpus/cards.jsonl": "c07357f691f1c7935bcf99f9c7059383f66d2c0c0a9f3ade3f570c8747ed314c",
+    "data/corpus/cards_v4_overrides.jsonl": "511747391f4a9c9a446f5f0ae40b3e110e55a12606fb317ddf3bdc5696bb25f3",
+    "data/derived/topography_v4.json": "0d12d240a88a95773fcd701aa7b390c7c99df7fa5b3d1203e2293f056cec238c",
+    "data/derived/inspections_v4.json": "85407180587fb0efb4bd65e6d220e4bfa01cb1ca0d0ec879eeaf9f1ffb075079"
+  },
+  "records": [
+    {
+      "id": "maint_29856",
+      "question": "Grass wraps around a mower PTO shaft and the support bearing keeps losing its overheated seal. How can I keep debris away from the seal?",
+      "answerability": "partially_answerable",
+      "claims": [
+        "Improving sealing is a general countermeasure for debris ingress in rolling bearings."
+      ],
+      "evidence_groups": [
+        [
+          "nsk_wear"
+        ]
+      ],
+      "expected_structured": [],
+      "scope_note": "Selecting a way to deflect wrapped grass requires the mower’s PTO, guard and seal layout, and the cause of the reported overheating remains undetermined."
+    },
+    {
+      "id": "maint_29978",
+      "question": "After I lubricated two hand spinners, the rolling bearings got quieter but the spinners coasted for much less time. What could make both happen?",
+      "answerability": "insufficient_evidence",
+      "claims": [],
+      "evidence_groups": [],
+      "expected_structured": [],
+      "scope_note": "The packet lacks evidence linking the lubricant or its amount to both quieter operation and shorter coast time in a hand spinner."
+    },
+    {
+      "id": "maint_38582",
+      "question": "A compressor motor lists a grease on its nameplate. How can I tell whether and where this motor needs regreasing?",
+      "answerability": "partially_answerable",
+      "claims": [
+        "General bearing maintenance includes checking lubricant properties and replenishment requirements."
+      ],
+      "evidence_groups": [
+        [
+          "nsk_inspect"
+        ]
+      ],
+      "expected_structured": [],
+      "scope_note": "Whether each motor bearing is regreasable and where to apply grease require the motor’s service documentation or bearing and fitting layout."
+    },
+    {
+      "id": "maint_46980",
+      "question": "I need to assemble a steel bearing, an aluminum housing and an aluminum shaft at home. What preparation and tools should I use?",
+      "answerability": "insufficient_evidence",
+      "claims": [],
+      "evidence_groups": [],
+      "expected_structured": [],
+      "scope_note": "The packet lacks an assembly procedure, specified fits and a tool list for this steel bearing and aluminum shaft and housing."
+    },
+    {
+      "id": "maint_58151",
+      "question": "My mechanic diagnosed a worn A/C compressor bearing after the car started making more noise. What could happen if I delay replacing it?",
+      "answerability": "insufficient_evidence",
+      "claims": [],
+      "evidence_groups": [],
+      "expected_structured": [],
+      "scope_note": "The packet lacks evidence on the failure progression or downstream effects of delaying replacement of this A/C compressor bearing."
+    },
+    {
+      "id": "maint_60784",
+      "question": "A differential lost drive with heavy clanking and I found a destroyed bearing. Could that explain the pinion hitting or skipping over the ring gear?",
+      "answerability": "insufficient_evidence",
+      "claims": [],
+      "evidence_groups": [],
+      "expected_structured": [],
+      "scope_note": "Linking bearing destruction to loss of gear engagement requires the location of the failed bearing and evidence on pinion support, movement or gear mesh in this differential."
+    },
+    {
+      "id": "maint_62978",
+      "question": "The little bearings in my bicycle brake caliper sit in plastic. Should I use ordinary bicycle grease or silicone grease there?",
+      "answerability": "needs_clarification",
+      "claims": [],
+      "evidence_groups": [],
+      "expected_structured": [],
+      "scope_note": "Identify the caliper model and plastic material or provide the manufacturer’s lubricant specification so compatibility can be assessed."
+    },
+    {
+      "id": "maint_63669",
+      "question": "I can see grooves running from the center of a bearing toward the edge. What damage mechanism should I investigate?",
+      "answerability": "partially_answerable",
+      "claims": [
+        "General bearing guidance lists debris ingress, poor lubrication, progression from rust or electrical erosion, and irregular rolling-element motion as possible causes of wear.",
+        "Bearing damage diagnosis uses both the type and the location of the damage."
+      ],
+      "evidence_groups": [
+        [
+          "nsk_wear",
+          "nsk_chart"
+        ]
+      ],
+      "expected_structured": [],
+      "scope_note": "The packet gives no mechanism specific to outward-running grooves, so the affected bearing surface and its operating history are needed to narrow the diagnosis."
+    },
+    {
+      "id": "maint_68510",
+      "question": "My steering and front wheel vibrate more at higher speeds. How can I tell if the noise is coming from a wheel bearing or the CV axle?",
+      "answerability": "partially_answerable",
+      "claims": [
+        "Measured vibration can be analyzed spectrally to help locate its source.",
+        "Vibration results depend on operating conditions and sensor location."
+      ],
+      "evidence_groups": [
+        [
+          "nsk_vibration"
+        ]
+      ],
+      "expected_structured": [],
+      "scope_note": "The packet provides no wheel-bearing or CV-axle signatures to distinguish the two from speed-related vibration alone."
+    },
+    {
+      "id": "maint_69002",
+      "question": "The hum from the front of the vehicle got louder after replacing the second wheel hub. How would I tell if the new bearing is defective?",
+      "answerability": "partially_answerable",
+      "claims": [
+        "Vibration spectrum analysis can help locate a vibration source and detect bearing defects.",
+        "Evaluation criteria for vibration depend on the application, including operating conditions and measurement location."
+      ],
+      "evidence_groups": [
+        [
+          "nsk_vibration"
+        ]
+      ],
+      "expected_structured": [],
+      "scope_note": "Confirming a defect in the replacement hub requires evidence that localizes the hum to that hub and a vehicle-specific evaluation criterion."
+    },
+    {
+      "id": "maint_69453",
+      "question": "Why do the cones in bicycle hub bearings pit, and what could cause the inner and outer race surfaces to wear differently?",
+      "answerability": "partially_answerable",
+      "claims": [
+        "Debris ingress, poor lubrication, and deterioration following rust or electrical erosion are possible contributors to bearing wear in general.",
+        "The type and location of surface damage can guide investigation of mounting, lubrication, load and sealing."
+      ],
+      "evidence_groups": [
+        [
+          "nsk_wear",
+          "nsk_chart"
+        ]
+      ],
+      "expected_structured": [],
+      "scope_note": "The packet does not identify a cause for the reported cone pits or explain why the two race surfaces in this bicycle hub wore differently."
+    },
+    {
+      "id": "maint_71098",
+      "question": "My bicycle front hub started clicking after I overhauled it. How do I work out what is making the click?",
+      "answerability": "partially_answerable",
+      "claims": [
+        "General bearing inspection includes checking for operating noise and inspecting the raceway during maintenance.",
+        "If there is observable bearing damage, its type and location can guide checks of mounting and lubrication."
+      ],
+      "evidence_groups": [
+        [
+          "nsk_inspect",
+          "nsk_chart"
+        ]
+      ],
+      "expected_structured": [],
+      "scope_note": "The packet lacks a bicycle-hub procedure to isolate a post-overhaul click from other sources on the front wheel."
+    },
+    {
+      "id": "maint_71269",
+      "question": "Could a bad clutch release bearing lead to damage to the transmission input shaft?",
+      "answerability": "insufficient_evidence",
+      "claims": [],
+      "evidence_groups": [],
+      "expected_structured": [],
+      "scope_note": "The packet lacks the clutch and gearbox layout or a documented failure path linking the release bearing to input-shaft damage."
+    },
+    {
+      "id": "maint_71455",
+      "question": "The rolling surface on my wheel bearings looks dull instead of shiny. How do I tell if this is acceptable wear?",
+      "answerability": "partially_answerable",
+      "claims": [
+        "Raceway inspection is part of deciding whether a bearing can be reused or should be replaced.",
+        "The type and location of observed damage can guide diagnosis."
+      ],
+      "evidence_groups": [
+        [
+          "nsk_inspect",
+          "nsk_chart"
+        ]
+      ],
+      "expected_structured": [],
+      "scope_note": "The packet supplies no acceptance criterion for a dull finish on the rolling surface of this wheel bearing."
+    },
+    {
+      "id": "maint_72260",
+      "question": "The bearing cups in my wheel hub have deep pitting. Which parts of the hub can I replace?",
+      "answerability": "insufficient_evidence",
+      "claims": [],
+      "evidence_groups": [],
+      "expected_structured": [],
+      "scope_note": "A parts diagram or service instructions for the hub are needed to establish whether the pitted cups are separate replaceable parts."
+    },
+    {
+      "id": "maint_74093",
+      "question": "I rebuilt a bicycle rear hub and now hear the balls rattle or click as I spin it. Where should I look for the cause?",
+      "answerability": "partially_answerable",
+      "claims": [
+        "Bearing inspection includes checking operational noise and examining the raceway during maintenance.",
+        "When damage is found, its type and location can guide checks of mounting and lubrication."
+      ],
+      "evidence_groups": [
+        [
+          "nsk_inspect",
+          "nsk_chart"
+        ]
+      ],
+      "expected_structured": [],
+      "scope_note": "The packet lacks the hub’s assembly and adjustment specifications and does not identify what makes the balls rattle or click."
+    },
+    {
+      "id": "maint_77307",
+      "question": "The cones in my mountain bike hub are pitted. What are the repair options for this hub?",
+      "answerability": "insufficient_evidence",
+      "claims": [],
+      "evidence_groups": [],
+      "expected_structured": [],
+      "scope_note": "Choosing a repair requires knowing which cones and other race surfaces are serviceable on this hub and which replacement parts are available."
+    },
+    {
+      "id": "maint_77415",
+      "question": "I found what looks like pitting on my bicycle axle cones and balls. How can I judge how serious it is?",
+      "answerability": "partially_answerable",
+      "claims": [
+        "Raceway inspection informs the decision to reuse or replace a bearing.",
+        "The observed damage type and location are inputs to general bearing damage diagnosis."
+      ],
+      "evidence_groups": [
+        [
+          "nsk_inspect",
+          "nsk_chart"
+        ]
+      ],
+      "expected_structured": [],
+      "scope_note": "The packet lacks a bicycle-hub acceptance criterion for the apparent pits on the cones or balls."
+    },
+    {
+      "id": "maint_80897",
+      "question": "I opened a bicycle hub and found a worn bearing cone. What can be serviced and what needs replacement?",
+      "answerability": "insufficient_evidence",
+      "claims": [],
+      "evidence_groups": [],
+      "expected_structured": [],
+      "scope_note": "The hub’s service documentation or parts diagram is needed to determine whether the cone is separately replaceable and which other components can be retained."
+    },
+    {
+      "id": "maint_82143",
+      "question": "Can I use the time a bicycle wheel takes to coast to a stop to decide when its hub needs cleaning and fresh grease?",
+      "answerability": "partially_answerable",
+      "claims": [
+        "General maintenance guidance checks lubricant condition and replenishment, operating noise and vibration."
+      ],
+      "evidence_groups": [
+        [
+          "nsk_inspect"
+        ]
+      ],
+      "expected_structured": [],
+      "scope_note": "The packet gives no validated relationship between a bicycle wheel’s coast-to-stop time and the need to clean or regrease its hub."
+    },
+    {
+      "id": "maint_82183",
+      "question": "When packing a bicycle hub, how much grease should I use? Is coating the surfaces enough?",
+      "answerability": "insufficient_evidence",
+      "claims": [],
+      "evidence_groups": [],
+      "expected_structured": [],
+      "scope_note": "The packet specifies neither a grease quantity nor whether surface coating alone is sufficient for this hub."
+    },
+    {
+      "id": "maint_89656",
+      "question": "A wheel bearing needed replacement again after about 14 months. What else should be checked for a recurring problem?",
+      "answerability": "partially_answerable",
+      "claims": [
+        "A damage diagnosis can use the type and location of the damage to investigate handling, mounting, lubrication, load, speed and sealing."
+      ],
+      "evidence_groups": [
+        [
+          "nsk_chart"
+        ]
+      ],
+      "expected_structured": [],
+      "scope_note": "Prioritizing checks for this recurring wheel-bearing failure requires damage observations and vehicle-specific installation and service information."
+    },
+    {
+      "id": "maint_91065",
+      "question": "My bicycle still has a front-end ping or creak after I greased the other components. Do I have to pull the headset bearings to regrease them?",
+      "answerability": "needs_clarification",
+      "claims": [],
+      "evidence_groups": [],
+      "expected_structured": [],
+      "scope_note": "Identify the headset model or bearing construction and the conditions that reproduce the creak to assess whether bearing removal for regreasing is applicable."
+    },
+    {
+      "id": "maint_92087",
+      "question": "I want to degrease a bicycle freehub ratchet. How do I clean the areas next to its sealed bearings without affecting the bearings?",
+      "answerability": "insufficient_evidence",
+      "claims": [],
+      "evidence_groups": [],
+      "expected_structured": [],
+      "scope_note": "The packet lacks a freehub-specific procedure for keeping degreaser out of the sealed bearings while cleaning the ratchet area."
+    },
+    {
+      "id": "maint_93993",
+      "question": "My internally geared bike hub felt tight and ground when I turned it, and I found rusty water inside. Where could water be getting in?",
+      "answerability": "partially_answerable",
+      "claims": [
+        "Sealing is a general factor to investigate when contamination is found in a rolling bearing."
+      ],
+      "evidence_groups": [
+        [
+          "nsk_wear"
+        ]
+      ],
+      "expected_structured": [],
+      "scope_note": "The actual water entry path requires the hub’s seal and opening layout plus observations of where water could have entered."
+    },
+    {
+      "id": "maint_94131",
+      "question": "My van whines at road speed and the pitch changes in neutral. The gearbox bearings were replaced recently. How can I narrow down where the sound comes from?",
+      "answerability": "partially_answerable",
+      "claims": [
+        "Vibration measurements and spectrum analysis can help locate the source.",
+        "Operating conditions and sensor location affect measured vibration."
+      ],
+      "evidence_groups": [
+        [
+          "nsk_vibration"
+        ]
+      ],
+      "expected_structured": [],
+      "scope_note": "Interpreting the van’s pitch change in neutral requires vehicle-specific source signatures or measurements at candidate components."
+    },
+    {
+      "id": "maint_94249",
+      "question": "The suspected wheel-bearing grinding is louder during the hottest part of the day. Could the outdoor temperature explain it?",
+      "answerability": "insufficient_evidence",
+      "claims": [],
+      "evidence_groups": [],
+      "expected_structured": [],
+      "scope_note": "The packet contains no evidence linking outdoor temperature to this vehicle’s grinding noise or establishing the wheel bearing as its source."
+    },
+    {
+      "id": "maint_96878",
+      "question": "My bicycle hub feels rough, and solvent did not remove the dark patches on the bearing cup. How can I tell whether it can be cleaned or repaired?",
+      "answerability": "partially_answerable",
+      "claims": [
+        "General maintenance guidance calls for inspecting the raceway to decide whether the bearing can be reused or should be replaced.",
+        "The type and location of observed surface damage can guide investigation of its cause."
+      ],
+      "evidence_groups": [
+        [
+          "nsk_inspect",
+          "nsk_chart"
+        ]
+      ],
+      "expected_structured": [],
+      "scope_note": "Distinguishing persistent discoloration from material damage in this cup requires surface inspection and an applicable service criterion."
+    },
+    {
+      "id": "maint_96973",
+      "question": "New cartridge bearings spun freely out of the box but turn stiffly after pressing them into the hub. What could make them bind after installation?",
+      "answerability": "partially_answerable",
+      "claims": [
+        "Mounting is a possible contributor to bearing problems to investigate using the damage type and location."
+      ],
+      "evidence_groups": [
+        [
+          "nsk_chart"
+        ]
+      ],
+      "expected_structured": [],
+      "scope_note": "Determining whether the installed cartridges bind because of fit, assembly or another cause requires hub-specific installation information and checks of the fitted parts."
+    },
+    {
+      "id": "maint_97019",
+      "question": "I am servicing a rear bicycle hub. After removing the cassette, I am stuck at the smooth pieces covering the ends of the axle. How can I get to the bearings?",
+      "answerability": "needs_clarification",
+      "claims": [],
+      "evidence_groups": [],
+      "expected_structured": [],
+      "scope_note": "Provide the hub model or clear images of both axle ends so the smooth parts can be identified before choosing a removal method."
+    }
+  ]
+}

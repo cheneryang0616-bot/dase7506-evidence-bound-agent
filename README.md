@@ -1,10 +1,12 @@
 # Evidence-Bound Tool Use for Wear-Degradation Data
 
-**DASE7506 final project (individual).** Status: v3 held-out benchmark, five strategies, ablations and the IEEE report are complete. The repository runs offline with no API key and no third-party packages. The 30-question v1 benchmark is archived at tag `v0.1-course`.
+**DASE7506 final project (individual).** The submission is tagged `v1.1-final`. It includes the v3 held-out benchmark, five strategies, ablations, the v4 extension, and the IEEE report. The agent and its reproduction scripts run offline with Python's standard library. The original report is available at `v1.0-final`.
 
-**Report:** [`DASE7506_3036837382_LI Zhihao.pdf`](DASE7506_3036837382_LI%20Zhihao.pdf) (6 pages; 5 pages main text, appendix and references excluded from the main-text limit). Source: [`report/main.tex`](report/main.tex).
+**Report** [Submission PDF](DASE7506_3036837382_LI%20Zhihao.pdf) and [LaTeX source](report/main.tex).
 
 Repository: **https://github.com/cheneryang0616-bot/dase7506-evidence-bound-agent**
+
+**v4 extension.** The sampled depth table covers all 29 released 3D inspection stages. Expanding availability from five to 29 stages increased fixed-format lookup completion from 20/116 to 116/116. The extension includes a 30-question maintenance pipeline smoke test with AI-simulated labels and zero human reviewers. [Implementation and results](docs/v4.md)
 
 ## Research question
 
@@ -23,7 +25,7 @@ The stress set isolates the evidence-boundary traps: pointwise subtraction, trea
 | C plan+verify | 13/30 (43.3%) | 10 | 3 | 0 |
 | D C retrieval + grounded synthesis | 14/30 (46.7%) | **0** | **0** | 6 |
 
-D is the only condition with zero unsafe answers. Paired safety (violation-free): A vs D p = 0.0039, B vs D p < 0.0001, C vs D p = 0.0020. The price is six over-refusals: D refuses some answerable "no" questions because its citation check cannot ground a negative claim. This is the central safety–coverage trade-off reported in the paper.
+D is the only condition with zero unsafe answers on this set. In paired violation-free comparisons with D, A has p = 0.0039, B has p < 0.0001, and C has p = 0.0020. D over-refuses six questions with qualified negative answers.
 
 ## Results (v3 held-out: 73 questions)
 
@@ -37,7 +39,7 @@ This is the held-out evaluation: no prompt, verifier or label was changed after 
 | C+ plan+verify+evidence check | 51/73 (69.9%) | [0.59, 0.79] | 49/73 | 18 | 5/11 | 1.4 |
 | D C retrieval + grounded synthesis | 51/73 (69.9%) | [0.59, 0.79] | 49/73 | **5** | 5/11 | 1.4 |
 
-**Completeness does not improve over the rule baseline on the harder held-out set** (all paired McNemar p = 1.00). The v2 gain did not replicate. **Safety does improve:** D cuts evidence violations from 16 (A), 18 (B), 18 (C) to **5**, with paired violation-free comparisons p = 0.0010, 0.0002 and 0.0002 respectively. D achieves this without losing completeness: every synthesised claim must carry a retrieved citation or a data line whose numbers pass a deterministic check.
+On the 73-question held-out test, A completes 52 questions and C and D each complete 51 (paired McNemar p = 1.00 against A). D reduces evidence violations to **5** from 16 for A, 18 for B, and 18 for C. The respective paired violation-free comparisons yield p = 0.0010, 0.0002 and 0.0002. The C-to-D comparison measures the full synthesis procedure. The checker ablation and 326 h probe are described below.
 
 The failure pattern is retrieval/composition, not routing: 29-vs-30 inspection wording, guide-scope questions where the stage number dominates the query, 95 h/245 h bracket questions that need two cards, and unit/volume questions where the second card is missing. Full tables are in `results/summary_v3.md`.
 
@@ -92,8 +94,12 @@ Requires Python 3.9+; no third-party packages.
 
 ```bash
 python3 -m venv .venv && source .venv/bin/activate
-python scripts/smoke_test.py     # tool checks
-bash scripts/reproduce.sh        # main table from cached plans
+python -m unittest discover -s tests -q
+export STRICT_LLM_REPLAY=1
+bash scripts/reproduce_v3.sh      # 73 held-out questions
+bash scripts/reproduce.sh         # 47 validation questions
+bash scripts/reproduce_stress.sh  # 30 adversarial questions
+bash scripts/reproduce_v4.sh      # pilot, coverage, checker probe, maintenance smoke test
 ```
 
 `scripts/reproduce_v3.sh` runs A, B, C, C+ and D on the held-out v3 split, re-scores them, rebuilds `results/summary_v3.md`, and ends with `OK: reproduced v3 counts match expected_results_v3.json`. `scripts/reproduce.sh` does the same for v2 validation. It needs no API key and no network. D reuses C's exact plans (`--plans`), so the comparison isolates answer composition. `scripts/reproduce_stress.sh` reproduces the 30-question safety table in the same way.
@@ -117,19 +123,18 @@ Live calls write a cache entry keyed by the SHA-256 of the provider, endpoint an
 ## Data provenance and scope
 
 - The five-stage table comes from a previous run on the XJTU **Lifecycle wear degradation multimodal dataset of a ball-ring unit** (Wang et al., 2025, DOI [10.13140/RG.2.2.25027.05924](https://doi.org/10.13140/RG.2.2.25027.05924)). Raw `.npy` files are not redistributed: they are large and the release states no redistribution licence.
-- A test at 326 h stopped because vibration exceeded the sensor range; it is **not** a defined physical failure. The project therefore does **not** predict remaining useful life.
+- The ball-ring test stopped at 326 h when vibration exceeded the sensor range. Physical remaining useful life for this specimen requires a documented failure endpoint. The v4 RUL backtest uses a separate run-to-failure dataset.
 - Cross-stage topography is not axially aligned. Only distribution-level statistics are comparable; pointwise subtraction is invalid.
 - The NSK guide cards are short paraphrases for research use, with page references and a link to the original. They are not a substitute for the guide.
 
 ## Ablations
 
-`results/ablations.md` reports retrieval depth, distractor cards, and the claim checker. Retrieval is non-monotone ($k=1$: 48/73; $k=3$ and $k=10$: 52/73; default $k=5$: 51/73). Ten synthetic distractor cards lower v3 to 49/73 and stress to 11/30. Removing the deterministic checker does not reduce safety on these sets (v3: 51/73, 4 violations; stress: 14/30, 0 violations), so the checker is an audit mechanism rather than the source of D's gain.
+Retrieval depth ranges from 48/73 complete at $k=1$ to 52/73 at $k=3$ and $k=10$, with 51/73 at the default $k=5$. Ten distractor cards lower v3 completeness to 49/73 and stress completeness to 11/30. The checker-enabled and checker-disabled synthesis variants have 5 and 4 violations on v3 respectively. Both have zero violations on the stress set. The isolated 326 h probe shows that the checker accepts a physical-failure claim that contradicts its citation. [Ablation results](results/ablations.md) · [Probe results](results/v4/claim_checker_probe.json)
 
-## Next
+## Maintenance question review
 
-1. Optional: recover the full 29-stage topography series for a richer data channel; the current five stages are a documented limitation.
-2. Optional: complete the `deepseek-reasoner` comparison; the run was started but not completed, and the report lists this as a limitation.
+The [annotation protocol](data/annotations/README.md) describes independent labeling and adjudication for the 30 collected questions. It also provides the commands to reproduce the pipeline smoke test with AI-simulated labels.
 
 ## Licence and disclosure
 
-Code: MIT. Derived table, evidence cards and question labels: CC BY 4.0 for the parts created here; quoted material remains with its original source. The project reuses the author's dissertation data pipeline; the course report will disclose this and any substantive AI assistance.
+Code: MIT. Project-authored evidence cards and question labels: CC BY 4.0. Adapted public maintenance questions: CC BY-SA 4.0, with attributions in the dataset. Original source material retains its applicable terms. The project reuses the author's dissertation data pipeline and discloses this and substantive AI assistance in the course report.

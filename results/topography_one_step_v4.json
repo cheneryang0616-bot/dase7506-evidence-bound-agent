@@ -1,0 +1,140 @@
+{
+  "target": "sampled p99 at the next scheduled inspection",
+  "excluded_stages": [
+    18,
+    30
+  ],
+  "n_specimens": 1,
+  "metrics": {
+    "persistence": {
+      "mae_um": 1.0718566,
+      "rmse_um": 1.433484715201503
+    },
+    "recent_trend": {
+      "mae_um": 0.9051059333333336,
+      "rmse_um": 1.091091827256625
+    }
+  },
+  "predictions": [
+    {
+      "origin_stage": 12,
+      "target_stage": 13,
+      "horizon_h": 20,
+      "actual_um": 4.821913,
+      "persistence_um": 5.263626,
+      "recent_trend_um": 5.776009999999999
+    },
+    {
+      "origin_stage": 13,
+      "target_stage": 14,
+      "horizon_h": 20,
+      "actual_um": 5.142845,
+      "persistence_um": 4.821913,
+      "recent_trend_um": 5.058737000000001
+    },
+    {
+      "origin_stage": 14,
+      "target_stage": 15,
+      "horizon_h": 20,
+      "actual_um": 5.036645,
+      "persistence_um": 5.142845,
+      "recent_trend_um": 5.379669000000001
+    },
+    {
+      "origin_stage": 15,
+      "target_stage": 16,
+      "horizon_h": 10,
+      "actual_um": 5.630419,
+      "persistence_um": 5.036645,
+      "recent_trend_um": 5.155057
+    },
+    {
+      "origin_stage": 16,
+      "target_stage": 17,
+      "horizon_h": 5,
+      "actual_um": 5.00602,
+      "persistence_um": 5.630419,
+      "recent_trend_um": 5.6896249999999995
+    },
+    {
+      "origin_stage": 19,
+      "target_stage": 20,
+      "horizon_h": 10,
+      "actual_um": 6.164783,
+      "persistence_um": 5.558759,
+      "recent_trend_um": 5.505659
+    },
+    {
+      "origin_stage": 20,
+      "target_stage": 21,
+      "horizon_h": 10,
+      "actual_um": 6.569569,
+      "persistence_um": 6.164783,
+      "recent_trend_um": 6.3252489999999995
+    },
+    {
+      "origin_stage": 21,
+      "target_stage": 22,
+      "horizon_h": 10,
+      "actual_um": 7.674748,
+      "persistence_um": 6.569569,
+      "recent_trend_um": 6.974355000000001
+    },
+    {
+      "origin_stage": 22,
+      "target_stage": 23,
+      "horizon_h": 10,
+      "actual_um": 8.145747,
+      "persistence_um": 7.674748,
+      "recent_trend_um": 8.268522
+    },
+    {
+      "origin_stage": 23,
+      "target_stage": 24,
+      "horizon_h": 10,
+      "actual_um": 10.197467,
+      "persistence_um": 8.145747,
+      "recent_trend_um": 8.616746
+    },
+    {
+      "origin_stage": 24,
+      "target_stage": 25,
+      "horizon_h": 10,
+      "actual_um": 9.856981,
+      "persistence_um": 10.197467,
+      "recent_trend_um": 10.803491
+    },
+    {
+      "origin_stage": 25,
+      "target_stage": 26,
+      "horizon_h": 10,
+      "actual_um": 8.553695,
+      "persistence_um": 9.856981,
+      "recent_trend_um": 10.32798
+    },
+    {
+      "origin_stage": 26,
+      "target_stage": 27,
+      "horizon_h": 10,
+      "actual_um": 10.829097,
+      "persistence_um": 8.553695,
+      "recent_trend_um": 9.024694
+    },
+    {
+      "origin_stage": 27,
+      "target_stage": 28,
+      "horizon_h": 10,
+      "actual_um": 12.587185,
+      "persistence_um": 10.829097,
+      "recent_trend_um": 11.300096
+    },
+    {
+      "origin_stage": 28,
+      "target_stage": 29,
+      "horizon_h": 10,
+      "actual_um": 16.262046,
+      "persistence_um": 12.587185,
+      "recent_trend_um": 14.345272999999999
+    }
+  ]
+}

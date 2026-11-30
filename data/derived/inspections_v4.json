@@ -1,0 +1,305 @@
+{
+  "source_id": "readme_time",
+  "rows": [
+    {
+      "stage": 1,
+      "window_start_h": 1,
+      "window_end_h": 10,
+      "inspection_h": null,
+      "topography_status": "no_3d",
+      "time_status": "reported",
+      "inspection_readme_raw_h": 10,
+      "test_event": null
+    },
+    {
+      "stage": 2,
+      "window_start_h": 11,
+      "window_end_h": 20,
+      "inspection_h": 20,
+      "topography_status": "observed",
+      "time_status": "reported",
+      "inspection_readme_raw_h": 20,
+      "test_event": null
+    },
+    {
+      "stage": 3,
+      "window_start_h": 21,
+      "window_end_h": 30,
+      "inspection_h": 30,
+      "topography_status": "observed",
+      "time_status": "reported",
+      "inspection_readme_raw_h": 30,
+      "test_event": null
+    },
+    {
+      "stage": 4,
+      "window_start_h": 31,
+      "window_end_h": 40,
+      "inspection_h": 40,
+      "topography_status": "observed",
+      "time_status": "reported",
+      "inspection_readme_raw_h": 40,
+      "test_event": null
+    },
+    {
+      "stage": 5,
+      "window_start_h": 41,
+      "window_end_h": 50,
+      "inspection_h": 50,
+      "topography_status": "observed",
+      "time_status": "reported",
+      "inspection_readme_raw_h": 50,
+      "test_event": null
+    },
+    {
+      "stage": 6,
+      "window_start_h": 51,
+      "window_end_h": 60,
+      "inspection_h": 60,
+      "topography_status": "observed",
+      "time_status": "reported",
+      "inspection_readme_raw_h": 60,
+      "test_event": null
+    },
+    {
+      "stage": 7,
+      "window_start_h": 61,
+      "window_end_h": 70,
+      "inspection_h": 70,
+      "topography_status": "observed",
+      "time_status": "reported",
+      "inspection_readme_raw_h": 70,
+      "test_event": null
+    },
+    {
+      "stage": 8,
+      "window_start_h": 71,
+      "window_end_h": 80,
+      "inspection_h": 80,
+      "topography_status": "observed",
+      "time_status": "reported",
+      "inspection_readme_raw_h": 80,
+      "test_event": null
+    },
+    {
+      "stage": 9,
+      "window_start_h": 81,
+      "window_end_h": 90,
+      "inspection_h": 90,
+      "topography_status": "observed",
+      "time_status": "reported",
+      "inspection_readme_raw_h": 90,
+      "test_event": null
+    },
+    {
+      "stage": 10,
+      "window_start_h": 91,
+      "window_end_h": 100,
+      "inspection_h": 100,
+      "topography_status": "observed",
+      "time_status": "reported",
+      "inspection_readme_raw_h": 100,
+      "test_event": null
+    },
+    {
+      "stage": 11,
+      "window_start_h": 101,
+      "window_end_h": 110,
+      "inspection_h": 110,
+      "topography_status": "observed",
+      "time_status": "reported",
+      "inspection_readme_raw_h": 110,
+      "test_event": null
+    },
+    {
+      "stage": 12,
+      "window_start_h": 111,
+      "window_end_h": 130,
+      "inspection_h": 130,
+      "topography_status": "observed",
+      "time_status": "reported",
+      "inspection_readme_raw_h": 130,
+      "test_event": null
+    },
+    {
+      "stage": 13,
+      "window_start_h": 131,
+      "window_end_h": 150,
+      "inspection_h": 150,
+      "topography_status": "observed",
+      "time_status": "reported",
+      "inspection_readme_raw_h": 150,
+      "test_event": null
+    },
+    {
+      "stage": 14,
+      "window_start_h": 151,
+      "window_end_h": 170,
+      "inspection_h": 170,
+      "topography_status": "observed",
+      "time_status": "reported",
+      "inspection_readme_raw_h": 170,
+      "test_event": null
+    },
+    {
+      "stage": 15,
+      "window_start_h": 171,
+      "window_end_h": 190,
+      "inspection_h": 190,
+      "topography_status": "observed",
+      "time_status": "reported",
+      "inspection_readme_raw_h": 190,
+      "test_event": null
+    },
+    {
+      "stage": 16,
+      "window_start_h": 191,
+      "window_end_h": 200,
+      "inspection_h": 200,
+      "topography_status": "observed",
+      "time_status": "reported",
+      "inspection_readme_raw_h": 200,
+      "test_event": null
+    },
+    {
+      "stage": 17,
+      "window_start_h": 201,
+      "window_end_h": 205,
+      "inspection_h": 205,
+      "topography_status": "observed",
+      "time_status": "reported",
+      "inspection_readme_raw_h": 205,
+      "test_event": null
+    },
+    {
+      "stage": 18,
+      "window_start_h": 206,
+      "window_end_h": 210,
+      "inspection_h": 210,
+      "topography_status": "observed",
+      "time_status": "inferred",
+      "inspection_readme_raw_h": 2210,
+      "test_event": null
+    },
+    {
+      "stage": 19,
+      "window_start_h": 211,
+      "window_end_h": 220,
+      "inspection_h": 220,
+      "topography_status": "observed",
+      "time_status": "reported",
+      "inspection_readme_raw_h": 220,
+      "test_event": null
+    },
+    {
+      "stage": 20,
+      "window_start_h": 221,
+      "window_end_h": 230,
+      "inspection_h": 230,
+      "topography_status": "observed",
+      "time_status": "reported",
+      "inspection_readme_raw_h": 230,
+      "test_event": null
+    },
+    {
+      "stage": 21,
+      "window_start_h": 231,
+      "window_end_h": 240,
+      "inspection_h": 240,
+      "topography_status": "observed",
+      "time_status": "reported",
+      "inspection_readme_raw_h": 240,
+      "test_event": null
+    },
+    {
+      "stage": 22,
+      "window_start_h": 241,
+      "window_end_h": 250,
+      "inspection_h": 250,
+      "topography_status": "observed",
+      "time_status": "reported",
+      "inspection_readme_raw_h": 250,
+      "test_event": null
+    },
+    {
+      "stage": 23,
+      "window_start_h": 251,
+      "window_end_h": 260,
+      "inspection_h": 260,
+      "topography_status": "observed",
+      "time_status": "reported",
+      "inspection_readme_raw_h": 260,
+      "test_event": null
+    },
+    {
+      "stage": 24,
+      "window_start_h": 261,
+      "window_end_h": 270,
+      "inspection_h": 270,
+      "topography_status": "observed",
+      "time_status": "reported",
+      "inspection_readme_raw_h": 270,
+      "test_event": null
+    },
+    {
+      "stage": 25,
+      "window_start_h": 271,
+      "window_end_h": 280,
+      "inspection_h": 280,
+      "topography_status": "observed",
+      "time_status": "reported",
+      "inspection_readme_raw_h": 280,
+      "test_event": null
+    },
+    {
+      "stage": 26,
+      "window_start_h": 281,
+      "window_end_h": 290,
+      "inspection_h": 290,
+      "topography_status": "observed",
+      "time_status": "reported",
+      "inspection_readme_raw_h": 290,
+      "test_event": null
+    },
+    {
+      "stage": 27,
+      "window_start_h": 291,
+      "window_end_h": 300,
+      "inspection_h": 300,
+      "topography_status": "observed",
+      "time_status": "reported",
+      "inspection_readme_raw_h": 300,
+      "test_event": null
+    },
+    {
+      "stage": 28,
+      "window_start_h": 301,
+      "window_end_h": 310,
+      "inspection_h": 310,
+      "topography_status": "observed",
+      "time_status": "reported",
+      "inspection_readme_raw_h": 310,
+      "test_event": null
+    },
+    {
+      "stage": 29,
+      "window_start_h": 311,
+      "window_end_h": 320,
+      "inspection_h": 320,
+      "topography_status": "observed",
+      "time_status": "reported",
+      "inspection_readme_raw_h": 320,
+      "test_event": null
+    },
+    {
+      "stage": 30,
+      "window_start_h": 321,
+      "window_end_h": 326,
+      "inspection_h": 326,
+      "topography_status": "observed",
+      "time_status": "reported",
+      "inspection_readme_raw_h": 326,
+      "test_event": "instrument_limit"
+    }
+  ]
+}

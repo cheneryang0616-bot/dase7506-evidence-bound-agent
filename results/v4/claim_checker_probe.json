@@ -1,0 +1,15 @@
+{
+  "source_id": "prov_stop",
+  "cases": [
+    {
+      "claim": "The test stopped at the instrument limit at 326 h.",
+      "consistent_with_card": true,
+      "accepted": true
+    },
+    {
+      "claim": "The specimen physically failed at 326 h.",
+      "consistent_with_card": false,
+      "accepted": true
+    }
+  ]
+}

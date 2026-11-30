@@ -8,6 +8,8 @@ import re
 from collections import Counter
 from pathlib import Path
 
+from .profiles import using_v4
+
 ROOT = Path(__file__).resolve().parents[2]
 CORPUS = Path(os.environ.get("CORPUS_PATH", str(ROOT / "data" / "corpus" / "cards.jsonl")))
 if not CORPUS.is_absolute():
@@ -43,7 +45,12 @@ def _tokens(text: str) -> list[str]:
 
 def _load() -> list[dict]:
     with CORPUS.open(encoding="utf-8") as fh:
-        return [json.loads(line) for line in fh if line.strip()]
+        docs = [json.loads(line) for line in fh if line.strip()]
+    if using_v4():
+        path = ROOT / "data/corpus/cards_v4_overrides.jsonl"
+        overrides = {row["chunk_id"]: row for row in map(json.loads, path.read_text(encoding="utf-8").splitlines())}
+        return [{**doc, **overrides.get(doc["chunk_id"], {})} for doc in docs]
+    return docs
 
 
 class _BM25:

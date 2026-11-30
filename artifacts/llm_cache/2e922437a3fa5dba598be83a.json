@@ -1,0 +1,22 @@
+{
+  "content": "{\"evidence_needs\":[{\"kind\":\"inspection_lookup\",\"stage\":1}],\"candidates\":[{\"plan\":[{\"tool\":\"lookup_inspection\",\"args\":{\"stage\":1}}],\"refuse\":false,\"why\":\"The stage 1 monitoring window is an inspection-record fact; lookup_inspection(stage=1) distinguishes the monitoring window from an observed 3D inspection.\"}]}",
+  "model": "deepseek-flash",
+  "request_hash": "2e922437a3fa5dba598be83a",
+  "created_at": "2026-11-30T16:47:55Z",
+  "usage": {
+    "prompt_tokens": 387,
+    "completion_tokens": 551,
+    "total_tokens": 938,
+    "prompt_tokens_details": {
+      "cached_tokens": 128
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 470
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 259
+  },
+  "response_model": "deepseek-flash",
+  "finish_reason": "stop",
+  "duration_s": 3.407
+}

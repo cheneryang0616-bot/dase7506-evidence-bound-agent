@@ -1,0 +1,17 @@
+{
+  "provider": "deepseek",
+  "base_url": "https://api.deepseek.com",
+  "model": "deepseek-flash",
+  "api_key_env": "DEEPSEEK_API_KEY",
+  "temperature": 0,
+  "max_tokens": 4096,
+  "cache_dir": "artifacts/llm_cache",
+  "use_configured_budget": true,
+  "strict_replay": true,
+  "thinking": {
+    "type": "disabled"
+  },
+  "response_format": {
+    "type": "json_object"
+  }
+}

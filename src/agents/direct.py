@@ -2,7 +2,7 @@
 from __future__ import annotations
 
 from ..llm import chat
-from .common import VALID_METRICS, VALID_STAGES, normalize_plan, parse_json
+from .common import VALID_METRICS, VALID_STAGES, normalize_plan, parse_json, planner_prompt
 from . import rule
 
 SYSTEM = f"""You are a tool planner for a wear-degradation dataset. Do not answer the question.
@@ -25,7 +25,7 @@ Rules:
 def plan(question: str, live: bool = False) -> dict:
     try:
         text = chat(
-            [{"role": "system", "content": SYSTEM}, {"role": "user", "content": question}],
+            [{"role": "system", "content": planner_prompt(SYSTEM)}, {"role": "user", "content": question}],
             live=live,
             max_tokens=500,
         )

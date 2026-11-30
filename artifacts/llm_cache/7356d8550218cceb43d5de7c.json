@@ -1,0 +1,19 @@
+{
+  "content": "{\"evidence_needs\": [], \"candidates\": [{\"plan\": [{\"tool\": \"lookup_inspection\", \"args\": {\"stage\": 1}}, {\"tool\": \"search_docs\", \"args\": {\"query\": \"p99 depth full 3D scan stage 1 monitoring window observed inspection\", \"k\": 5}}], \"refuse\": true, \"why\": \"query_depth only covers stages 2-30 and returns sampled statistics, not pointwise full-scan values; stage 1 p99 depth is not available from the depth tool. lookup_inspection distinguishes monitoring window from observed 3D inspection, and search_docs retrieves scope/procedural evidence for the limitation.\"}]}",
+  "model": "deepseek-flash",
+  "request_hash": "7356d8550218cceb43d5de7c",
+  "created_at": "2026-11-30T16:47:36Z",
+  "usage": {
+    "prompt_tokens": 370,
+    "completion_tokens": 147,
+    "total_tokens": 517,
+    "prompt_tokens_details": {
+      "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 242
+  },
+  "response_model": "deepseek-flash",
+  "finish_reason": "stop",
+  "duration_s": 1.199
+}

@@ -1,0 +1,879 @@
+{
+  "source_url": "https://biaowang.tech/xjtu-sy-bearing-datasets/",
+  "target": "minutes to the XJTU-SY run-to-failure protocol endpoint",
+  "split": "leave-one-bearing-out within 35 Hz / 12 kN",
+  "n_predictions": 125,
+  "n_bearings": 5,
+  "macro_mean_metrics": {
+    "age_baseline": {
+      "mae_min": 37.98125,
+      "rmse_min": 38.461207901761036
+    },
+    "vibration_ridge": {
+      "mae_min": 45.75890553307957,
+      "rmse_min": 50.99154903242886
+    }
+  },
+  "folds": [
+    {
+      "held_out_bearing": "Bearing1_1",
+      "train_bearings": [
+        "Bearing1_2",
+        "Bearing1_3",
+        "Bearing1_4",
+        "Bearing1_5"
+      ],
+      "n_predictions": 25,
+      "metrics": {
+        "age_baseline": {
+          "mae_min": 17.0,
+          "rmse_min": 17.0
+        },
+        "vibration_ridge": {
+          "mae_min": 11.052902435283041,
+          "rmse_min": 14.721238666314594
+        }
+      },
+      "predictions": [
+        {
+          "elapsed_min": 1,
+          "actual_rul_min": 122,
+          "age_baseline_min": 139.0,
+          "vibration_ridge_min": 82.61660094046997
+        },
+        {
+          "elapsed_min": 6,
+          "actual_rul_min": 117,
+          "age_baseline_min": 134.0,
+          "vibration_ridge_min": 87.44333854949413
+        },
+        {
+          "elapsed_min": 11,
+          "actual_rul_min": 112,
+          "age_baseline_min": 129.0,
+          "vibration_ridge_min": 83.77249246862472
+        },
+        {
+          "elapsed_min": 16,
+          "actual_rul_min": 107,
+          "age_baseline_min": 124.0,
+          "vibration_ridge_min": 85.361941083966
+        },
+        {
+          "elapsed_min": 21,
+          "actual_rul_min": 102,
+          "age_baseline_min": 119.0,
+          "vibration_ridge_min": 85.52942293194121
+        },
+        {
+          "elapsed_min": 26,
+          "actual_rul_min": 97,
+          "age_baseline_min": 114.0,
+          "vibration_ridge_min": 76.89388448004766
+        },
+        {
+          "elapsed_min": 31,
+          "actual_rul_min": 92,
+          "age_baseline_min": 109.0,
+          "vibration_ridge_min": 82.54969291692446
+        },
+        {
+          "elapsed_min": 36,
+          "actual_rul_min": 87,
+          "age_baseline_min": 104.0,
+          "vibration_ridge_min": 77.98900294503574
+        },
+        {
+          "elapsed_min": 41,
+          "actual_rul_min": 82,
+          "age_baseline_min": 99.0,
+          "vibration_ridge_min": 75.32356235034476
+        },
+        {
+          "elapsed_min": 46,
+          "actual_rul_min": 77,
+          "age_baseline_min": 94.0,
+          "vibration_ridge_min": 79.55225245907819
+        },
+        {
+          "elapsed_min": 51,
+          "actual_rul_min": 72,
+          "age_baseline_min": 89.0,
+          "vibration_ridge_min": 68.63202519274579
+        },
+        {
+          "elapsed_min": 56,
+          "actual_rul_min": 67,
+          "age_baseline_min": 84.0,
+          "vibration_ridge_min": 64.1746495234613
+        },
+        {
+          "elapsed_min": 61,
+          "actual_rul_min": 62,
+          "age_baseline_min": 79.0,
+          "vibration_ridge_min": 64.60376231037493
+        },
+        {
+          "elapsed_min": 66,
+          "actual_rul_min": 57,
+          "age_baseline_min": 74.0,
+          "vibration_ridge_min": 57.589867994364205
+        },
+        {
+          "elapsed_min": 71,
+          "actual_rul_min": 52,
+          "age_baseline_min": 69.0,
+          "vibration_ridge_min": 63.75243769407457
+        },
+        {
+          "elapsed_min": 76,
+          "actual_rul_min": 47,
+          "age_baseline_min": 64.0,
+          "vibration_ridge_min": 55.78425927428216
+        },
+        {
+          "elapsed_min": 81,
+          "actual_rul_min": 42,
+          "age_baseline_min": 59.0,
+          "vibration_ridge_min": 31.882855989571215
+        },
+        {
+          "elapsed_min": 86,
+          "actual_rul_min": 37,
+          "age_baseline_min": 54.0,
+          "vibration_ridge_min": 26.961569444023052
+        },
+        {
+          "elapsed_min": 91,
+          "actual_rul_min": 32,
+          "age_baseline_min": 49.0,
+          "vibration_ridge_min": 25.000821410548674
+        },
+        {
+          "elapsed_min": 96,
+          "actual_rul_min": 27,
+          "age_baseline_min": 44.0,
+          "vibration_ridge_min": 21.14336351729414
+        },
+        {
+          "elapsed_min": 101,
+          "actual_rul_min": 22,
+          "age_baseline_min": 39.0,
+          "vibration_ridge_min": 21.00956646431295
+        },
+        {
+          "elapsed_min": 106,
+          "actual_rul_min": 17,
+          "age_baseline_min": 34.0,
+          "vibration_ridge_min": 17.96818749407483
+        },
+        {
+          "elapsed_min": 111,
+          "actual_rul_min": 12,
+          "age_baseline_min": 29.0,
+          "vibration_ridge_min": 17.279116458510007
+        },
+        {
+          "elapsed_min": 116,
+          "actual_rul_min": 7,
+          "age_baseline_min": 24.0,
+          "vibration_ridge_min": 16.685270060407415
+        },
+        {
+          "elapsed_min": 121,
+          "actual_rul_min": 2,
+          "age_baseline_min": 19.0,
+          "vibration_ridge_min": 15.392197345715468
+        }
+      ]
+    },
+    {
+      "held_out_bearing": "Bearing1_2",
+      "train_bearings": [
+        "Bearing1_1",
+        "Bearing1_3",
+        "Bearing1_4",
+        "Bearing1_5"
+      ],
+      "n_predictions": 32,
+      "metrics": {
+        "age_baseline": {
+          "mae_min": 34.453125,
+          "rmse_min": 35.60032039883911
+        },
+        "vibration_ridge": {
+          "mae_min": 54.4672739807687,
+          "rmse_min": 59.798966569678846
+        }
+      },
+      "predictions": [
+        {
+          "elapsed_min": 1,
+          "actual_rul_min": 160,
+          "age_baseline_min": 121.5,
+          "vibration_ridge_min": 79.71514151066239
+        },
+        {
+          "elapsed_min": 6,
+          "actual_rul_min": 155,
+          "age_baseline_min": 116.5,
+          "vibration_ridge_min": 84.23581193019795
+        },
+        {
+          "elapsed_min": 11,
+          "actual_rul_min": 150,
+          "age_baseline_min": 111.5,
+          "vibration_ridge_min": 80.34183443048062
+        },
+        {
+          "elapsed_min": 16,
+          "actual_rul_min": 145,
+          "age_baseline_min": 106.5,
+          "vibration_ridge_min": 74.06570008442787
+        },
+        {
+          "elapsed_min": 21,
+          "actual_rul_min": 140,
+          "age_baseline_min": 101.5,
+          "vibration_ridge_min": 71.1520477032489
+        },
+        {
+          "elapsed_min": 26,
+          "actual_rul_min": 135,
+          "age_baseline_min": 96.5,
+          "vibration_ridge_min": 72.46247218845345
+        },
+        {
+          "elapsed_min": 31,
+          "actual_rul_min": 130,
+          "age_baseline_min": 91.5,
+          "vibration_ridge_min": 67.25502061293567
+        },
+        {
+          "elapsed_min": 36,
+          "actual_rul_min": 125,
+          "age_baseline_min": 86.5,
+          "vibration_ridge_min": 56.23897753667893
+        },
+        {
+          "elapsed_min": 41,
+          "actual_rul_min": 120,
+          "age_baseline_min": 81.5,
+          "vibration_ridge_min": 45.18867916203273
+        },
+        {
+          "elapsed_min": 46,
+          "actual_rul_min": 115,
+          "age_baseline_min": 76.5,
+          "vibration_ridge_min": 38.025945804476365
+        },
+        {
+          "elapsed_min": 51,
+          "actual_rul_min": 110,
+          "age_baseline_min": 71.5,
+          "vibration_ridge_min": 34.538802726507114
+        },
+        {
+          "elapsed_min": 56,
+          "actual_rul_min": 105,
+          "age_baseline_min": 66.5,
+          "vibration_ridge_min": 28.609019415090806
+        },
+        {
+          "elapsed_min": 61,
+          "actual_rul_min": 100,
+          "age_baseline_min": 61.5,
+          "vibration_ridge_min": 17.36472544875502
+        },
+        {
+          "elapsed_min": 66,
+          "actual_rul_min": 95,
+          "age_baseline_min": 56.5,
+          "vibration_ridge_min": 8.28413155419176
+        },
+        {
+          "elapsed_min": 71,
+          "actual_rul_min": 90,
+          "age_baseline_min": 51.5,
+          "vibration_ridge_min": 8.120609786332917
+        },
+        {
+          "elapsed_min": 76,
+          "actual_rul_min": 85,
+          "age_baseline_min": 46.5,
+          "vibration_ridge_min": 11.990648445300137
+        },
+        {
+          "elapsed_min": 81,
+          "actual_rul_min": 80,
+          "age_baseline_min": 41.5,
+          "vibration_ridge_min": 11.468353837437899
+        },
+        {
+          "elapsed_min": 86,
+          "actual_rul_min": 75,
+          "age_baseline_min": 36.5,
+          "vibration_ridge_min": 10.942500503309603
+        },
+        {
+          "elapsed_min": 91,
+          "actual_rul_min": 70,
+          "age_baseline_min": 31.5,
+          "vibration_ridge_min": 10.997422146705201
+        },
+        {
+          "elapsed_min": 96,
+          "actual_rul_min": 65,
+          "age_baseline_min": 26.5,
+          "vibration_ridge_min": 10.650329394278046
+        },
+        {
+          "elapsed_min": 101,
+          "actual_rul_min": 60,
+          "age_baseline_min": 21.5,
+          "vibration_ridge_min": 8.064405845961764
+        },
+        {
+          "elapsed_min": 106,
+          "actual_rul_min": 55,
+          "age_baseline_min": 16.5,
+          "vibration_ridge_min": 7.02002826706847
+        },
+        {
+          "elapsed_min": 111,
+          "actual_rul_min": 50,
+          "age_baseline_min": 11.5,
+          "vibration_ridge_min": 8.69441417439481
+        },
+        {
+          "elapsed_min": 116,
+          "actual_rul_min": 45,
+          "age_baseline_min": 6.5,
+          "vibration_ridge_min": 9.011005025786766
+        },
+        {
+          "elapsed_min": 121,
+          "actual_rul_min": 40,
+          "age_baseline_min": 1.5,
+          "vibration_ridge_min": 8.50344351071604
+        },
+        {
+          "elapsed_min": 126,
+          "actual_rul_min": 35,
+          "age_baseline_min": 0,
+          "vibration_ridge_min": 7.408695822461911
+        },
+        {
+          "elapsed_min": 131,
+          "actual_rul_min": 30,
+          "age_baseline_min": 0,
+          "vibration_ridge_min": 5.9605664114090535
+        },
+        {
+          "elapsed_min": 136,
+          "actual_rul_min": 25,
+          "age_baseline_min": 0,
+          "vibration_ridge_min": 4.827658751120056
+        },
+        {
+          "elapsed_min": 141,
+          "actual_rul_min": 20,
+          "age_baseline_min": 0,
+          "vibration_ridge_min": 5.429252571632729
+        },
+        {
+          "elapsed_min": 146,
+          "actual_rul_min": 15,
+          "age_baseline_min": 0,
+          "vibration_ridge_min": 4.648276070200887
+        },
+        {
+          "elapsed_min": 151,
+          "actual_rul_min": 10,
+          "age_baseline_min": 0,
+          "vibration_ridge_min": 3.6674265912362434
+        },
+        {
+          "elapsed_min": 156,
+          "actual_rul_min": 5,
+          "age_baseline_min": 0,
+          "vibration_ridge_min": 2.1638853519094927
+        }
+      ]
+    },
+    {
+      "held_out_bearing": "Bearing1_3",
+      "train_bearings": [
+        "Bearing1_1",
+        "Bearing1_2",
+        "Bearing1_4",
+        "Bearing1_5"
+      ],
+      "n_predictions": 32,
+      "metrics": {
+        "age_baseline": {
+          "mae_min": 31.453125,
+          "rmse_min": 32.705719109966076
+        },
+        "vibration_ridge": {
+          "mae_min": 36.70814143938262,
+          "rmse_min": 44.889989184146515
+        }
+      },
+      "predictions": [
+        {
+          "elapsed_min": 1,
+          "actual_rul_min": 157,
+          "age_baseline_min": 121.5,
+          "vibration_ridge_min": 74.54672117506645
+        },
+        {
+          "elapsed_min": 6,
+          "actual_rul_min": 152,
+          "age_baseline_min": 116.5,
+          "vibration_ridge_min": 73.02761764829847
+        },
+        {
+          "elapsed_min": 11,
+          "actual_rul_min": 147,
+          "age_baseline_min": 111.5,
+          "vibration_ridge_min": 71.43249582216727
+        },
+        {
+          "elapsed_min": 16,
+          "actual_rul_min": 142,
+          "age_baseline_min": 106.5,
+          "vibration_ridge_min": 69.09769059773213
+        },
+        {
+          "elapsed_min": 21,
+          "actual_rul_min": 137,
+          "age_baseline_min": 101.5,
+          "vibration_ridge_min": 65.92043157793312
+        },
+        {
+          "elapsed_min": 26,
+          "actual_rul_min": 132,
+          "age_baseline_min": 96.5,
+          "vibration_ridge_min": 65.2133648002602
+        },
+        {
+          "elapsed_min": 31,
+          "actual_rul_min": 127,
+          "age_baseline_min": 91.5,
+          "vibration_ridge_min": 63.64208804695017
+        },
+        {
+          "elapsed_min": 36,
+          "actual_rul_min": 122,
+          "age_baseline_min": 86.5,
+          "vibration_ridge_min": 59.61699115242021
+        },
+        {
+          "elapsed_min": 41,
+          "actual_rul_min": 117,
+          "age_baseline_min": 81.5,
+          "vibration_ridge_min": 58.02845062634158
+        },
+        {
+          "elapsed_min": 46,
+          "actual_rul_min": 112,
+          "age_baseline_min": 76.5,
+          "vibration_ridge_min": 55.64012035900075
+        },
+        {
+          "elapsed_min": 51,
+          "actual_rul_min": 107,
+          "age_baseline_min": 71.5,
+          "vibration_ridge_min": 53.79500561445904
+        },
+        {
+          "elapsed_min": 56,
+          "actual_rul_min": 102,
+          "age_baseline_min": 66.5,
+          "vibration_ridge_min": 52.785209207040644
+        },
+        {
+          "elapsed_min": 61,
+          "actual_rul_min": 97,
+          "age_baseline_min": 61.5,
+          "vibration_ridge_min": 52.92604287295309
+        },
+        {
+          "elapsed_min": 66,
+          "actual_rul_min": 92,
+          "age_baseline_min": 56.5,
+          "vibration_ridge_min": 51.06514593873278
+        },
+        {
+          "elapsed_min": 71,
+          "actual_rul_min": 87,
+          "age_baseline_min": 51.5,
+          "vibration_ridge_min": 52.76525447731272
+        },
+        {
+          "elapsed_min": 76,
+          "actual_rul_min": 82,
+          "age_baseline_min": 46.5,
+          "vibration_ridge_min": 42.743129636361296
+        },
+        {
+          "elapsed_min": 81,
+          "actual_rul_min": 77,
+          "age_baseline_min": 41.5,
+          "vibration_ridge_min": 46.44574591874247
+        },
+        {
+          "elapsed_min": 86,
+          "actual_rul_min": 72,
+          "age_baseline_min": 36.5,
+          "vibration_ridge_min": 39.561470627467095
+        },
+        {
+          "elapsed_min": 91,
+          "actual_rul_min": 67,
+          "age_baseline_min": 31.5,
+          "vibration_ridge_min": 42.0887989407563
+        },
+        {
+          "elapsed_min": 96,
+          "actual_rul_min": 62,
+          "age_baseline_min": 26.5,
+          "vibration_ridge_min": 37.78145222518069
+        },
+        {
+          "elapsed_min": 101,
+          "actual_rul_min": 57,
+          "age_baseline_min": 21.5,
+          "vibration_ridge_min": 35.076790371367416
+        },
+        {
+          "elapsed_min": 106,
+          "actual_rul_min": 52,
+          "age_baseline_min": 16.5,
+          "vibration_ridge_min": 31.953119448785028
+        },
+        {
+          "elapsed_min": 111,
+          "actual_rul_min": 47,
+          "age_baseline_min": 11.5,
+          "vibration_ridge_min": 33.35077495401912
+        },
+        {
+          "elapsed_min": 116,
+          "actual_rul_min": 42,
+          "age_baseline_min": 6.5,
+          "vibration_ridge_min": 28.961174252969396
+        },
+        {
+          "elapsed_min": 121,
+          "actual_rul_min": 37,
+          "age_baseline_min": 1.5,
+          "vibration_ridge_min": 25.40546303788612
+        },
+        {
+          "elapsed_min": 126,
+          "actual_rul_min": 32,
+          "age_baseline_min": 0,
+          "vibration_ridge_min": 22.99137551673698
+        },
+        {
+          "elapsed_min": 131,
+          "actual_rul_min": 27,
+          "age_baseline_min": 0,
+          "vibration_ridge_min": 23.982900519476125
+        },
+        {
+          "elapsed_min": 136,
+          "actual_rul_min": 22,
+          "age_baseline_min": 0,
+          "vibration_ridge_min": 21.026796895222283
+        },
+        {
+          "elapsed_min": 141,
+          "actual_rul_min": 17,
+          "age_baseline_min": 0,
+          "vibration_ridge_min": 21.509142044987517
+        },
+        {
+          "elapsed_min": 146,
+          "actual_rul_min": 12,
+          "age_baseline_min": 0,
+          "vibration_ridge_min": 18.264447659764883
+        },
+        {
+          "elapsed_min": 151,
+          "actual_rul_min": 7,
+          "age_baseline_min": 0,
+          "vibration_ridge_min": 9.034012469172964
+        },
+        {
+          "elapsed_min": 156,
+          "actual_rul_min": 2,
+          "age_baseline_min": 0,
+          "vibration_ridge_min": 8.724546147957518
+        }
+      ]
+    },
+    {
+      "held_out_bearing": "Bearing1_4",
+      "train_bearings": [
+        "Bearing1_1",
+        "Bearing1_2",
+        "Bearing1_3",
+        "Bearing1_5"
+      ],
+      "n_predictions": 25,
+      "metrics": {
+        "age_baseline": {
+          "mae_min": 18.5,
+          "rmse_min": 18.5
+        },
+        "vibration_ridge": {
+          "mae_min": 42.46692754029067,
+          "rmse_min": 50.39136454684445
+        }
+      },
+      "predictions": [
+        {
+          "elapsed_min": 1,
+          "actual_rul_min": 121,
+          "age_baseline_min": 139.5,
+          "vibration_ridge_min": 96.03088303224017
+        },
+        {
+          "elapsed_min": 6,
+          "actual_rul_min": 116,
+          "age_baseline_min": 134.5,
+          "vibration_ridge_min": 99.65913815201067
+        },
+        {
+          "elapsed_min": 11,
+          "actual_rul_min": 111,
+          "age_baseline_min": 129.5,
+          "vibration_ridge_min": 104.08115430825713
+        },
+        {
+          "elapsed_min": 16,
+          "actual_rul_min": 106,
+          "age_baseline_min": 124.5,
+          "vibration_ridge_min": 104.1960932474164
+        },
+        {
+          "elapsed_min": 21,
+          "actual_rul_min": 101,
+          "age_baseline_min": 119.5,
+          "vibration_ridge_min": 105.25385472882608
+        },
+        {
+          "elapsed_min": 26,
+          "actual_rul_min": 96,
+          "age_baseline_min": 114.5,
+          "vibration_ridge_min": 105.36295893435874
+        },
+        {
+          "elapsed_min": 31,
+          "actual_rul_min": 91,
+          "age_baseline_min": 109.5,
+          "vibration_ridge_min": 103.8676231013276
+        },
+        {
+          "elapsed_min": 36,
+          "actual_rul_min": 86,
+          "age_baseline_min": 104.5,
+          "vibration_ridge_min": 105.11535701799528
+        },
+        {
+          "elapsed_min": 41,
+          "actual_rul_min": 81,
+          "age_baseline_min": 99.5,
+          "vibration_ridge_min": 103.97280471925944
+        },
+        {
+          "elapsed_min": 46,
+          "actual_rul_min": 76,
+          "age_baseline_min": 94.5,
+          "vibration_ridge_min": 104.81778752791227
+        },
+        {
+          "elapsed_min": 51,
+          "actual_rul_min": 71,
+          "age_baseline_min": 89.5,
+          "vibration_ridge_min": 100.97408327621662
+        },
+        {
+          "elapsed_min": 56,
+          "actual_rul_min": 66,
+          "age_baseline_min": 84.5,
+          "vibration_ridge_min": 102.61945365215058
+        },
+        {
+          "elapsed_min": 61,
+          "actual_rul_min": 61,
+          "age_baseline_min": 79.5,
+          "vibration_ridge_min": 102.85689458003813
+        },
+        {
+          "elapsed_min": 66,
+          "actual_rul_min": 56,
+          "age_baseline_min": 74.5,
+          "vibration_ridge_min": 103.95427620311536
+        },
+        {
+          "elapsed_min": 71,
+          "actual_rul_min": 51,
+          "age_baseline_min": 69.5,
+          "vibration_ridge_min": 98.81161297469725
+        },
+        {
+          "elapsed_min": 76,
+          "actual_rul_min": 46,
+          "age_baseline_min": 64.5,
+          "vibration_ridge_min": 100.25144775841046
+        },
+        {
+          "elapsed_min": 81,
+          "actual_rul_min": 41,
+          "age_baseline_min": 59.5,
+          "vibration_ridge_min": 97.22248233969104
+        },
+        {
+          "elapsed_min": 86,
+          "actual_rul_min": 36,
+          "age_baseline_min": 54.5,
+          "vibration_ridge_min": 94.1737271157831
+        },
+        {
+          "elapsed_min": 91,
+          "actual_rul_min": 31,
+          "age_baseline_min": 49.5,
+          "vibration_ridge_min": 93.8027896646699
+        },
+        {
+          "elapsed_min": 96,
+          "actual_rul_min": 26,
+          "age_baseline_min": 44.5,
+          "vibration_ridge_min": 94.54286978652434
+        },
+        {
+          "elapsed_min": 101,
+          "actual_rul_min": 21,
+          "age_baseline_min": 39.5,
+          "vibration_ridge_min": 93.17982463719443
+        },
+        {
+          "elapsed_min": 106,
+          "actual_rul_min": 16,
+          "age_baseline_min": 34.5,
+          "vibration_ridge_min": 93.37484204234582
+        },
+        {
+          "elapsed_min": 111,
+          "actual_rul_min": 11,
+          "age_baseline_min": 29.5,
+          "vibration_ridge_min": 94.24069784797179
+        },
+        {
+          "elapsed_min": 116,
+          "actual_rul_min": 6,
+          "age_baseline_min": 24.5,
+          "vibration_ridge_min": 93.15693731499127
+        },
+        {
+          "elapsed_min": 121,
+          "actual_rul_min": 1,
+          "age_baseline_min": 19.5,
+          "vibration_ridge_min": 91.08813202371162
+        }
+      ]
+    },
+    {
+      "held_out_bearing": "Bearing1_5",
+      "train_bearings": [
+        "Bearing1_1",
+        "Bearing1_2",
+        "Bearing1_3",
+        "Bearing1_4"
+      ],
+      "n_predictions": 11,
+      "metrics": {
+        "age_baseline": {
+          "mae_min": 88.5,
+          "rmse_min": 88.5
+        },
+        "vibration_ridge": {
+          "mae_min": 84.09928226967281,
+          "rmse_min": 85.15618619515988
+        }
+      },
+      "predictions": [
+        {
+          "elapsed_min": 1,
+          "actual_rul_min": 51,
+          "age_baseline_min": 139.5,
+          "vibration_ridge_min": 161.42351575577797
+        },
+        {
+          "elapsed_min": 6,
+          "actual_rul_min": 46,
+          "age_baseline_min": 134.5,
+          "vibration_ridge_min": 149.61619839152152
+        },
+        {
+          "elapsed_min": 11,
+          "actual_rul_min": 41,
+          "age_baseline_min": 129.5,
+          "vibration_ridge_min": 137.03147860904278
+        },
+        {
+          "elapsed_min": 16,
+          "actual_rul_min": 36,
+          "age_baseline_min": 124.5,
+          "vibration_ridge_min": 125.27154852329726
+        },
+        {
+          "elapsed_min": 21,
+          "actual_rul_min": 31,
+          "age_baseline_min": 119.5,
+          "vibration_ridge_min": 115.85054300687523
+        },
+        {
+          "elapsed_min": 26,
+          "actual_rul_min": 26,
+          "age_baseline_min": 114.5,
+          "vibration_ridge_min": 103.66709107819393
+        },
+        {
+          "elapsed_min": 31,
+          "actual_rul_min": 21,
+          "age_baseline_min": 109.5,
+          "vibration_ridge_min": 96.20444424960054
+        },
+        {
+          "elapsed_min": 36,
+          "actual_rul_min": 16,
+          "age_baseline_min": 104.5,
+          "vibration_ridge_min": 91.64967838650357
+        },
+        {
+          "elapsed_min": 41,
+          "actual_rul_min": 11,
+          "age_baseline_min": 99.5,
+          "vibration_ridge_min": 81.01447851921374
+        },
+        {
+          "elapsed_min": 46,
+          "actual_rul_min": 6,
+          "age_baseline_min": 94.5,
+          "vibration_ridge_min": 77.48283400953744
+        },
+        {
+          "elapsed_min": 51,
+          "actual_rul_min": 1,
+          "age_baseline_min": 89.5,
+          "vibration_ridge_min": 71.88029443683692
+        }
+      ]
+    }
+  ]
+}

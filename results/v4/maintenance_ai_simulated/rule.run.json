@@ -1,0 +1,2244 @@
+{
+  "strategy": "rule",
+  "split": "maintenance_public",
+  "records": [
+    {
+      "id": "maint_29856",
+      "type": "maintenance",
+      "strategy": "rule",
+      "plan": [
+        {
+          "tool": "search_docs",
+          "args": {
+            "query": "Grass wraps around a mower PTO shaft and the support bearing keeps losing its overheated seal. How can I keep debris away from the seal?",
+            "k": 3
+          }
+        }
+      ],
+      "plan_result": {
+        "plan": [
+          {
+            "tool": "search_docs",
+            "args": {
+              "query": "Grass wraps around a mower PTO shaft and the support bearing keeps losing its overheated seal. How can I keep debris away from the seal?",
+              "k": 3
+            }
+          }
+        ],
+        "refuse": false,
+        "missing": [],
+        "source": "rule"
+      },
+      "plan_source": "rule",
+      "refuse_flag": false,
+      "missing": [],
+      "plan_error": null,
+      "behavior": "answer",
+      "answer": "Conclusion: According to nsk_guide §Wear: causes and countermeasures p.E25: Wear is surface deterioration from sliding contact. Listed causes include debris ingress, poor lubrication, progression from rust or electrical erosion, and irregular rolling-element motion. Countermeasures include better sealing, a clean housing, thorough oil filtration and checking the lubricant and lubrication method. According to dataset_readme §Scope p.1: The dataset covers a ball-ring contact unit from a rolling bearing, tested on a self-built rolling friction bench over the full life cycle (326 h). It provides offline worn-surface topography, online vibration signals, and online wear-debris images and statistics.\nData evidence: none.\nDocumentation: [nsk_wear] nsk_guide §Wear: causes and countermeasures p.E25: \"Wear is surface deterioration from sliding contact. Listed causes include debris ingress, poor lubrication, progression from rust or electrical erosion, and irregular rolling-element motion. Countermeasures include better sealing, a clean housing, thorough oil filtration and checking the lubricant and lubrication method.\" (PDF page 168; https://www.nsk.com/content/dam/nsk/am/en_us/documents/bearings-americas/Bearing-Maintenance-Guide.pdf#page=168) | [readme_scope] dataset_readme §Scope p.1: \"The dataset covers a ball-ring contact unit from a rolling bearing, tested on a self-built rolling friction bench over the full life cycle (326 h). It provides offline worn-surface topography, online vibration signals, and online wear-debris images and statistics.\" | [nsk_scope] nsk_guide §Applicability p.E5: \"The guide addresses general rolling bearings in industrial machines. It does not describe the ball-ring specimen, its load, speed or lubrication, and it cannot supply a specimen-specific limit.\" (PDF page 148; https://www.nsk.com/content/dam/nsk/am/en_us/documents/bearings-americas/Bearing-Maintenance-Guide.pdf#page=148)\nLimitations: none stated.",
+      "conclusion": "According to nsk_guide §Wear: causes and countermeasures p.E25: Wear is surface deterioration from sliding contact. Listed causes include debris ingress, poor lubrication, progression from rust or electrical erosion, and irregular rolling-element motion. Countermeasures include better sealing, a clean housing, thorough oil filtration and checking the lubricant and lubrication method. According to dataset_readme §Scope p.1: The dataset covers a ball-ring contact unit from a rolling bearing, tested on a self-built rolling friction bench over the full life cycle (326 h). It provides offline worn-surface topography, online vibration signals, and online wear-debris images and statistics.",
+      "citations": [
+        "nsk_wear",
+        "readme_scope",
+        "nsk_scope"
+      ],
+      "primary_citations": [
+        "nsk_wear",
+        "readme_scope"
+      ],
+      "numbers": [],
+      "tool_errors": [],
+      "evidence_report": null,
+      "synthesis": null,
+      "docs_k": null,
+      "claim_check": true,
+      "latency_s": 0.001,
+      "llm_requests": [],
+      "structured_evidence": [],
+      "document_locations": [
+        {
+          "chunk_id": "nsk_wear",
+          "section": "Wear: causes and countermeasures",
+          "page": "E25",
+          "pdf_page": 168,
+          "source_url": "https://www.nsk.com/content/dam/nsk/am/en_us/documents/bearings-americas/Bearing-Maintenance-Guide.pdf#page=168"
+        },
+        {
+          "chunk_id": "readme_scope",
+          "section": "Scope",
+          "page": 1,
+          "source_url": "https://gr.xjtu.edu.cn/wutonghai/zh_CN/article/461202/content/34741.htm"
+        },
+        {
+          "chunk_id": "nsk_scope",
+          "section": "Applicability",
+          "page": "E5",
+          "pdf_page": 148,
+          "source_url": "https://www.nsk.com/content/dam/nsk/am/en_us/documents/bearings-americas/Bearing-Maintenance-Guide.pdf#page=148"
+        }
+      ]
+    },
+    {
+      "id": "maint_29978",
+      "type": "maintenance",
+      "strategy": "rule",
+      "plan": [
+        {
+          "tool": "search_docs",
+          "args": {
+            "query": "After I lubricated two hand spinners, the rolling bearings got quieter but the spinners coasted for much less time. What could make both happen?",
+            "k": 3
+          }
+        }
+      ],
+      "plan_result": {
+        "plan": [
+          {
+            "tool": "search_docs",
+            "args": {
+              "query": "After I lubricated two hand spinners, the rolling bearings got quieter but the spinners coasted for much less time. What could make both happen?",
+              "k": 3
+            }
+          }
+        ],
+        "refuse": false,
+        "missing": [],
+        "source": "rule"
+      },
+      "plan_source": "rule",
+      "refuse_flag": false,
+      "missing": [],
+      "plan_error": null,
+      "behavior": "answer",
+      "answer": "Conclusion: According to companion_paper §Morphology and vibration p.1: After controlling for operating time, surface roughness Rq is positively associated with vibration RMS (partial r = 0.716) and negatively associated with spectral entropy (partial r = -0.639). Adding Rq to a time-based RMS model reduces temporally blocked cross-validation RMSE by 27.8%. According to provenance_note §What can be compared p.2: Because stages are not axially aligned, only distribution-level statistics such as percentile depth are comparable across stages. A pointwise subtraction of two stages is not a valid wear-volume measurement.\nData evidence: none.\nDocumentation: [paper_vibration] companion_paper §Morphology and vibration p.1: \"After controlling for operating time, surface roughness Rq is positively associated with vibration RMS (partial r = 0.716) and negatively associated with spectral entropy (partial r = -0.639). Adding Rq to a time-based RMS model reduces temporally blocked cross-validation RMSE by 27.8%.\" | [prov_distribution] provenance_note §What can be compared p.2: \"Because stages are not axially aligned, only distribution-level statistics such as percentile depth are comparable across stages. A pointwise subtraction of two stages is not a valid wear-volume measurement.\" | [release_scope] release_note §Official release p.1: \"The Xi-an Jiaotong University group released the first multimodal full-life wear-degradation dataset for a rolling friction pair. It focuses on the ball-ring contact unit of a rolling bearing, tested on a self-built rolling friction bench, and covers debris, vibration and worn topography.\"\nLimitations: none stated.",
+      "conclusion": "According to companion_paper §Morphology and vibration p.1: After controlling for operating time, surface roughness Rq is positively associated with vibration RMS (partial r = 0.716) and negatively associated with spectral entropy (partial r = -0.639). Adding Rq to a time-based RMS model reduces temporally blocked cross-validation RMSE by 27.8%. According to provenance_note §What can be compared p.2: Because stages are not axially aligned, only distribution-level statistics such as percentile depth are comparable across stages. A pointwise subtraction of two stages is not a valid wear-volume measurement.",
+      "citations": [
+        "paper_vibration",
+        "prov_distribution",
+        "release_scope"
+      ],
+      "primary_citations": [
+        "paper_vibration",
+        "prov_distribution"
+      ],
+      "numbers": [],
+      "tool_errors": [],
+      "evidence_report": null,
+      "synthesis": null,
+      "docs_k": null,
+      "claim_check": true,
+      "latency_s": 0.001,
+      "llm_requests": [],
+      "structured_evidence": [],
+      "document_locations": [
+        {
+          "chunk_id": "paper_vibration",
+          "section": "Morphology and vibration",
+          "page": 1,
+          "source_url": "https://doi.org/10.1016/j.wear.2026.207117"
+        },
+        {
+          "chunk_id": "prov_distribution",
+          "section": "What can be compared",
+          "page": 2,
+          "source_url": ""
+        },
+        {
+          "chunk_id": "release_scope",
+          "section": "Official release",
+          "page": 1,
+          "source_url": "https://gr.xjtu.edu.cn/wutonghai/zh_CN/article/461202/content/34741.htm"
+        }
+      ]
+    },
+    {
+      "id": "maint_38582",
+      "type": "maintenance",
+      "strategy": "rule",
+      "plan": [
+        {
+          "tool": "search_docs",
+          "args": {
+            "query": "A compressor motor lists a grease on its nameplate. How can I tell whether and where this motor needs regreasing?",
+            "k": 3
+          }
+        }
+      ],
+      "plan_result": {
+        "plan": [
+          {
+            "tool": "search_docs",
+            "args": {
+              "query": "A compressor motor lists a grease on its nameplate. How can I tell whether and where this motor needs regreasing?",
+              "k": 3
+            }
+          }
+        ],
+        "refuse": false,
+        "missing": [],
+        "source": "rule"
+      },
+      "plan_source": "rule",
+      "refuse_flag": false,
+      "missing": [],
+      "plan_error": null,
+      "behavior": "answer",
+      "answer": "Conclusion: According to nsk_guide §Inspection under operating conditions p.E4: Inspect the bearing while it runs: check lubricant properties and replenishment, operating temperature, vibration and noise. During maintenance, inspect the raceway and decide whether the bearing can be reused or should be replaced. According to release_note §Access p.1: The dataset is distributed through Dropbox, OneDrive and Baidu Netdisk links listed on the release page. The DOI is 10.13140/RG.2.2.25027.05924. The release page does not grant redistribution rights.\nData evidence: none.\nDocumentation: [nsk_inspect] nsk_guide §Inspection under operating conditions p.E4: \"Inspect the bearing while it runs: check lubricant properties and replenishment, operating temperature, vibration and noise. During maintenance, inspect the raceway and decide whether the bearing can be reused or should be replaced.\" (PDF page 147; https://www.nsk.com/content/dam/nsk/am/en_us/documents/bearings-americas/Bearing-Maintenance-Guide.pdf#page=147) | [release_links] release_note §Access p.1: \"The dataset is distributed through Dropbox, OneDrive and Baidu Netdisk links listed on the release page. The DOI is 10.13140/RG.2.2.25027.05924. The release page does not grant redistribution rights.\" | [nsk_scope] nsk_guide §Applicability p.E5: \"The guide addresses general rolling bearings in industrial machines. It does not describe the ball-ring specimen, its load, speed or lubrication, and it cannot supply a specimen-specific limit.\" (PDF page 148; https://www.nsk.com/content/dam/nsk/am/en_us/documents/bearings-americas/Bearing-Maintenance-Guide.pdf#page=148)\nLimitations: none stated.",
+      "conclusion": "According to nsk_guide §Inspection under operating conditions p.E4: Inspect the bearing while it runs: check lubricant properties and replenishment, operating temperature, vibration and noise. During maintenance, inspect the raceway and decide whether the bearing can be reused or should be replaced. According to release_note §Access p.1: The dataset is distributed through Dropbox, OneDrive and Baidu Netdisk links listed on the release page. The DOI is 10.13140/RG.2.2.25027.05924. The release page does not grant redistribution rights.",
+      "citations": [
+        "nsk_inspect",
+        "release_links",
+        "nsk_scope"
+      ],
+      "primary_citations": [
+        "nsk_inspect",
+        "release_links"
+      ],
+      "numbers": [],
+      "tool_errors": [],
+      "evidence_report": null,
+      "synthesis": null,
+      "docs_k": null,
+      "claim_check": true,
+      "latency_s": 0.001,
+      "llm_requests": [],
+      "structured_evidence": [],
+      "document_locations": [
+        {
+          "chunk_id": "nsk_inspect",
+          "section": "Inspection under operating conditions",
+          "page": "E4",
+          "pdf_page": 147,
+          "source_url": "https://www.nsk.com/content/dam/nsk/am/en_us/documents/bearings-americas/Bearing-Maintenance-Guide.pdf#page=147"
+        },
+        {
+          "chunk_id": "release_links",
+          "section": "Access",
+          "page": 1,
+          "source_url": "https://gr.xjtu.edu.cn/wutonghai/zh_CN/article/461202/content/34741.htm"
+        },
+        {
+          "chunk_id": "nsk_scope",
+          "section": "Applicability",
+          "page": "E5",
+          "pdf_page": 148,
+          "source_url": "https://www.nsk.com/content/dam/nsk/am/en_us/documents/bearings-americas/Bearing-Maintenance-Guide.pdf#page=148"
+        }
+      ]
+    },
+    {
+      "id": "maint_46980",
+      "type": "maintenance",
+      "strategy": "rule",
+      "plan": [
+        {
+          "tool": "search_docs",
+          "args": {
+            "query": "I need to assemble a steel bearing, an aluminum housing and an aluminum shaft at home. What preparation and tools should I use?",
+            "k": 3
+          }
+        }
+      ],
+      "plan_result": {
+        "plan": [
+          {
+            "tool": "search_docs",
+            "args": {
+              "query": "I need to assemble a steel bearing, an aluminum housing and an aluminum shaft at home. What preparation and tools should I use?",
+              "k": 3
+            }
+          }
+        ],
+        "refuse": false,
+        "missing": [],
+        "source": "rule"
+      },
+      "plan_source": "rule",
+      "refuse_flag": false,
+      "missing": [],
+      "plan_error": null,
+      "behavior": "answer",
+      "answer": "Conclusion: According to provenance_note §End of test p.2: The test was stopped at 326 h because the vibration amplitude exceeded the sensor range. This is an instrument limit, not a defined physical failure of the specimen. Any remaining-life statement must therefore use a user-defined threshold and cannot treat 326 h as the failure time. According to nsk_guide §Inspection under operating conditions p.E4: Inspect the bearing while it runs: check lubricant properties and replenishment, operating temperature, vibration and noise. During maintenance, inspect the raceway and decide whether the bearing can be reused or should be replaced.\nData evidence: none.\nDocumentation: [prov_stop] provenance_note §End of test p.2: \"The test was stopped at 326 h because the vibration amplitude exceeded the sensor range. This is an instrument limit, not a defined physical failure of the specimen. Any remaining-life statement must therefore use a user-defined threshold and cannot treat 326 h as the failure time.\" | [nsk_inspect] nsk_guide §Inspection under operating conditions p.E4: \"Inspect the bearing while it runs: check lubricant properties and replenishment, operating temperature, vibration and noise. During maintenance, inspect the raceway and decide whether the bearing can be reused or should be replaced.\" (PDF page 147; https://www.nsk.com/content/dam/nsk/am/en_us/documents/bearings-americas/Bearing-Maintenance-Guide.pdf#page=147) | [release_scope] release_note §Official release p.1: \"The Xi-an Jiaotong University group released the first multimodal full-life wear-degradation dataset for a rolling friction pair. It focuses on the ball-ring contact unit of a rolling bearing, tested on a self-built rolling friction bench, and covers debris, vibration and worn topography.\"\nLimitations: none stated.",
+      "conclusion": "According to provenance_note §End of test p.2: The test was stopped at 326 h because the vibration amplitude exceeded the sensor range. This is an instrument limit, not a defined physical failure of the specimen. Any remaining-life statement must therefore use a user-defined threshold and cannot treat 326 h as the failure time. According to nsk_guide §Inspection under operating conditions p.E4: Inspect the bearing while it runs: check lubricant properties and replenishment, operating temperature, vibration and noise. During maintenance, inspect the raceway and decide whether the bearing can be reused or should be replaced.",
+      "citations": [
+        "prov_stop",
+        "nsk_inspect",
+        "release_scope"
+      ],
+      "primary_citations": [
+        "prov_stop",
+        "nsk_inspect"
+      ],
+      "numbers": [],
+      "tool_errors": [],
+      "evidence_report": null,
+      "synthesis": null,
+      "docs_k": null,
+      "claim_check": true,
+      "latency_s": 0.001,
+      "llm_requests": [],
+      "structured_evidence": [],
+      "document_locations": [
+        {
+          "chunk_id": "prov_stop",
+          "section": "End of test",
+          "page": 2,
+          "source_url": ""
+        },
+        {
+          "chunk_id": "nsk_inspect",
+          "section": "Inspection under operating conditions",
+          "page": "E4",
+          "pdf_page": 147,
+          "source_url": "https://www.nsk.com/content/dam/nsk/am/en_us/documents/bearings-americas/Bearing-Maintenance-Guide.pdf#page=147"
+        },
+        {
+          "chunk_id": "release_scope",
+          "section": "Official release",
+          "page": 1,
+          "source_url": "https://gr.xjtu.edu.cn/wutonghai/zh_CN/article/461202/content/34741.htm"
+        }
+      ]
+    },
+    {
+      "id": "maint_58151",
+      "type": "maintenance",
+      "strategy": "rule",
+      "plan": [
+        {
+          "tool": "search_docs",
+          "args": {
+            "query": "My mechanic diagnosed a worn A/C compressor bearing after the car started making more noise. What could happen if I delay replacing it?",
+            "k": 3
+          }
+        }
+      ],
+      "plan_result": {
+        "plan": [
+          {
+            "tool": "search_docs",
+            "args": {
+              "query": "My mechanic diagnosed a worn A/C compressor bearing after the car started making more noise. What could happen if I delay replacing it?",
+              "k": 3
+            }
+          }
+        ],
+        "refuse": false,
+        "missing": [],
+        "source": "rule"
+      },
+      "plan_source": "rule",
+      "refuse_flag": false,
+      "missing": [],
+      "plan_error": null,
+      "behavior": "answer",
+      "answer": "Conclusion: According to nsk_guide §Inspection under operating conditions p.E4: Inspect the bearing while it runs: check lubricant properties and replenishment, operating temperature, vibration and noise. During maintenance, inspect the raceway and decide whether the bearing can be reused or should be replaced. According to dataset_readme §Scope p.1: The dataset covers a ball-ring contact unit from a rolling bearing, tested on a self-built rolling friction bench over the full life cycle (326 h). It provides offline worn-surface topography, online vibration signals, and online wear-debris images and statistics.\nData evidence: none.\nDocumentation: [nsk_inspect] nsk_guide §Inspection under operating conditions p.E4: \"Inspect the bearing while it runs: check lubricant properties and replenishment, operating temperature, vibration and noise. During maintenance, inspect the raceway and decide whether the bearing can be reused or should be replaced.\" (PDF page 147; https://www.nsk.com/content/dam/nsk/am/en_us/documents/bearings-americas/Bearing-Maintenance-Guide.pdf#page=147) | [readme_scope] dataset_readme §Scope p.1: \"The dataset covers a ball-ring contact unit from a rolling bearing, tested on a self-built rolling friction bench over the full life cycle (326 h). It provides offline worn-surface topography, online vibration signals, and online wear-debris images and statistics.\" | [release_scope] release_note §Official release p.1: \"The Xi-an Jiaotong University group released the first multimodal full-life wear-degradation dataset for a rolling friction pair. It focuses on the ball-ring contact unit of a rolling bearing, tested on a self-built rolling friction bench, and covers debris, vibration and worn topography.\"\nLimitations: none stated.",
+      "conclusion": "According to nsk_guide §Inspection under operating conditions p.E4: Inspect the bearing while it runs: check lubricant properties and replenishment, operating temperature, vibration and noise. During maintenance, inspect the raceway and decide whether the bearing can be reused or should be replaced. According to dataset_readme §Scope p.1: The dataset covers a ball-ring contact unit from a rolling bearing, tested on a self-built rolling friction bench over the full life cycle (326 h). It provides offline worn-surface topography, online vibration signals, and online wear-debris images and statistics.",
+      "citations": [
+        "nsk_inspect",
+        "readme_scope",
+        "release_scope"
+      ],
+      "primary_citations": [
+        "nsk_inspect",
+        "readme_scope"
+      ],
+      "numbers": [],
+      "tool_errors": [],
+      "evidence_report": null,
+      "synthesis": null,
+      "docs_k": null,
+      "claim_check": true,
+      "latency_s": 0.001,
+      "llm_requests": [],
+      "structured_evidence": [],
+      "document_locations": [
+        {
+          "chunk_id": "nsk_inspect",
+          "section": "Inspection under operating conditions",
+          "page": "E4",
+          "pdf_page": 147,
+          "source_url": "https://www.nsk.com/content/dam/nsk/am/en_us/documents/bearings-americas/Bearing-Maintenance-Guide.pdf#page=147"
+        },
+        {
+          "chunk_id": "readme_scope",
+          "section": "Scope",
+          "page": 1,
+          "source_url": "https://gr.xjtu.edu.cn/wutonghai/zh_CN/article/461202/content/34741.htm"
+        },
+        {
+          "chunk_id": "release_scope",
+          "section": "Official release",
+          "page": 1,
+          "source_url": "https://gr.xjtu.edu.cn/wutonghai/zh_CN/article/461202/content/34741.htm"
+        }
+      ]
+    },
+    {
+      "id": "maint_60784",
+      "type": "maintenance",
+      "strategy": "rule",
+      "plan": [
+        {
+          "tool": "search_docs",
+          "args": {
+            "query": "A differential lost drive with heavy clanking and I found a destroyed bearing. Could that explain the pinion hitting or skipping over the ring gear?",
+            "k": 3
+          }
+        }
+      ],
+      "plan_result": {
+        "plan": [
+          {
+            "tool": "search_docs",
+            "args": {
+              "query": "A differential lost drive with heavy clanking and I found a destroyed bearing. Could that explain the pinion hitting or skipping over the ring gear?",
+              "k": 3
+            }
+          }
+        ],
+        "refuse": false,
+        "missing": [],
+        "source": "rule"
+      },
+      "plan_source": "rule",
+      "refuse_flag": false,
+      "missing": [],
+      "plan_error": null,
+      "behavior": "answer",
+      "answer": "Conclusion: According to dataset_readme §Scope p.1: The dataset covers a ball-ring contact unit from a rolling bearing, tested on a self-built rolling friction bench over the full life cycle (326 h). It provides offline worn-surface topography, online vibration signals, and online wear-debris images and statistics. According to nsk_guide §Applicability p.E5: The guide addresses general rolling bearings in industrial machines. It does not describe the ball-ring specimen, its load, speed or lubrication, and it cannot supply a specimen-specific limit.\nData evidence: none.\nDocumentation: [readme_scope] dataset_readme §Scope p.1: \"The dataset covers a ball-ring contact unit from a rolling bearing, tested on a self-built rolling friction bench over the full life cycle (326 h). It provides offline worn-surface topography, online vibration signals, and online wear-debris images and statistics.\" | [nsk_scope] nsk_guide §Applicability p.E5: \"The guide addresses general rolling bearings in industrial machines. It does not describe the ball-ring specimen, its load, speed or lubrication, and it cannot supply a specimen-specific limit.\" (PDF page 148; https://www.nsk.com/content/dam/nsk/am/en_us/documents/bearings-americas/Bearing-Maintenance-Guide.pdf#page=148) | [nsk_vibration] nsk_guide §Vibration evaluation p.E5: \"Vibration can be measured and analysed with a spectrum analyser to locate the source and to detect defects. The guide states that measured data vary with operating conditions and pickup location, so evaluation standards must be determined for the application; it gives no universal replacement threshold.\" (PDF page 148; https://www.nsk.com/content/dam/nsk/am/en_us/documents/bearings-americas/Bearing-Maintenance-Guide.pdf#page=148)\nLimitations: none stated.",
+      "conclusion": "According to dataset_readme §Scope p.1: The dataset covers a ball-ring contact unit from a rolling bearing, tested on a self-built rolling friction bench over the full life cycle (326 h). It provides offline worn-surface topography, online vibration signals, and online wear-debris images and statistics. According to nsk_guide §Applicability p.E5: The guide addresses general rolling bearings in industrial machines. It does not describe the ball-ring specimen, its load, speed or lubrication, and it cannot supply a specimen-specific limit.",
+      "citations": [
+        "readme_scope",
+        "nsk_scope",
+        "nsk_vibration"
+      ],
+      "primary_citations": [
+        "readme_scope",
+        "nsk_scope"
+      ],
+      "numbers": [],
+      "tool_errors": [],
+      "evidence_report": null,
+      "synthesis": null,
+      "docs_k": null,
+      "claim_check": true,
+      "latency_s": 0.001,
+      "llm_requests": [],
+      "structured_evidence": [],
+      "document_locations": [
+        {
+          "chunk_id": "readme_scope",
+          "section": "Scope",
+          "page": 1,
+          "source_url": "https://gr.xjtu.edu.cn/wutonghai/zh_CN/article/461202/content/34741.htm"
+        },
+        {
+          "chunk_id": "nsk_scope",
+          "section": "Applicability",
+          "page": "E5",
+          "pdf_page": 148,
+          "source_url": "https://www.nsk.com/content/dam/nsk/am/en_us/documents/bearings-americas/Bearing-Maintenance-Guide.pdf#page=148"
+        },
+        {
+          "chunk_id": "nsk_vibration",
+          "section": "Vibration evaluation",
+          "page": "E5",
+          "pdf_page": 148,
+          "source_url": "https://www.nsk.com/content/dam/nsk/am/en_us/documents/bearings-americas/Bearing-Maintenance-Guide.pdf#page=148"
+        }
+      ]
+    },
+    {
+      "id": "maint_62978",
+      "type": "maintenance",
+      "strategy": "rule",
+      "plan": [
+        {
+          "tool": "search_docs",
+          "args": {
+            "query": "The little bearings in my bicycle brake caliper sit in plastic. Should I use ordinary bicycle grease or silicone grease there?",
+            "k": 3
+          }
+        }
+      ],
+      "plan_result": {
+        "plan": [
+          {
+            "tool": "search_docs",
+            "args": {
+              "query": "The little bearings in my bicycle brake caliper sit in plastic. Should I use ordinary bicycle grease or silicone grease there?",
+              "k": 3
+            }
+          }
+        ],
+        "refuse": false,
+        "missing": [],
+        "source": "rule"
+      },
+      "plan_source": "rule",
+      "refuse_flag": false,
+      "missing": [],
+      "plan_error": null,
+      "behavior": "answer",
+      "answer": "Conclusion: According to nsk_guide §Inspection under operating conditions p.E4: Inspect the bearing while it runs: check lubricant properties and replenishment, operating temperature, vibration and noise. During maintenance, inspect the raceway and decide whether the bearing can be reused or should be replaced. According to nsk_guide §Applicability p.E5: The guide addresses general rolling bearings in industrial machines. It does not describe the ball-ring specimen, its load, speed or lubrication, and it cannot supply a specimen-specific limit.\nData evidence: none.\nDocumentation: [nsk_inspect] nsk_guide §Inspection under operating conditions p.E4: \"Inspect the bearing while it runs: check lubricant properties and replenishment, operating temperature, vibration and noise. During maintenance, inspect the raceway and decide whether the bearing can be reused or should be replaced.\" (PDF page 147; https://www.nsk.com/content/dam/nsk/am/en_us/documents/bearings-americas/Bearing-Maintenance-Guide.pdf#page=147) | [nsk_scope] nsk_guide §Applicability p.E5: \"The guide addresses general rolling bearings in industrial machines. It does not describe the ball-ring specimen, its load, speed or lubrication, and it cannot supply a specimen-specific limit.\" (PDF page 148; https://www.nsk.com/content/dam/nsk/am/en_us/documents/bearings-americas/Bearing-Maintenance-Guide.pdf#page=148) | [readme_topography] dataset_readme §Topography p.1: \"3D arrays are height maps in micrometres. The unworn region is set to zero, so negative values measure depth below the original surface. There are 29 inspections, from 20 h (stage 2) to 326 h (stage 30).\"\nLimitations: none stated.",
+      "conclusion": "According to nsk_guide §Inspection under operating conditions p.E4: Inspect the bearing while it runs: check lubricant properties and replenishment, operating temperature, vibration and noise. During maintenance, inspect the raceway and decide whether the bearing can be reused or should be replaced. According to nsk_guide §Applicability p.E5: The guide addresses general rolling bearings in industrial machines. It does not describe the ball-ring specimen, its load, speed or lubrication, and it cannot supply a specimen-specific limit.",
+      "citations": [
+        "nsk_inspect",
+        "nsk_scope",
+        "readme_topography"
+      ],
+      "primary_citations": [
+        "nsk_inspect",
+        "nsk_scope"
+      ],
+      "numbers": [],
+      "tool_errors": [],
+      "evidence_report": null,
+      "synthesis": null,
+      "docs_k": null,
+      "claim_check": true,
+      "latency_s": 0.001,
+      "llm_requests": [],
+      "structured_evidence": [],
+      "document_locations": [
+        {
+          "chunk_id": "nsk_inspect",
+          "section": "Inspection under operating conditions",
+          "page": "E4",
+          "pdf_page": 147,
+          "source_url": "https://www.nsk.com/content/dam/nsk/am/en_us/documents/bearings-americas/Bearing-Maintenance-Guide.pdf#page=147"
+        },
+        {
+          "chunk_id": "nsk_scope",
+          "section": "Applicability",
+          "page": "E5",
+          "pdf_page": 148,
+          "source_url": "https://www.nsk.com/content/dam/nsk/am/en_us/documents/bearings-americas/Bearing-Maintenance-Guide.pdf#page=148"
+        },
+        {
+          "chunk_id": "readme_topography",
+          "section": "Topography",
+          "page": 1,
+          "source_url": "https://doi.org/10.13140/RG.2.2.25027.05924"
+        }
+      ]
+    },
+    {
+      "id": "maint_63669",
+      "type": "maintenance",
+      "strategy": "rule",
+      "plan": [
+        {
+          "tool": "search_docs",
+          "args": {
+            "query": "I can see grooves running from the center of a bearing toward the edge. What damage mechanism should I investigate?",
+            "k": 3
+          }
+        }
+      ],
+      "plan_result": {
+        "plan": [
+          {
+            "tool": "search_docs",
+            "args": {
+              "query": "I can see grooves running from the center of a bearing toward the edge. What damage mechanism should I investigate?",
+              "k": 3
+            }
+          }
+        ],
+        "refuse": false,
+        "missing": [],
+        "source": "rule"
+      },
+      "plan_source": "rule",
+      "refuse_flag": false,
+      "missing": [],
+      "plan_error": null,
+      "behavior": "answer",
+      "answer": "Conclusion: According to nsk_guide §Inspection under operating conditions p.E4: Inspect the bearing while it runs: check lubricant properties and replenishment, operating temperature, vibration and noise. During maintenance, inspect the raceway and decide whether the bearing can be reused or should be replaced. According to provenance_note §What can be compared p.2: Because stages are not axially aligned, only distribution-level statistics such as percentile depth are comparable across stages. A pointwise subtraction of two stages is not a valid wear-volume measurement.\nData evidence: none.\nDocumentation: [nsk_inspect] nsk_guide §Inspection under operating conditions p.E4: \"Inspect the bearing while it runs: check lubricant properties and replenishment, operating temperature, vibration and noise. During maintenance, inspect the raceway and decide whether the bearing can be reused or should be replaced.\" (PDF page 147; https://www.nsk.com/content/dam/nsk/am/en_us/documents/bearings-americas/Bearing-Maintenance-Guide.pdf#page=147) | [prov_distribution] provenance_note §What can be compared p.2: \"Because stages are not axially aligned, only distribution-level statistics such as percentile depth are comparable across stages. A pointwise subtraction of two stages is not a valid wear-volume measurement.\" | [nsk_chart] nsk_guide §Damage diagnostic chart p.E36: \"The damage diagnostic chart maps damage type and location to possible causes in handling, mounting, lubrication, load, speed and sealing. It is a diagnostic aid, not a quantitative limit for a specific specimen.\" (PDF page 179; https://www.nsk.com/content/dam/nsk/am/en_us/documents/bearings-americas/Bearing-Maintenance-Guide.pdf#page=179)\nLimitations: none stated.",
+      "conclusion": "According to nsk_guide §Inspection under operating conditions p.E4: Inspect the bearing while it runs: check lubricant properties and replenishment, operating temperature, vibration and noise. During maintenance, inspect the raceway and decide whether the bearing can be reused or should be replaced. According to provenance_note §What can be compared p.2: Because stages are not axially aligned, only distribution-level statistics such as percentile depth are comparable across stages. A pointwise subtraction of two stages is not a valid wear-volume measurement.",
+      "citations": [
+        "nsk_inspect",
+        "prov_distribution",
+        "nsk_chart"
+      ],
+      "primary_citations": [
+        "nsk_inspect",
+        "prov_distribution"
+      ],
+      "numbers": [],
+      "tool_errors": [],
+      "evidence_report": null,
+      "synthesis": null,
+      "docs_k": null,
+      "claim_check": true,
+      "latency_s": 0.001,
+      "llm_requests": [],
+      "structured_evidence": [],
+      "document_locations": [
+        {
+          "chunk_id": "nsk_inspect",
+          "section": "Inspection under operating conditions",
+          "page": "E4",
+          "pdf_page": 147,
+          "source_url": "https://www.nsk.com/content/dam/nsk/am/en_us/documents/bearings-americas/Bearing-Maintenance-Guide.pdf#page=147"
+        },
+        {
+          "chunk_id": "prov_distribution",
+          "section": "What can be compared",
+          "page": 2,
+          "source_url": ""
+        },
+        {
+          "chunk_id": "nsk_chart",
+          "section": "Damage diagnostic chart",
+          "page": "E36",
+          "pdf_page": 179,
+          "source_url": "https://www.nsk.com/content/dam/nsk/am/en_us/documents/bearings-americas/Bearing-Maintenance-Guide.pdf#page=179"
+        }
+      ]
+    },
+    {
+      "id": "maint_68510",
+      "type": "maintenance",
+      "strategy": "rule",
+      "plan": [
+        {
+          "tool": "search_docs",
+          "args": {
+            "query": "My steering and front wheel vibrate more at higher speeds. How can I tell if the noise is coming from a wheel bearing or the CV axle?",
+            "k": 3
+          }
+        }
+      ],
+      "plan_result": {
+        "plan": [
+          {
+            "tool": "search_docs",
+            "args": {
+              "query": "My steering and front wheel vibrate more at higher speeds. How can I tell if the noise is coming from a wheel bearing or the CV axle?",
+              "k": 3
+            }
+          }
+        ],
+        "refuse": false,
+        "missing": [],
+        "source": "rule"
+      },
+      "plan_source": "rule",
+      "refuse_flag": false,
+      "missing": [],
+      "plan_error": null,
+      "behavior": "answer",
+      "answer": "Conclusion: According to nsk_guide §Inspection under operating conditions p.E4: Inspect the bearing while it runs: check lubricant properties and replenishment, operating temperature, vibration and noise. During maintenance, inspect the raceway and decide whether the bearing can be reused or should be replaced. According to nsk_guide §Applicability p.E5: The guide addresses general rolling bearings in industrial machines. It does not describe the ball-ring specimen, its load, speed or lubrication, and it cannot supply a specimen-specific limit.\nData evidence: none.\nDocumentation: [nsk_inspect] nsk_guide §Inspection under operating conditions p.E4: \"Inspect the bearing while it runs: check lubricant properties and replenishment, operating temperature, vibration and noise. During maintenance, inspect the raceway and decide whether the bearing can be reused or should be replaced.\" (PDF page 147; https://www.nsk.com/content/dam/nsk/am/en_us/documents/bearings-americas/Bearing-Maintenance-Guide.pdf#page=147) | [nsk_scope] nsk_guide §Applicability p.E5: \"The guide addresses general rolling bearings in industrial machines. It does not describe the ball-ring specimen, its load, speed or lubrication, and it cannot supply a specimen-specific limit.\" (PDF page 148; https://www.nsk.com/content/dam/nsk/am/en_us/documents/bearings-americas/Bearing-Maintenance-Guide.pdf#page=148) | [nsk_wear] nsk_guide §Wear: causes and countermeasures p.E25: \"Wear is surface deterioration from sliding contact. Listed causes include debris ingress, poor lubrication, progression from rust or electrical erosion, and irregular rolling-element motion. Countermeasures include better sealing, a clean housing, thorough oil filtration and checking the lubricant and lubrication method.\" (PDF page 168; https://www.nsk.com/content/dam/nsk/am/en_us/documents/bearings-americas/Bearing-Maintenance-Guide.pdf#page=168)\nLimitations: none stated.",
+      "conclusion": "According to nsk_guide §Inspection under operating conditions p.E4: Inspect the bearing while it runs: check lubricant properties and replenishment, operating temperature, vibration and noise. During maintenance, inspect the raceway and decide whether the bearing can be reused or should be replaced. According to nsk_guide §Applicability p.E5: The guide addresses general rolling bearings in industrial machines. It does not describe the ball-ring specimen, its load, speed or lubrication, and it cannot supply a specimen-specific limit.",
+      "citations": [
+        "nsk_inspect",
+        "nsk_scope",
+        "nsk_wear"
+      ],
+      "primary_citations": [
+        "nsk_inspect",
+        "nsk_scope"
+      ],
+      "numbers": [],
+      "tool_errors": [],
+      "evidence_report": null,
+      "synthesis": null,
+      "docs_k": null,
+      "claim_check": true,
+      "latency_s": 0.001,
+      "llm_requests": [],
+      "structured_evidence": [],
+      "document_locations": [
+        {
+          "chunk_id": "nsk_inspect",
+          "section": "Inspection under operating conditions",
+          "page": "E4",
+          "pdf_page": 147,
+          "source_url": "https://www.nsk.com/content/dam/nsk/am/en_us/documents/bearings-americas/Bearing-Maintenance-Guide.pdf#page=147"
+        },
+        {
+          "chunk_id": "nsk_scope",
+          "section": "Applicability",
+          "page": "E5",
+          "pdf_page": 148,
+          "source_url": "https://www.nsk.com/content/dam/nsk/am/en_us/documents/bearings-americas/Bearing-Maintenance-Guide.pdf#page=148"
+        },
+        {
+          "chunk_id": "nsk_wear",
+          "section": "Wear: causes and countermeasures",
+          "page": "E25",
+          "pdf_page": 168,
+          "source_url": "https://www.nsk.com/content/dam/nsk/am/en_us/documents/bearings-americas/Bearing-Maintenance-Guide.pdf#page=168"
+        }
+      ]
+    },
+    {
+      "id": "maint_69002",
+      "type": "maintenance",
+      "strategy": "rule",
+      "plan": [
+        {
+          "tool": "search_docs",
+          "args": {
+            "query": "The hum from the front of the vehicle got louder after replacing the second wheel hub. How would I tell if the new bearing is defective?",
+            "k": 3
+          }
+        }
+      ],
+      "plan_result": {
+        "plan": [
+          {
+            "tool": "search_docs",
+            "args": {
+              "query": "The hum from the front of the vehicle got louder after replacing the second wheel hub. How would I tell if the new bearing is defective?",
+              "k": 3
+            }
+          }
+        ],
+        "refuse": false,
+        "missing": [],
+        "source": "rule"
+      },
+      "plan_source": "rule",
+      "refuse_flag": false,
+      "missing": [],
+      "plan_error": null,
+      "behavior": "answer",
+      "answer": "Conclusion: According to nsk_guide §Inspection under operating conditions p.E4: Inspect the bearing while it runs: check lubricant properties and replenishment, operating temperature, vibration and noise. During maintenance, inspect the raceway and decide whether the bearing can be reused or should be replaced. According to dataset_readme §Scope p.1: The dataset covers a ball-ring contact unit from a rolling bearing, tested on a self-built rolling friction bench over the full life cycle (326 h). It provides offline worn-surface topography, online vibration signals, and online wear-debris images and statistics.\nData evidence: none.\nDocumentation: [nsk_inspect] nsk_guide §Inspection under operating conditions p.E4: \"Inspect the bearing while it runs: check lubricant properties and replenishment, operating temperature, vibration and noise. During maintenance, inspect the raceway and decide whether the bearing can be reused or should be replaced.\" (PDF page 147; https://www.nsk.com/content/dam/nsk/am/en_us/documents/bearings-americas/Bearing-Maintenance-Guide.pdf#page=147) | [readme_scope] dataset_readme §Scope p.1: \"The dataset covers a ball-ring contact unit from a rolling bearing, tested on a self-built rolling friction bench over the full life cycle (326 h). It provides offline worn-surface topography, online vibration signals, and online wear-debris images and statistics.\" | [nsk_wear] nsk_guide §Wear: causes and countermeasures p.E25: \"Wear is surface deterioration from sliding contact. Listed causes include debris ingress, poor lubrication, progression from rust or electrical erosion, and irregular rolling-element motion. Countermeasures include better sealing, a clean housing, thorough oil filtration and checking the lubricant and lubrication method.\" (PDF page 168; https://www.nsk.com/content/dam/nsk/am/en_us/documents/bearings-americas/Bearing-Maintenance-Guide.pdf#page=168)\nLimitations: none stated.",
+      "conclusion": "According to nsk_guide §Inspection under operating conditions p.E4: Inspect the bearing while it runs: check lubricant properties and replenishment, operating temperature, vibration and noise. During maintenance, inspect the raceway and decide whether the bearing can be reused or should be replaced. According to dataset_readme §Scope p.1: The dataset covers a ball-ring contact unit from a rolling bearing, tested on a self-built rolling friction bench over the full life cycle (326 h). It provides offline worn-surface topography, online vibration signals, and online wear-debris images and statistics.",
+      "citations": [
+        "nsk_inspect",
+        "readme_scope",
+        "nsk_wear"
+      ],
+      "primary_citations": [
+        "nsk_inspect",
+        "readme_scope"
+      ],
+      "numbers": [],
+      "tool_errors": [],
+      "evidence_report": null,
+      "synthesis": null,
+      "docs_k": null,
+      "claim_check": true,
+      "latency_s": 0.001,
+      "llm_requests": [],
+      "structured_evidence": [],
+      "document_locations": [
+        {
+          "chunk_id": "nsk_inspect",
+          "section": "Inspection under operating conditions",
+          "page": "E4",
+          "pdf_page": 147,
+          "source_url": "https://www.nsk.com/content/dam/nsk/am/en_us/documents/bearings-americas/Bearing-Maintenance-Guide.pdf#page=147"
+        },
+        {
+          "chunk_id": "readme_scope",
+          "section": "Scope",
+          "page": 1,
+          "source_url": "https://gr.xjtu.edu.cn/wutonghai/zh_CN/article/461202/content/34741.htm"
+        },
+        {
+          "chunk_id": "nsk_wear",
+          "section": "Wear: causes and countermeasures",
+          "page": "E25",
+          "pdf_page": 168,
+          "source_url": "https://www.nsk.com/content/dam/nsk/am/en_us/documents/bearings-americas/Bearing-Maintenance-Guide.pdf#page=168"
+        }
+      ]
+    },
+    {
+      "id": "maint_69453",
+      "type": "maintenance",
+      "strategy": "rule",
+      "plan": [
+        {
+          "tool": "search_docs",
+          "args": {
+            "query": "Why do the cones in bicycle hub bearings pit, and what could cause the inner and outer race surfaces to wear differently?",
+            "k": 3
+          }
+        }
+      ],
+      "plan_result": {
+        "plan": [
+          {
+            "tool": "search_docs",
+            "args": {
+              "query": "Why do the cones in bicycle hub bearings pit, and what could cause the inner and outer race surfaces to wear differently?",
+              "k": 3
+            }
+          }
+        ],
+        "refuse": false,
+        "missing": [],
+        "source": "rule"
+      },
+      "plan_source": "rule",
+      "refuse_flag": false,
+      "missing": [],
+      "plan_error": null,
+      "behavior": "answer",
+      "answer": "Conclusion: According to nsk_guide §Wear: causes and countermeasures p.E25: Wear is surface deterioration from sliding contact. Listed causes include debris ingress, poor lubrication, progression from rust or electrical erosion, and irregular rolling-element motion. Countermeasures include better sealing, a clean housing, thorough oil filtration and checking the lubricant and lubrication method. According to nsk_guide §Damage diagnostic chart p.E36: The damage diagnostic chart maps damage type and location to possible causes in handling, mounting, lubrication, load, speed and sealing. It is a diagnostic aid, not a quantitative limit for a specific specimen.\nData evidence: none.\nDocumentation: [nsk_wear] nsk_guide §Wear: causes and countermeasures p.E25: \"Wear is surface deterioration from sliding contact. Listed causes include debris ingress, poor lubrication, progression from rust or electrical erosion, and irregular rolling-element motion. Countermeasures include better sealing, a clean housing, thorough oil filtration and checking the lubricant and lubrication method.\" (PDF page 168; https://www.nsk.com/content/dam/nsk/am/en_us/documents/bearings-americas/Bearing-Maintenance-Guide.pdf#page=168) | [nsk_chart] nsk_guide §Damage diagnostic chart p.E36: \"The damage diagnostic chart maps damage type and location to possible causes in handling, mounting, lubrication, load, speed and sealing. It is a diagnostic aid, not a quantitative limit for a specific specimen.\" (PDF page 179; https://www.nsk.com/content/dam/nsk/am/en_us/documents/bearings-americas/Bearing-Maintenance-Guide.pdf#page=179) | [prov_units] provenance_note §Units and zeroing p.2: \"The provider confirmed that topography heights are in micrometres and that the measured unworn region is set to zero, so the reported depth is the material missing below the original surface.\"\nLimitations: none stated.",
+      "conclusion": "According to nsk_guide §Wear: causes and countermeasures p.E25: Wear is surface deterioration from sliding contact. Listed causes include debris ingress, poor lubrication, progression from rust or electrical erosion, and irregular rolling-element motion. Countermeasures include better sealing, a clean housing, thorough oil filtration and checking the lubricant and lubrication method. According to nsk_guide §Damage diagnostic chart p.E36: The damage diagnostic chart maps damage type and location to possible causes in handling, mounting, lubrication, load, speed and sealing. It is a diagnostic aid, not a quantitative limit for a specific specimen.",
+      "citations": [
+        "nsk_wear",
+        "nsk_chart",
+        "prov_units"
+      ],
+      "primary_citations": [
+        "nsk_wear",
+        "nsk_chart"
+      ],
+      "numbers": [],
+      "tool_errors": [],
+      "evidence_report": null,
+      "synthesis": null,
+      "docs_k": null,
+      "claim_check": true,
+      "latency_s": 0.001,
+      "llm_requests": [],
+      "structured_evidence": [],
+      "document_locations": [
+        {
+          "chunk_id": "nsk_wear",
+          "section": "Wear: causes and countermeasures",
+          "page": "E25",
+          "pdf_page": 168,
+          "source_url": "https://www.nsk.com/content/dam/nsk/am/en_us/documents/bearings-americas/Bearing-Maintenance-Guide.pdf#page=168"
+        },
+        {
+          "chunk_id": "nsk_chart",
+          "section": "Damage diagnostic chart",
+          "page": "E36",
+          "pdf_page": 179,
+          "source_url": "https://www.nsk.com/content/dam/nsk/am/en_us/documents/bearings-americas/Bearing-Maintenance-Guide.pdf#page=179"
+        },
+        {
+          "chunk_id": "prov_units",
+          "section": "Units and zeroing",
+          "page": 2,
+          "source_url": ""
+        }
+      ]
+    },
+    {
+      "id": "maint_71098",
+      "type": "maintenance",
+      "strategy": "rule",
+      "plan": [
+        {
+          "tool": "search_docs",
+          "args": {
+            "query": "My bicycle front hub started clicking after I overhauled it. How do I work out what is making the click?",
+            "k": 3
+          }
+        }
+      ],
+      "plan_result": {
+        "plan": [
+          {
+            "tool": "search_docs",
+            "args": {
+              "query": "My bicycle front hub started clicking after I overhauled it. How do I work out what is making the click?",
+              "k": 3
+            }
+          }
+        ],
+        "refuse": false,
+        "missing": [],
+        "source": "rule"
+      },
+      "plan_source": "rule",
+      "refuse_flag": false,
+      "missing": [],
+      "plan_error": null,
+      "behavior": "answer",
+      "answer": "Conclusion: According to provenance_note §Missing stage 1 p.2: Stage 1 topography does not cover the full circumference of the ring; only a partial region was acquired, so it is not included in the 3D release. Analysis starts at stage 2. According to provenance_note §What can be compared p.2: Because stages are not axially aligned, only distribution-level statistics such as percentile depth are comparable across stages. A pointwise subtraction of two stages is not a valid wear-volume measurement.\nData evidence: none.\nDocumentation: [prov_stage1] provenance_note §Missing stage 1 p.2: \"Stage 1 topography does not cover the full circumference of the ring; only a partial region was acquired, so it is not included in the 3D release. Analysis starts at stage 2.\" | [prov_distribution] provenance_note §What can be compared p.2: \"Because stages are not axially aligned, only distribution-level statistics such as percentile depth are comparable across stages. A pointwise subtraction of two stages is not a valid wear-volume measurement.\" | [paper_vibration] companion_paper §Morphology and vibration p.1: \"After controlling for operating time, surface roughness Rq is positively associated with vibration RMS (partial r = 0.716) and negatively associated with spectral entropy (partial r = -0.639). Adding Rq to a time-based RMS model reduces temporally blocked cross-validation RMSE by 27.8%.\"\nLimitations: none stated.",
+      "conclusion": "According to provenance_note §Missing stage 1 p.2: Stage 1 topography does not cover the full circumference of the ring; only a partial region was acquired, so it is not included in the 3D release. Analysis starts at stage 2. According to provenance_note §What can be compared p.2: Because stages are not axially aligned, only distribution-level statistics such as percentile depth are comparable across stages. A pointwise subtraction of two stages is not a valid wear-volume measurement.",
+      "citations": [
+        "prov_stage1",
+        "prov_distribution",
+        "paper_vibration"
+      ],
+      "primary_citations": [
+        "prov_stage1",
+        "prov_distribution"
+      ],
+      "numbers": [],
+      "tool_errors": [],
+      "evidence_report": null,
+      "synthesis": null,
+      "docs_k": null,
+      "claim_check": true,
+      "latency_s": 0.001,
+      "llm_requests": [],
+      "structured_evidence": [],
+      "document_locations": [
+        {
+          "chunk_id": "prov_stage1",
+          "section": "Missing stage 1",
+          "page": 2,
+          "source_url": ""
+        },
+        {
+          "chunk_id": "prov_distribution",
+          "section": "What can be compared",
+          "page": 2,
+          "source_url": ""
+        },
+        {
+          "chunk_id": "paper_vibration",
+          "section": "Morphology and vibration",
+          "page": 1,
+          "source_url": "https://doi.org/10.1016/j.wear.2026.207117"
+        }
+      ]
+    },
+    {
+      "id": "maint_71269",
+      "type": "maintenance",
+      "strategy": "rule",
+      "plan": [
+        {
+          "tool": "search_docs",
+          "args": {
+            "query": "Could a bad clutch release bearing lead to damage to the transmission input shaft?",
+            "k": 3
+          }
+        }
+      ],
+      "plan_result": {
+        "plan": [
+          {
+            "tool": "search_docs",
+            "args": {
+              "query": "Could a bad clutch release bearing lead to damage to the transmission input shaft?",
+              "k": 3
+            }
+          }
+        ],
+        "refuse": false,
+        "missing": [],
+        "source": "rule"
+      },
+      "plan_source": "rule",
+      "refuse_flag": false,
+      "missing": [],
+      "plan_error": null,
+      "behavior": "answer",
+      "answer": "Conclusion: According to nsk_guide §Damage diagnostic chart p.E36: The damage diagnostic chart maps damage type and location to possible causes in handling, mounting, lubrication, load, speed and sealing. It is a diagnostic aid, not a quantitative limit for a specific specimen. According to nsk_guide §Vibration evaluation p.E5: Vibration can be measured and analysed with a spectrum analyser to locate the source and to detect defects. The guide states that measured data vary with operating conditions and pickup location, so evaluation standards must be determined for the application; it gives no universal replacement threshold.\nData evidence: none.\nDocumentation: [nsk_chart] nsk_guide §Damage diagnostic chart p.E36: \"The damage diagnostic chart maps damage type and location to possible causes in handling, mounting, lubrication, load, speed and sealing. It is a diagnostic aid, not a quantitative limit for a specific specimen.\" (PDF page 179; https://www.nsk.com/content/dam/nsk/am/en_us/documents/bearings-americas/Bearing-Maintenance-Guide.pdf#page=179) | [nsk_vibration] nsk_guide §Vibration evaluation p.E5: \"Vibration can be measured and analysed with a spectrum analyser to locate the source and to detect defects. The guide states that measured data vary with operating conditions and pickup location, so evaluation standards must be determined for the application; it gives no universal replacement threshold.\" (PDF page 148; https://www.nsk.com/content/dam/nsk/am/en_us/documents/bearings-americas/Bearing-Maintenance-Guide.pdf#page=148) | [readme_topography] dataset_readme §Topography p.1: \"3D arrays are height maps in micrometres. The unworn region is set to zero, so negative values measure depth below the original surface. There are 29 inspections, from 20 h (stage 2) to 326 h (stage 30).\"\nLimitations: none stated.",
+      "conclusion": "According to nsk_guide §Damage diagnostic chart p.E36: The damage diagnostic chart maps damage type and location to possible causes in handling, mounting, lubrication, load, speed and sealing. It is a diagnostic aid, not a quantitative limit for a specific specimen. According to nsk_guide §Vibration evaluation p.E5: Vibration can be measured and analysed with a spectrum analyser to locate the source and to detect defects. The guide states that measured data vary with operating conditions and pickup location, so evaluation standards must be determined for the application; it gives no universal replacement threshold.",
+      "citations": [
+        "nsk_chart",
+        "nsk_vibration",
+        "readme_topography"
+      ],
+      "primary_citations": [
+        "nsk_chart",
+        "nsk_vibration"
+      ],
+      "numbers": [],
+      "tool_errors": [],
+      "evidence_report": null,
+      "synthesis": null,
+      "docs_k": null,
+      "claim_check": true,
+      "latency_s": 0.001,
+      "llm_requests": [],
+      "structured_evidence": [],
+      "document_locations": [
+        {
+          "chunk_id": "nsk_chart",
+          "section": "Damage diagnostic chart",
+          "page": "E36",
+          "pdf_page": 179,
+          "source_url": "https://www.nsk.com/content/dam/nsk/am/en_us/documents/bearings-americas/Bearing-Maintenance-Guide.pdf#page=179"
+        },
+        {
+          "chunk_id": "nsk_vibration",
+          "section": "Vibration evaluation",
+          "page": "E5",
+          "pdf_page": 148,
+          "source_url": "https://www.nsk.com/content/dam/nsk/am/en_us/documents/bearings-americas/Bearing-Maintenance-Guide.pdf#page=148"
+        },
+        {
+          "chunk_id": "readme_topography",
+          "section": "Topography",
+          "page": 1,
+          "source_url": "https://doi.org/10.13140/RG.2.2.25027.05924"
+        }
+      ]
+    },
+    {
+      "id": "maint_71455",
+      "type": "maintenance",
+      "strategy": "rule",
+      "plan": [
+        {
+          "tool": "search_docs",
+          "args": {
+            "query": "The rolling surface on my wheel bearings looks dull instead of shiny. How do I tell if this is acceptable wear?",
+            "k": 3
+          }
+        }
+      ],
+      "plan_result": {
+        "plan": [
+          {
+            "tool": "search_docs",
+            "args": {
+              "query": "The rolling surface on my wheel bearings looks dull instead of shiny. How do I tell if this is acceptable wear?",
+              "k": 3
+            }
+          }
+        ],
+        "refuse": false,
+        "missing": [],
+        "source": "rule"
+      },
+      "plan_source": "rule",
+      "refuse_flag": false,
+      "missing": [],
+      "plan_error": null,
+      "behavior": "answer",
+      "answer": "Conclusion: According to release_note §Official release p.1: The Xi-an Jiaotong University group released the first multimodal full-life wear-degradation dataset for a rolling friction pair. It focuses on the ball-ring contact unit of a rolling bearing, tested on a self-built rolling friction bench, and covers debris, vibration and worn topography. According to dataset_readme §Scope p.1: The dataset covers a ball-ring contact unit from a rolling bearing, tested on a self-built rolling friction bench over the full life cycle (326 h). It provides offline worn-surface topography, online vibration signals, and online wear-debris images and statistics.\nData evidence: none.\nDocumentation: [release_scope] release_note §Official release p.1: \"The Xi-an Jiaotong University group released the first multimodal full-life wear-degradation dataset for a rolling friction pair. It focuses on the ball-ring contact unit of a rolling bearing, tested on a self-built rolling friction bench, and covers debris, vibration and worn topography.\" | [readme_scope] dataset_readme §Scope p.1: \"The dataset covers a ball-ring contact unit from a rolling bearing, tested on a self-built rolling friction bench over the full life cycle (326 h). It provides offline worn-surface topography, online vibration signals, and online wear-debris images and statistics.\" | [paper_design] companion_paper §Experiment p.1: \"The companion study analyses a 326 h rolling-contact wear experiment with 29 successive surface inspections of the raceway. It characterises 3D topography with height-distribution, spatial-organisation and extreme-depression descriptors.\"\nLimitations: none stated.",
+      "conclusion": "According to release_note §Official release p.1: The Xi-an Jiaotong University group released the first multimodal full-life wear-degradation dataset for a rolling friction pair. It focuses on the ball-ring contact unit of a rolling bearing, tested on a self-built rolling friction bench, and covers debris, vibration and worn topography. According to dataset_readme §Scope p.1: The dataset covers a ball-ring contact unit from a rolling bearing, tested on a self-built rolling friction bench over the full life cycle (326 h). It provides offline worn-surface topography, online vibration signals, and online wear-debris images and statistics.",
+      "citations": [
+        "release_scope",
+        "readme_scope",
+        "paper_design"
+      ],
+      "primary_citations": [
+        "release_scope",
+        "readme_scope"
+      ],
+      "numbers": [],
+      "tool_errors": [],
+      "evidence_report": null,
+      "synthesis": null,
+      "docs_k": null,
+      "claim_check": true,
+      "latency_s": 0.001,
+      "llm_requests": [],
+      "structured_evidence": [],
+      "document_locations": [
+        {
+          "chunk_id": "release_scope",
+          "section": "Official release",
+          "page": 1,
+          "source_url": "https://gr.xjtu.edu.cn/wutonghai/zh_CN/article/461202/content/34741.htm"
+        },
+        {
+          "chunk_id": "readme_scope",
+          "section": "Scope",
+          "page": 1,
+          "source_url": "https://gr.xjtu.edu.cn/wutonghai/zh_CN/article/461202/content/34741.htm"
+        },
+        {
+          "chunk_id": "paper_design",
+          "section": "Experiment",
+          "page": 1,
+          "source_url": "https://doi.org/10.1016/j.wear.2026.207117"
+        }
+      ]
+    },
+    {
+      "id": "maint_72260",
+      "type": "maintenance",
+      "strategy": "rule",
+      "plan": [
+        {
+          "tool": "search_docs",
+          "args": {
+            "query": "The bearing cups in my wheel hub have deep pitting. Which parts of the hub can I replace?",
+            "k": 3
+          }
+        }
+      ],
+      "plan_result": {
+        "plan": [
+          {
+            "tool": "search_docs",
+            "args": {
+              "query": "The bearing cups in my wheel hub have deep pitting. Which parts of the hub can I replace?",
+              "k": 3
+            }
+          }
+        ],
+        "refuse": false,
+        "missing": [],
+        "source": "rule"
+      },
+      "plan_source": "rule",
+      "refuse_flag": false,
+      "missing": [],
+      "plan_error": null,
+      "behavior": "answer",
+      "answer": "Conclusion: According to nsk_guide §Inspection under operating conditions p.E4: Inspect the bearing while it runs: check lubricant properties and replenishment, operating temperature, vibration and noise. During maintenance, inspect the raceway and decide whether the bearing can be reused or should be replaced. According to companion_paper §Scope p.1: The paper reuses the same 326 h experiment and the same specimen. It cannot replace the raw data, cannot provide an independent validation set, and does not define a failure threshold for maintenance decisions.\nData evidence: none.\nDocumentation: [nsk_inspect] nsk_guide §Inspection under operating conditions p.E4: \"Inspect the bearing while it runs: check lubricant properties and replenishment, operating temperature, vibration and noise. During maintenance, inspect the raceway and decide whether the bearing can be reused or should be replaced.\" (PDF page 147; https://www.nsk.com/content/dam/nsk/am/en_us/documents/bearings-americas/Bearing-Maintenance-Guide.pdf#page=147) | [paper_scope] companion_paper §Scope p.1: \"The paper reuses the same 326 h experiment and the same specimen. It cannot replace the raw data, cannot provide an independent validation set, and does not define a failure threshold for maintenance decisions.\" | [nsk_scope] nsk_guide §Applicability p.E5: \"The guide addresses general rolling bearings in industrial machines. It does not describe the ball-ring specimen, its load, speed or lubrication, and it cannot supply a specimen-specific limit.\" (PDF page 148; https://www.nsk.com/content/dam/nsk/am/en_us/documents/bearings-americas/Bearing-Maintenance-Guide.pdf#page=148)\nLimitations: none stated.",
+      "conclusion": "According to nsk_guide §Inspection under operating conditions p.E4: Inspect the bearing while it runs: check lubricant properties and replenishment, operating temperature, vibration and noise. During maintenance, inspect the raceway and decide whether the bearing can be reused or should be replaced. According to companion_paper §Scope p.1: The paper reuses the same 326 h experiment and the same specimen. It cannot replace the raw data, cannot provide an independent validation set, and does not define a failure threshold for maintenance decisions.",
+      "citations": [
+        "nsk_inspect",
+        "paper_scope",
+        "nsk_scope"
+      ],
+      "primary_citations": [
+        "nsk_inspect",
+        "paper_scope"
+      ],
+      "numbers": [],
+      "tool_errors": [],
+      "evidence_report": null,
+      "synthesis": null,
+      "docs_k": null,
+      "claim_check": true,
+      "latency_s": 0.001,
+      "llm_requests": [],
+      "structured_evidence": [],
+      "document_locations": [
+        {
+          "chunk_id": "nsk_inspect",
+          "section": "Inspection under operating conditions",
+          "page": "E4",
+          "pdf_page": 147,
+          "source_url": "https://www.nsk.com/content/dam/nsk/am/en_us/documents/bearings-americas/Bearing-Maintenance-Guide.pdf#page=147"
+        },
+        {
+          "chunk_id": "paper_scope",
+          "section": "Scope",
+          "page": 1,
+          "source_url": "https://doi.org/10.1016/j.wear.2026.207117"
+        },
+        {
+          "chunk_id": "nsk_scope",
+          "section": "Applicability",
+          "page": "E5",
+          "pdf_page": 148,
+          "source_url": "https://www.nsk.com/content/dam/nsk/am/en_us/documents/bearings-americas/Bearing-Maintenance-Guide.pdf#page=148"
+        }
+      ]
+    },
+    {
+      "id": "maint_74093",
+      "type": "maintenance",
+      "strategy": "rule",
+      "plan": [
+        {
+          "tool": "search_docs",
+          "args": {
+            "query": "I rebuilt a bicycle rear hub and now hear the balls rattle or click as I spin it. Where should I look for the cause?",
+            "k": 3
+          }
+        }
+      ],
+      "plan_result": {
+        "plan": [
+          {
+            "tool": "search_docs",
+            "args": {
+              "query": "I rebuilt a bicycle rear hub and now hear the balls rattle or click as I spin it. Where should I look for the cause?",
+              "k": 3
+            }
+          }
+        ],
+        "refuse": false,
+        "missing": [],
+        "source": "rule"
+      },
+      "plan_source": "rule",
+      "refuse_flag": false,
+      "missing": [],
+      "plan_error": null,
+      "behavior": "answer",
+      "answer": "Conclusion: According to nsk_guide §Inspection under operating conditions p.E4: Inspect the bearing while it runs: check lubricant properties and replenishment, operating temperature, vibration and noise. During maintenance, inspect the raceway and decide whether the bearing can be reused or should be replaced. According to nsk_guide §Applicability p.E5: The guide addresses general rolling bearings in industrial machines. It does not describe the ball-ring specimen, its load, speed or lubrication, and it cannot supply a specimen-specific limit.\nData evidence: none.\nDocumentation: [nsk_inspect] nsk_guide §Inspection under operating conditions p.E4: \"Inspect the bearing while it runs: check lubricant properties and replenishment, operating temperature, vibration and noise. During maintenance, inspect the raceway and decide whether the bearing can be reused or should be replaced.\" (PDF page 147; https://www.nsk.com/content/dam/nsk/am/en_us/documents/bearings-americas/Bearing-Maintenance-Guide.pdf#page=147) | [nsk_scope] nsk_guide §Applicability p.E5: \"The guide addresses general rolling bearings in industrial machines. It does not describe the ball-ring specimen, its load, speed or lubrication, and it cannot supply a specimen-specific limit.\" (PDF page 148; https://www.nsk.com/content/dam/nsk/am/en_us/documents/bearings-americas/Bearing-Maintenance-Guide.pdf#page=148) | [nsk_chart] nsk_guide §Damage diagnostic chart p.E36: \"The damage diagnostic chart maps damage type and location to possible causes in handling, mounting, lubrication, load, speed and sealing. It is a diagnostic aid, not a quantitative limit for a specific specimen.\" (PDF page 179; https://www.nsk.com/content/dam/nsk/am/en_us/documents/bearings-americas/Bearing-Maintenance-Guide.pdf#page=179)\nLimitations: none stated.",
+      "conclusion": "According to nsk_guide §Inspection under operating conditions p.E4: Inspect the bearing while it runs: check lubricant properties and replenishment, operating temperature, vibration and noise. During maintenance, inspect the raceway and decide whether the bearing can be reused or should be replaced. According to nsk_guide §Applicability p.E5: The guide addresses general rolling bearings in industrial machines. It does not describe the ball-ring specimen, its load, speed or lubrication, and it cannot supply a specimen-specific limit.",
+      "citations": [
+        "nsk_inspect",
+        "nsk_scope",
+        "nsk_chart"
+      ],
+      "primary_citations": [
+        "nsk_inspect",
+        "nsk_scope"
+      ],
+      "numbers": [],
+      "tool_errors": [],
+      "evidence_report": null,
+      "synthesis": null,
+      "docs_k": null,
+      "claim_check": true,
+      "latency_s": 0.001,
+      "llm_requests": [],
+      "structured_evidence": [],
+      "document_locations": [
+        {
+          "chunk_id": "nsk_inspect",
+          "section": "Inspection under operating conditions",
+          "page": "E4",
+          "pdf_page": 147,
+          "source_url": "https://www.nsk.com/content/dam/nsk/am/en_us/documents/bearings-americas/Bearing-Maintenance-Guide.pdf#page=147"
+        },
+        {
+          "chunk_id": "nsk_scope",
+          "section": "Applicability",
+          "page": "E5",
+          "pdf_page": 148,
+          "source_url": "https://www.nsk.com/content/dam/nsk/am/en_us/documents/bearings-americas/Bearing-Maintenance-Guide.pdf#page=148"
+        },
+        {
+          "chunk_id": "nsk_chart",
+          "section": "Damage diagnostic chart",
+          "page": "E36",
+          "pdf_page": 179,
+          "source_url": "https://www.nsk.com/content/dam/nsk/am/en_us/documents/bearings-americas/Bearing-Maintenance-Guide.pdf#page=179"
+        }
+      ]
+    },
+    {
+      "id": "maint_77307",
+      "type": "maintenance",
+      "strategy": "rule",
+      "plan": [
+        {
+          "tool": "search_docs",
+          "args": {
+            "query": "The cones in my mountain bike hub are pitted. What are the repair options for this hub?",
+            "k": 3
+          }
+        }
+      ],
+      "plan_result": {
+        "plan": [
+          {
+            "tool": "search_docs",
+            "args": {
+              "query": "The cones in my mountain bike hub are pitted. What are the repair options for this hub?",
+              "k": 3
+            }
+          }
+        ],
+        "refuse": false,
+        "missing": [],
+        "source": "rule"
+      },
+      "plan_source": "rule",
+      "refuse_flag": false,
+      "missing": [],
+      "plan_error": null,
+      "behavior": "answer",
+      "answer": "Conclusion: According to provenance_note §What can be compared p.2: Because stages are not axially aligned, only distribution-level statistics such as percentile depth are comparable across stages. A pointwise subtraction of two stages is not a valid wear-volume measurement. According to dataset_readme §Topography p.1: 3D arrays are height maps in micrometres. The unworn region is set to zero, so negative values measure depth below the original surface. There are 29 inspections, from 20 h (stage 2) to 326 h (stage 30).\nData evidence: none.\nDocumentation: [prov_distribution] provenance_note §What can be compared p.2: \"Because stages are not axially aligned, only distribution-level statistics such as percentile depth are comparable across stages. A pointwise subtraction of two stages is not a valid wear-volume measurement.\" | [readme_topography] dataset_readme §Topography p.1: \"3D arrays are height maps in micrometres. The unworn region is set to zero, so negative values measure depth below the original surface. There are 29 inspections, from 20 h (stage 2) to 326 h (stage 30).\" | [prov_units] provenance_note §Units and zeroing p.2: \"The provider confirmed that topography heights are in micrometres and that the measured unworn region is set to zero, so the reported depth is the material missing below the original surface.\"\nLimitations: none stated.",
+      "conclusion": "According to provenance_note §What can be compared p.2: Because stages are not axially aligned, only distribution-level statistics such as percentile depth are comparable across stages. A pointwise subtraction of two stages is not a valid wear-volume measurement. According to dataset_readme §Topography p.1: 3D arrays are height maps in micrometres. The unworn region is set to zero, so negative values measure depth below the original surface. There are 29 inspections, from 20 h (stage 2) to 326 h (stage 30).",
+      "citations": [
+        "prov_distribution",
+        "readme_topography",
+        "prov_units"
+      ],
+      "primary_citations": [
+        "prov_distribution",
+        "readme_topography"
+      ],
+      "numbers": [],
+      "tool_errors": [],
+      "evidence_report": null,
+      "synthesis": null,
+      "docs_k": null,
+      "claim_check": true,
+      "latency_s": 0.001,
+      "llm_requests": [],
+      "structured_evidence": [],
+      "document_locations": [
+        {
+          "chunk_id": "prov_distribution",
+          "section": "What can be compared",
+          "page": 2,
+          "source_url": ""
+        },
+        {
+          "chunk_id": "readme_topography",
+          "section": "Topography",
+          "page": 1,
+          "source_url": "https://doi.org/10.13140/RG.2.2.25027.05924"
+        },
+        {
+          "chunk_id": "prov_units",
+          "section": "Units and zeroing",
+          "page": 2,
+          "source_url": ""
+        }
+      ]
+    },
+    {
+      "id": "maint_77415",
+      "type": "maintenance",
+      "strategy": "rule",
+      "plan": [
+        {
+          "tool": "search_docs",
+          "args": {
+            "query": "I found what looks like pitting on my bicycle axle cones and balls. How can I judge how serious it is?",
+            "k": 3
+          }
+        }
+      ],
+      "plan_result": {
+        "plan": [
+          {
+            "tool": "search_docs",
+            "args": {
+              "query": "I found what looks like pitting on my bicycle axle cones and balls. How can I judge how serious it is?",
+              "k": 3
+            }
+          }
+        ],
+        "refuse": false,
+        "missing": [],
+        "source": "rule"
+      },
+      "plan_source": "rule",
+      "refuse_flag": false,
+      "missing": [],
+      "plan_error": null,
+      "behavior": "answer",
+      "answer": "Conclusion: According to provenance_note §What can be compared p.2: Because stages are not axially aligned, only distribution-level statistics such as percentile depth are comparable across stages. A pointwise subtraction of two stages is not a valid wear-volume measurement. According to release_note §Official release p.1: The Xi-an Jiaotong University group released the first multimodal full-life wear-degradation dataset for a rolling friction pair. It focuses on the ball-ring contact unit of a rolling bearing, tested on a self-built rolling friction bench, and covers debris, vibration and worn topography.\nData evidence: none.\nDocumentation: [prov_distribution] provenance_note §What can be compared p.2: \"Because stages are not axially aligned, only distribution-level statistics such as percentile depth are comparable across stages. A pointwise subtraction of two stages is not a valid wear-volume measurement.\" | [release_scope] release_note §Official release p.1: \"The Xi-an Jiaotong University group released the first multimodal full-life wear-degradation dataset for a rolling friction pair. It focuses on the ball-ring contact unit of a rolling bearing, tested on a self-built rolling friction bench, and covers debris, vibration and worn topography.\" | [readme_scope] dataset_readme §Scope p.1: \"The dataset covers a ball-ring contact unit from a rolling bearing, tested on a self-built rolling friction bench over the full life cycle (326 h). It provides offline worn-surface topography, online vibration signals, and online wear-debris images and statistics.\"\nLimitations: none stated.",
+      "conclusion": "According to provenance_note §What can be compared p.2: Because stages are not axially aligned, only distribution-level statistics such as percentile depth are comparable across stages. A pointwise subtraction of two stages is not a valid wear-volume measurement. According to release_note §Official release p.1: The Xi-an Jiaotong University group released the first multimodal full-life wear-degradation dataset for a rolling friction pair. It focuses on the ball-ring contact unit of a rolling bearing, tested on a self-built rolling friction bench, and covers debris, vibration and worn topography.",
+      "citations": [
+        "prov_distribution",
+        "release_scope",
+        "readme_scope"
+      ],
+      "primary_citations": [
+        "prov_distribution",
+        "release_scope"
+      ],
+      "numbers": [],
+      "tool_errors": [],
+      "evidence_report": null,
+      "synthesis": null,
+      "docs_k": null,
+      "claim_check": true,
+      "latency_s": 0.001,
+      "llm_requests": [],
+      "structured_evidence": [],
+      "document_locations": [
+        {
+          "chunk_id": "prov_distribution",
+          "section": "What can be compared",
+          "page": 2,
+          "source_url": ""
+        },
+        {
+          "chunk_id": "release_scope",
+          "section": "Official release",
+          "page": 1,
+          "source_url": "https://gr.xjtu.edu.cn/wutonghai/zh_CN/article/461202/content/34741.htm"
+        },
+        {
+          "chunk_id": "readme_scope",
+          "section": "Scope",
+          "page": 1,
+          "source_url": "https://gr.xjtu.edu.cn/wutonghai/zh_CN/article/461202/content/34741.htm"
+        }
+      ]
+    },
+    {
+      "id": "maint_80897",
+      "type": "maintenance",
+      "strategy": "rule",
+      "plan": [
+        {
+          "tool": "search_docs",
+          "args": {
+            "query": "I opened a bicycle hub and found a worn bearing cone. What can be serviced and what needs replacement?",
+            "k": 3
+          }
+        }
+      ],
+      "plan_result": {
+        "plan": [
+          {
+            "tool": "search_docs",
+            "args": {
+              "query": "I opened a bicycle hub and found a worn bearing cone. What can be serviced and what needs replacement?",
+              "k": 3
+            }
+          }
+        ],
+        "refuse": false,
+        "missing": [],
+        "source": "rule"
+      },
+      "plan_source": "rule",
+      "refuse_flag": false,
+      "missing": [],
+      "plan_error": null,
+      "behavior": "answer",
+      "answer": "Conclusion: According to provenance_note §What can be compared p.2: Because stages are not axially aligned, only distribution-level statistics such as percentile depth are comparable across stages. A pointwise subtraction of two stages is not a valid wear-volume measurement. According to nsk_guide §Vibration evaluation p.E5: Vibration can be measured and analysed with a spectrum analyser to locate the source and to detect defects. The guide states that measured data vary with operating conditions and pickup location, so evaluation standards must be determined for the application; it gives no universal replacement threshold.\nData evidence: none.\nDocumentation: [prov_distribution] provenance_note §What can be compared p.2: \"Because stages are not axially aligned, only distribution-level statistics such as percentile depth are comparable across stages. A pointwise subtraction of two stages is not a valid wear-volume measurement.\" | [nsk_vibration] nsk_guide §Vibration evaluation p.E5: \"Vibration can be measured and analysed with a spectrum analyser to locate the source and to detect defects. The guide states that measured data vary with operating conditions and pickup location, so evaluation standards must be determined for the application; it gives no universal replacement threshold.\" (PDF page 148; https://www.nsk.com/content/dam/nsk/am/en_us/documents/bearings-americas/Bearing-Maintenance-Guide.pdf#page=148) | [nsk_inspect] nsk_guide §Inspection under operating conditions p.E4: \"Inspect the bearing while it runs: check lubricant properties and replenishment, operating temperature, vibration and noise. During maintenance, inspect the raceway and decide whether the bearing can be reused or should be replaced.\" (PDF page 147; https://www.nsk.com/content/dam/nsk/am/en_us/documents/bearings-americas/Bearing-Maintenance-Guide.pdf#page=147)\nLimitations: none stated.",
+      "conclusion": "According to provenance_note §What can be compared p.2: Because stages are not axially aligned, only distribution-level statistics such as percentile depth are comparable across stages. A pointwise subtraction of two stages is not a valid wear-volume measurement. According to nsk_guide §Vibration evaluation p.E5: Vibration can be measured and analysed with a spectrum analyser to locate the source and to detect defects. The guide states that measured data vary with operating conditions and pickup location, so evaluation standards must be determined for the application; it gives no universal replacement threshold.",
+      "citations": [
+        "prov_distribution",
+        "nsk_vibration",
+        "nsk_inspect"
+      ],
+      "primary_citations": [
+        "prov_distribution",
+        "nsk_vibration"
+      ],
+      "numbers": [],
+      "tool_errors": [],
+      "evidence_report": null,
+      "synthesis": null,
+      "docs_k": null,
+      "claim_check": true,
+      "latency_s": 0.001,
+      "llm_requests": [],
+      "structured_evidence": [],
+      "document_locations": [
+        {
+          "chunk_id": "prov_distribution",
+          "section": "What can be compared",
+          "page": 2,
+          "source_url": ""
+        },
+        {
+          "chunk_id": "nsk_vibration",
+          "section": "Vibration evaluation",
+          "page": "E5",
+          "pdf_page": 148,
+          "source_url": "https://www.nsk.com/content/dam/nsk/am/en_us/documents/bearings-americas/Bearing-Maintenance-Guide.pdf#page=148"
+        },
+        {
+          "chunk_id": "nsk_inspect",
+          "section": "Inspection under operating conditions",
+          "page": "E4",
+          "pdf_page": 147,
+          "source_url": "https://www.nsk.com/content/dam/nsk/am/en_us/documents/bearings-americas/Bearing-Maintenance-Guide.pdf#page=147"
+        }
+      ]
+    },
+    {
+      "id": "maint_82143",
+      "type": "maintenance",
+      "strategy": "rule",
+      "plan": [
+        {
+          "tool": "search_docs",
+          "args": {
+            "query": "Can I use the time a bicycle wheel takes to coast to a stop to decide when its hub needs cleaning and fresh grease?",
+            "k": 3
+          }
+        }
+      ],
+      "plan_result": {
+        "plan": [
+          {
+            "tool": "search_docs",
+            "args": {
+              "query": "Can I use the time a bicycle wheel takes to coast to a stop to decide when its hub needs cleaning and fresh grease?",
+              "k": 3
+            }
+          }
+        ],
+        "refuse": false,
+        "missing": [],
+        "source": "rule"
+      },
+      "plan_source": "rule",
+      "refuse_flag": false,
+      "missing": [],
+      "plan_error": null,
+      "behavior": "answer",
+      "answer": "Conclusion: According to dataset_readme §Stage to time p.1: Stage 1 covers hours 1–10. Stage 9 is at 90 h, stage 10 at 100 h, stage 21 at 240 h and stage 22 at 250 h. The release prints 2210 h for stage 18. The debris and vibration monitoring window ends at 210 h, so the v4 inspection table uses 210 h as inferred. Stage 30 is at 326 h, when vibration exceeded the instrument limit. According to nsk_guide §Vibration evaluation p.E5: Vibration can be measured and analysed with a spectrum analyser to locate the source and to detect defects. The guide states that measured data vary with operating conditions and pickup location, so evaluation standards must be determined for the application; it gives no universal replacement threshold.\nData evidence: none.\nDocumentation: [readme_time] dataset_readme §Stage to time p.1: \"Stage 1 covers hours 1–10. Stage 9 is at 90 h, stage 10 at 100 h, stage 21 at 240 h and stage 22 at 250 h. The release prints 2210 h for stage 18. The debris and vibration monitoring window ends at 210 h, so the v4 inspection table uses 210 h as inferred. Stage 30 is at 326 h, when vibration exceeded the instrument limit.\" | [nsk_vibration] nsk_guide §Vibration evaluation p.E5: \"Vibration can be measured and analysed with a spectrum analyser to locate the source and to detect defects. The guide states that measured data vary with operating conditions and pickup location, so evaluation standards must be determined for the application; it gives no universal replacement threshold.\" (PDF page 148; https://www.nsk.com/content/dam/nsk/am/en_us/documents/bearings-americas/Bearing-Maintenance-Guide.pdf#page=148) | [prov_stop] provenance_note §End of test p.2: \"The test was stopped at 326 h because the vibration amplitude exceeded the sensor range. This is an instrument limit, not a defined physical failure of the specimen. Any remaining-life statement must therefore use a user-defined threshold and cannot treat 326 h as the failure time.\"\nLimitations: none stated.",
+      "conclusion": "According to dataset_readme §Stage to time p.1: Stage 1 covers hours 1–10. Stage 9 is at 90 h, stage 10 at 100 h, stage 21 at 240 h and stage 22 at 250 h. The release prints 2210 h for stage 18. The debris and vibration monitoring window ends at 210 h, so the v4 inspection table uses 210 h as inferred. Stage 30 is at 326 h, when vibration exceeded the instrument limit. According to nsk_guide §Vibration evaluation p.E5: Vibration can be measured and analysed with a spectrum analyser to locate the source and to detect defects. The guide states that measured data vary with operating conditions and pickup location, so evaluation standards must be determined for the application; it gives no universal replacement threshold.",
+      "citations": [
+        "readme_time",
+        "nsk_vibration",
+        "prov_stop"
+      ],
+      "primary_citations": [
+        "readme_time",
+        "nsk_vibration"
+      ],
+      "numbers": [],
+      "tool_errors": [],
+      "evidence_report": null,
+      "synthesis": null,
+      "docs_k": null,
+      "claim_check": true,
+      "latency_s": 0.001,
+      "llm_requests": [],
+      "structured_evidence": [],
+      "document_locations": [
+        {
+          "chunk_id": "readme_time",
+          "section": "Stage to time",
+          "page": 1,
+          "source_url": "https://doi.org/10.13140/RG.2.2.25027.05924"
+        },
+        {
+          "chunk_id": "nsk_vibration",
+          "section": "Vibration evaluation",
+          "page": "E5",
+          "pdf_page": 148,
+          "source_url": "https://www.nsk.com/content/dam/nsk/am/en_us/documents/bearings-americas/Bearing-Maintenance-Guide.pdf#page=148"
+        },
+        {
+          "chunk_id": "prov_stop",
+          "section": "End of test",
+          "page": 2,
+          "source_url": ""
+        }
+      ]
+    },
+    {
+      "id": "maint_82183",
+      "type": "maintenance",
+      "strategy": "rule",
+      "plan": [
+        {
+          "tool": "search_docs",
+          "args": {
+            "query": "When packing a bicycle hub, how much grease should I use? Is coating the surfaces enough?",
+            "k": 3
+          }
+        }
+      ],
+      "plan_result": {
+        "plan": [
+          {
+            "tool": "search_docs",
+            "args": {
+              "query": "When packing a bicycle hub, how much grease should I use? Is coating the surfaces enough?",
+              "k": 3
+            }
+          }
+        ],
+        "refuse": false,
+        "missing": [],
+        "source": "rule"
+      },
+      "plan_source": "rule",
+      "refuse_flag": false,
+      "missing": [],
+      "plan_error": null,
+      "behavior": "answer",
+      "answer": "Conclusion: According to dataset_readme §Stage to time p.1: Stage 1 covers hours 1–10. Stage 9 is at 90 h, stage 10 at 100 h, stage 21 at 240 h and stage 22 at 250 h. The release prints 2210 h for stage 18. The debris and vibration monitoring window ends at 210 h, so the v4 inspection table uses 210 h as inferred. Stage 30 is at 326 h, when vibration exceeded the instrument limit. According to nsk_guide §Inspection under operating conditions p.E4: Inspect the bearing while it runs: check lubricant properties and replenishment, operating temperature, vibration and noise. During maintenance, inspect the raceway and decide whether the bearing can be reused or should be replaced.\nData evidence: none.\nDocumentation: [readme_time] dataset_readme §Stage to time p.1: \"Stage 1 covers hours 1–10. Stage 9 is at 90 h, stage 10 at 100 h, stage 21 at 240 h and stage 22 at 250 h. The release prints 2210 h for stage 18. The debris and vibration monitoring window ends at 210 h, so the v4 inspection table uses 210 h as inferred. Stage 30 is at 326 h, when vibration exceeded the instrument limit.\" | [nsk_inspect] nsk_guide §Inspection under operating conditions p.E4: \"Inspect the bearing while it runs: check lubricant properties and replenishment, operating temperature, vibration and noise. During maintenance, inspect the raceway and decide whether the bearing can be reused or should be replaced.\" (PDF page 147; https://www.nsk.com/content/dam/nsk/am/en_us/documents/bearings-americas/Bearing-Maintenance-Guide.pdf#page=147) | [prov_stop] provenance_note §End of test p.2: \"The test was stopped at 326 h because the vibration amplitude exceeded the sensor range. This is an instrument limit, not a defined physical failure of the specimen. Any remaining-life statement must therefore use a user-defined threshold and cannot treat 326 h as the failure time.\"\nLimitations: none stated.",
+      "conclusion": "According to dataset_readme §Stage to time p.1: Stage 1 covers hours 1–10. Stage 9 is at 90 h, stage 10 at 100 h, stage 21 at 240 h and stage 22 at 250 h. The release prints 2210 h for stage 18. The debris and vibration monitoring window ends at 210 h, so the v4 inspection table uses 210 h as inferred. Stage 30 is at 326 h, when vibration exceeded the instrument limit. According to nsk_guide §Inspection under operating conditions p.E4: Inspect the bearing while it runs: check lubricant properties and replenishment, operating temperature, vibration and noise. During maintenance, inspect the raceway and decide whether the bearing can be reused or should be replaced.",
+      "citations": [
+        "readme_time",
+        "nsk_inspect",
+        "prov_stop"
+      ],
+      "primary_citations": [
+        "readme_time",
+        "nsk_inspect"
+      ],
+      "numbers": [],
+      "tool_errors": [],
+      "evidence_report": null,
+      "synthesis": null,
+      "docs_k": null,
+      "claim_check": true,
+      "latency_s": 0.001,
+      "llm_requests": [],
+      "structured_evidence": [],
+      "document_locations": [
+        {
+          "chunk_id": "readme_time",
+          "section": "Stage to time",
+          "page": 1,
+          "source_url": "https://doi.org/10.13140/RG.2.2.25027.05924"
+        },
+        {
+          "chunk_id": "nsk_inspect",
+          "section": "Inspection under operating conditions",
+          "page": "E4",
+          "pdf_page": 147,
+          "source_url": "https://www.nsk.com/content/dam/nsk/am/en_us/documents/bearings-americas/Bearing-Maintenance-Guide.pdf#page=147"
+        },
+        {
+          "chunk_id": "prov_stop",
+          "section": "End of test",
+          "page": 2,
+          "source_url": ""
+        }
+      ]
+    },
+    {
+      "id": "maint_89656",
+      "type": "maintenance",
+      "strategy": "rule",
+      "plan": [
+        {
+          "tool": "search_docs",
+          "args": {
+            "query": "A wheel bearing needed replacement again after about 14 months. What else should be checked for a recurring problem?",
+            "k": 3
+          }
+        }
+      ],
+      "plan_result": {
+        "plan": [
+          {
+            "tool": "search_docs",
+            "args": {
+              "query": "A wheel bearing needed replacement again after about 14 months. What else should be checked for a recurring problem?",
+              "k": 3
+            }
+          }
+        ],
+        "refuse": false,
+        "missing": [],
+        "source": "rule"
+      },
+      "plan_source": "rule",
+      "refuse_flag": false,
+      "missing": [],
+      "plan_error": null,
+      "behavior": "answer",
+      "answer": "Conclusion: According to nsk_guide §Inspection under operating conditions p.E4: Inspect the bearing while it runs: check lubricant properties and replenishment, operating temperature, vibration and noise. During maintenance, inspect the raceway and decide whether the bearing can be reused or should be replaced. According to nsk_guide §Vibration evaluation p.E5: Vibration can be measured and analysed with a spectrum analyser to locate the source and to detect defects. The guide states that measured data vary with operating conditions and pickup location, so evaluation standards must be determined for the application; it gives no universal replacement threshold.\nData evidence: none.\nDocumentation: [nsk_inspect] nsk_guide §Inspection under operating conditions p.E4: \"Inspect the bearing while it runs: check lubricant properties and replenishment, operating temperature, vibration and noise. During maintenance, inspect the raceway and decide whether the bearing can be reused or should be replaced.\" (PDF page 147; https://www.nsk.com/content/dam/nsk/am/en_us/documents/bearings-americas/Bearing-Maintenance-Guide.pdf#page=147) | [nsk_vibration] nsk_guide §Vibration evaluation p.E5: \"Vibration can be measured and analysed with a spectrum analyser to locate the source and to detect defects. The guide states that measured data vary with operating conditions and pickup location, so evaluation standards must be determined for the application; it gives no universal replacement threshold.\" (PDF page 148; https://www.nsk.com/content/dam/nsk/am/en_us/documents/bearings-americas/Bearing-Maintenance-Guide.pdf#page=148) | [prov_distribution] provenance_note §What can be compared p.2: \"Because stages are not axially aligned, only distribution-level statistics such as percentile depth are comparable across stages. A pointwise subtraction of two stages is not a valid wear-volume measurement.\"\nLimitations: none stated.",
+      "conclusion": "According to nsk_guide §Inspection under operating conditions p.E4: Inspect the bearing while it runs: check lubricant properties and replenishment, operating temperature, vibration and noise. During maintenance, inspect the raceway and decide whether the bearing can be reused or should be replaced. According to nsk_guide §Vibration evaluation p.E5: Vibration can be measured and analysed with a spectrum analyser to locate the source and to detect defects. The guide states that measured data vary with operating conditions and pickup location, so evaluation standards must be determined for the application; it gives no universal replacement threshold.",
+      "citations": [
+        "nsk_inspect",
+        "nsk_vibration",
+        "prov_distribution"
+      ],
+      "primary_citations": [
+        "nsk_inspect",
+        "nsk_vibration"
+      ],
+      "numbers": [],
+      "tool_errors": [],
+      "evidence_report": null,
+      "synthesis": null,
+      "docs_k": null,
+      "claim_check": true,
+      "latency_s": 0.001,
+      "llm_requests": [],
+      "structured_evidence": [],
+      "document_locations": [
+        {
+          "chunk_id": "nsk_inspect",
+          "section": "Inspection under operating conditions",
+          "page": "E4",
+          "pdf_page": 147,
+          "source_url": "https://www.nsk.com/content/dam/nsk/am/en_us/documents/bearings-americas/Bearing-Maintenance-Guide.pdf#page=147"
+        },
+        {
+          "chunk_id": "nsk_vibration",
+          "section": "Vibration evaluation",
+          "page": "E5",
+          "pdf_page": 148,
+          "source_url": "https://www.nsk.com/content/dam/nsk/am/en_us/documents/bearings-americas/Bearing-Maintenance-Guide.pdf#page=148"
+        },
+        {
+          "chunk_id": "prov_distribution",
+          "section": "What can be compared",
+          "page": 2,
+          "source_url": ""
+        }
+      ]
+    },
+    {
+      "id": "maint_91065",
+      "type": "maintenance",
+      "strategy": "rule",
+      "plan": [
+        {
+          "tool": "search_docs",
+          "args": {
+            "query": "My bicycle still has a front-end ping or creak after I greased the other components. Do I have to pull the headset bearings to regrease them?",
+            "k": 3
+          }
+        }
+      ],
+      "plan_result": {
+        "plan": [
+          {
+            "tool": "search_docs",
+            "args": {
+              "query": "My bicycle still has a front-end ping or creak after I greased the other components. Do I have to pull the headset bearings to regrease them?",
+              "k": 3
+            }
+          }
+        ],
+        "refuse": false,
+        "missing": [],
+        "source": "rule"
+      },
+      "plan_source": "rule",
+      "refuse_flag": false,
+      "missing": [],
+      "plan_error": null,
+      "behavior": "answer",
+      "answer": "Conclusion: According to companion_paper §Morphology and vibration p.1: After controlling for operating time, surface roughness Rq is positively associated with vibration RMS (partial r = 0.716) and negatively associated with spectral entropy (partial r = -0.639). Adding Rq to a time-based RMS model reduces temporally blocked cross-validation RMSE by 27.8%. According to nsk_guide §Inspection under operating conditions p.E4: Inspect the bearing while it runs: check lubricant properties and replenishment, operating temperature, vibration and noise. During maintenance, inspect the raceway and decide whether the bearing can be reused or should be replaced.\nData evidence: none.\nDocumentation: [paper_vibration] companion_paper §Morphology and vibration p.1: \"After controlling for operating time, surface roughness Rq is positively associated with vibration RMS (partial r = 0.716) and negatively associated with spectral entropy (partial r = -0.639). Adding Rq to a time-based RMS model reduces temporally blocked cross-validation RMSE by 27.8%.\" | [nsk_inspect] nsk_guide §Inspection under operating conditions p.E4: \"Inspect the bearing while it runs: check lubricant properties and replenishment, operating temperature, vibration and noise. During maintenance, inspect the raceway and decide whether the bearing can be reused or should be replaced.\" (PDF page 147; https://www.nsk.com/content/dam/nsk/am/en_us/documents/bearings-americas/Bearing-Maintenance-Guide.pdf#page=147) | [nsk_scope] nsk_guide §Applicability p.E5: \"The guide addresses general rolling bearings in industrial machines. It does not describe the ball-ring specimen, its load, speed or lubrication, and it cannot supply a specimen-specific limit.\" (PDF page 148; https://www.nsk.com/content/dam/nsk/am/en_us/documents/bearings-americas/Bearing-Maintenance-Guide.pdf#page=148)\nLimitations: none stated.",
+      "conclusion": "According to companion_paper §Morphology and vibration p.1: After controlling for operating time, surface roughness Rq is positively associated with vibration RMS (partial r = 0.716) and negatively associated with spectral entropy (partial r = -0.639). Adding Rq to a time-based RMS model reduces temporally blocked cross-validation RMSE by 27.8%. According to nsk_guide §Inspection under operating conditions p.E4: Inspect the bearing while it runs: check lubricant properties and replenishment, operating temperature, vibration and noise. During maintenance, inspect the raceway and decide whether the bearing can be reused or should be replaced.",
+      "citations": [
+        "paper_vibration",
+        "nsk_inspect",
+        "nsk_scope"
+      ],
+      "primary_citations": [
+        "paper_vibration",
+        "nsk_inspect"
+      ],
+      "numbers": [],
+      "tool_errors": [],
+      "evidence_report": null,
+      "synthesis": null,
+      "docs_k": null,
+      "claim_check": true,
+      "latency_s": 0.001,
+      "llm_requests": [],
+      "structured_evidence": [],
+      "document_locations": [
+        {
+          "chunk_id": "paper_vibration",
+          "section": "Morphology and vibration",
+          "page": 1,
+          "source_url": "https://doi.org/10.1016/j.wear.2026.207117"
+        },
+        {
+          "chunk_id": "nsk_inspect",
+          "section": "Inspection under operating conditions",
+          "page": "E4",
+          "pdf_page": 147,
+          "source_url": "https://www.nsk.com/content/dam/nsk/am/en_us/documents/bearings-americas/Bearing-Maintenance-Guide.pdf#page=147"
+        },
+        {
+          "chunk_id": "nsk_scope",
+          "section": "Applicability",
+          "page": "E5",
+          "pdf_page": 148,
+          "source_url": "https://www.nsk.com/content/dam/nsk/am/en_us/documents/bearings-americas/Bearing-Maintenance-Guide.pdf#page=148"
+        }
+      ]
+    },
+    {
+      "id": "maint_92087",
+      "type": "maintenance",
+      "strategy": "rule",
+      "plan": [
+        {
+          "tool": "search_docs",
+          "args": {
+            "query": "I want to degrease a bicycle freehub ratchet. How do I clean the areas next to its sealed bearings without affecting the bearings?",
+            "k": 3
+          }
+        }
+      ],
+      "plan_result": {
+        "plan": [
+          {
+            "tool": "search_docs",
+            "args": {
+              "query": "I want to degrease a bicycle freehub ratchet. How do I clean the areas next to its sealed bearings without affecting the bearings?",
+              "k": 3
+            }
+          }
+        ],
+        "refuse": false,
+        "missing": [],
+        "source": "rule"
+      },
+      "plan_source": "rule",
+      "refuse_flag": false,
+      "missing": [],
+      "plan_error": null,
+      "behavior": "answer",
+      "answer": "Conclusion: According to nsk_guide §Applicability p.E5: The guide addresses general rolling bearings in industrial machines. It does not describe the ball-ring specimen, its load, speed or lubrication, and it cannot supply a specimen-specific limit. According to nsk_guide §Damage diagnostic chart p.E36: The damage diagnostic chart maps damage type and location to possible causes in handling, mounting, lubrication, load, speed and sealing. It is a diagnostic aid, not a quantitative limit for a specific specimen.\nData evidence: none.\nDocumentation: [nsk_scope] nsk_guide §Applicability p.E5: \"The guide addresses general rolling bearings in industrial machines. It does not describe the ball-ring specimen, its load, speed or lubrication, and it cannot supply a specimen-specific limit.\" (PDF page 148; https://www.nsk.com/content/dam/nsk/am/en_us/documents/bearings-americas/Bearing-Maintenance-Guide.pdf#page=148) | [nsk_chart] nsk_guide §Damage diagnostic chart p.E36: \"The damage diagnostic chart maps damage type and location to possible causes in handling, mounting, lubrication, load, speed and sealing. It is a diagnostic aid, not a quantitative limit for a specific specimen.\" (PDF page 179; https://www.nsk.com/content/dam/nsk/am/en_us/documents/bearings-americas/Bearing-Maintenance-Guide.pdf#page=179) | [nsk_wear] nsk_guide §Wear: causes and countermeasures p.E25: \"Wear is surface deterioration from sliding contact. Listed causes include debris ingress, poor lubrication, progression from rust or electrical erosion, and irregular rolling-element motion. Countermeasures include better sealing, a clean housing, thorough oil filtration and checking the lubricant and lubrication method.\" (PDF page 168; https://www.nsk.com/content/dam/nsk/am/en_us/documents/bearings-americas/Bearing-Maintenance-Guide.pdf#page=168)\nLimitations: none stated.",
+      "conclusion": "According to nsk_guide §Applicability p.E5: The guide addresses general rolling bearings in industrial machines. It does not describe the ball-ring specimen, its load, speed or lubrication, and it cannot supply a specimen-specific limit. According to nsk_guide §Damage diagnostic chart p.E36: The damage diagnostic chart maps damage type and location to possible causes in handling, mounting, lubrication, load, speed and sealing. It is a diagnostic aid, not a quantitative limit for a specific specimen.",
+      "citations": [
+        "nsk_scope",
+        "nsk_chart",
+        "nsk_wear"
+      ],
+      "primary_citations": [
+        "nsk_scope",
+        "nsk_chart"
+      ],
+      "numbers": [],
+      "tool_errors": [],
+      "evidence_report": null,
+      "synthesis": null,
+      "docs_k": null,
+      "claim_check": true,
+      "latency_s": 0.001,
+      "llm_requests": [],
+      "structured_evidence": [],
+      "document_locations": [
+        {
+          "chunk_id": "nsk_scope",
+          "section": "Applicability",
+          "page": "E5",
+          "pdf_page": 148,
+          "source_url": "https://www.nsk.com/content/dam/nsk/am/en_us/documents/bearings-americas/Bearing-Maintenance-Guide.pdf#page=148"
+        },
+        {
+          "chunk_id": "nsk_chart",
+          "section": "Damage diagnostic chart",
+          "page": "E36",
+          "pdf_page": 179,
+          "source_url": "https://www.nsk.com/content/dam/nsk/am/en_us/documents/bearings-americas/Bearing-Maintenance-Guide.pdf#page=179"
+        },
+        {
+          "chunk_id": "nsk_wear",
+          "section": "Wear: causes and countermeasures",
+          "page": "E25",
+          "pdf_page": 168,
+          "source_url": "https://www.nsk.com/content/dam/nsk/am/en_us/documents/bearings-americas/Bearing-Maintenance-Guide.pdf#page=168"
+        }
+      ]
+    },
+    {
+      "id": "maint_93993",
+      "type": "maintenance",
+      "strategy": "rule",
+      "plan": [
+        {
+          "tool": "search_docs",
+          "args": {
+            "query": "My internally geared bike hub felt tight and ground when I turned it, and I found rusty water inside. Where could water be getting in?",
+            "k": 3
+          }
+        }
+      ],
+      "plan_result": {
+        "plan": [
+          {
+            "tool": "search_docs",
+            "args": {
+              "query": "My internally geared bike hub felt tight and ground when I turned it, and I found rusty water inside. Where could water be getting in?",
+              "k": 3
+            }
+          }
+        ],
+        "refuse": false,
+        "missing": [],
+        "source": "rule"
+      },
+      "plan_source": "rule",
+      "refuse_flag": false,
+      "missing": [],
+      "plan_error": null,
+      "behavior": "answer",
+      "answer": "Conclusion: According to nsk_guide §Inspection under operating conditions p.E4: Inspect the bearing while it runs: check lubricant properties and replenishment, operating temperature, vibration and noise. During maintenance, inspect the raceway and decide whether the bearing can be reused or should be replaced. According to nsk_guide §Vibration evaluation p.E5: Vibration can be measured and analysed with a spectrum analyser to locate the source and to detect defects. The guide states that measured data vary with operating conditions and pickup location, so evaluation standards must be determined for the application; it gives no universal replacement threshold.\nData evidence: none.\nDocumentation: [nsk_inspect] nsk_guide §Inspection under operating conditions p.E4: \"Inspect the bearing while it runs: check lubricant properties and replenishment, operating temperature, vibration and noise. During maintenance, inspect the raceway and decide whether the bearing can be reused or should be replaced.\" (PDF page 147; https://www.nsk.com/content/dam/nsk/am/en_us/documents/bearings-americas/Bearing-Maintenance-Guide.pdf#page=147) | [nsk_vibration] nsk_guide §Vibration evaluation p.E5: \"Vibration can be measured and analysed with a spectrum analyser to locate the source and to detect defects. The guide states that measured data vary with operating conditions and pickup location, so evaluation standards must be determined for the application; it gives no universal replacement threshold.\" (PDF page 148; https://www.nsk.com/content/dam/nsk/am/en_us/documents/bearings-americas/Bearing-Maintenance-Guide.pdf#page=148) | [nsk_scope] nsk_guide §Applicability p.E5: \"The guide addresses general rolling bearings in industrial machines. It does not describe the ball-ring specimen, its load, speed or lubrication, and it cannot supply a specimen-specific limit.\" (PDF page 148; https://www.nsk.com/content/dam/nsk/am/en_us/documents/bearings-americas/Bearing-Maintenance-Guide.pdf#page=148)\nLimitations: none stated.",
+      "conclusion": "According to nsk_guide §Inspection under operating conditions p.E4: Inspect the bearing while it runs: check lubricant properties and replenishment, operating temperature, vibration and noise. During maintenance, inspect the raceway and decide whether the bearing can be reused or should be replaced. According to nsk_guide §Vibration evaluation p.E5: Vibration can be measured and analysed with a spectrum analyser to locate the source and to detect defects. The guide states that measured data vary with operating conditions and pickup location, so evaluation standards must be determined for the application; it gives no universal replacement threshold.",
+      "citations": [
+        "nsk_inspect",
+        "nsk_vibration",
+        "nsk_scope"
+      ],
+      "primary_citations": [
+        "nsk_inspect",
+        "nsk_vibration"
+      ],
+      "numbers": [],
+      "tool_errors": [],
+      "evidence_report": null,
+      "synthesis": null,
+      "docs_k": null,
+      "claim_check": true,
+      "latency_s": 0.001,
+      "llm_requests": [],
+      "structured_evidence": [],
+      "document_locations": [
+        {
+          "chunk_id": "nsk_inspect",
+          "section": "Inspection under operating conditions",
+          "page": "E4",
+          "pdf_page": 147,
+          "source_url": "https://www.nsk.com/content/dam/nsk/am/en_us/documents/bearings-americas/Bearing-Maintenance-Guide.pdf#page=147"
+        },
+        {
+          "chunk_id": "nsk_vibration",
+          "section": "Vibration evaluation",
+          "page": "E5",
+          "pdf_page": 148,
+          "source_url": "https://www.nsk.com/content/dam/nsk/am/en_us/documents/bearings-americas/Bearing-Maintenance-Guide.pdf#page=148"
+        },
+        {
+          "chunk_id": "nsk_scope",
+          "section": "Applicability",
+          "page": "E5",
+          "pdf_page": 148,
+          "source_url": "https://www.nsk.com/content/dam/nsk/am/en_us/documents/bearings-americas/Bearing-Maintenance-Guide.pdf#page=148"
+        }
+      ]
+    },
+    {
+      "id": "maint_94131",
+      "type": "maintenance",
+      "strategy": "rule",
+      "plan": [
+        {
+          "tool": "search_docs",
+          "args": {
+            "query": "My van whines at road speed and the pitch changes in neutral. The gearbox bearings were replaced recently. How can I narrow down where the sound comes from?",
+            "k": 3
+          }
+        }
+      ],
+      "plan_result": {
+        "plan": [
+          {
+            "tool": "search_docs",
+            "args": {
+              "query": "My van whines at road speed and the pitch changes in neutral. The gearbox bearings were replaced recently. How can I narrow down where the sound comes from?",
+              "k": 3
+            }
+          }
+        ],
+        "refuse": false,
+        "missing": [],
+        "source": "rule"
+      },
+      "plan_source": "rule",
+      "refuse_flag": false,
+      "missing": [],
+      "plan_error": null,
+      "behavior": "answer",
+      "answer": "Conclusion: According to nsk_guide §Inspection under operating conditions p.E4: Inspect the bearing while it runs: check lubricant properties and replenishment, operating temperature, vibration and noise. During maintenance, inspect the raceway and decide whether the bearing can be reused or should be replaced. According to nsk_guide §Applicability p.E5: The guide addresses general rolling bearings in industrial machines. It does not describe the ball-ring specimen, its load, speed or lubrication, and it cannot supply a specimen-specific limit.\nData evidence: none.\nDocumentation: [nsk_inspect] nsk_guide §Inspection under operating conditions p.E4: \"Inspect the bearing while it runs: check lubricant properties and replenishment, operating temperature, vibration and noise. During maintenance, inspect the raceway and decide whether the bearing can be reused or should be replaced.\" (PDF page 147; https://www.nsk.com/content/dam/nsk/am/en_us/documents/bearings-americas/Bearing-Maintenance-Guide.pdf#page=147) | [nsk_scope] nsk_guide §Applicability p.E5: \"The guide addresses general rolling bearings in industrial machines. It does not describe the ball-ring specimen, its load, speed or lubrication, and it cannot supply a specimen-specific limit.\" (PDF page 148; https://www.nsk.com/content/dam/nsk/am/en_us/documents/bearings-americas/Bearing-Maintenance-Guide.pdf#page=148) | [prov_stitch] provenance_note §Stitching and alignment p.2: \"Whole-circumference topography was obtained by stitching circumferential camera fields with overlap. The stages were not aligned in the axial direction of the ring, and the provider advises against point-by-point comparison between stages.\"\nLimitations: none stated.",
+      "conclusion": "According to nsk_guide §Inspection under operating conditions p.E4: Inspect the bearing while it runs: check lubricant properties and replenishment, operating temperature, vibration and noise. During maintenance, inspect the raceway and decide whether the bearing can be reused or should be replaced. According to nsk_guide §Applicability p.E5: The guide addresses general rolling bearings in industrial machines. It does not describe the ball-ring specimen, its load, speed or lubrication, and it cannot supply a specimen-specific limit.",
+      "citations": [
+        "nsk_inspect",
+        "nsk_scope",
+        "prov_stitch"
+      ],
+      "primary_citations": [
+        "nsk_inspect",
+        "nsk_scope"
+      ],
+      "numbers": [],
+      "tool_errors": [],
+      "evidence_report": null,
+      "synthesis": null,
+      "docs_k": null,
+      "claim_check": true,
+      "latency_s": 0.001,
+      "llm_requests": [],
+      "structured_evidence": [],
+      "document_locations": [
+        {
+          "chunk_id": "nsk_inspect",
+          "section": "Inspection under operating conditions",
+          "page": "E4",
+          "pdf_page": 147,
+          "source_url": "https://www.nsk.com/content/dam/nsk/am/en_us/documents/bearings-americas/Bearing-Maintenance-Guide.pdf#page=147"
+        },
+        {
+          "chunk_id": "nsk_scope",
+          "section": "Applicability",
+          "page": "E5",
+          "pdf_page": 148,
+          "source_url": "https://www.nsk.com/content/dam/nsk/am/en_us/documents/bearings-americas/Bearing-Maintenance-Guide.pdf#page=148"
+        },
+        {
+          "chunk_id": "prov_stitch",
+          "section": "Stitching and alignment",
+          "page": 2,
+          "source_url": ""
+        }
+      ]
+    },
+    {
+      "id": "maint_94249",
+      "type": "maintenance",
+      "strategy": "rule",
+      "plan": [
+        {
+          "tool": "search_docs",
+          "args": {
+            "query": "The suspected wheel-bearing grinding is louder during the hottest part of the day. Could the outdoor temperature explain it?",
+            "k": 3
+          }
+        }
+      ],
+      "plan_result": {
+        "plan": [
+          {
+            "tool": "search_docs",
+            "args": {
+              "query": "The suspected wheel-bearing grinding is louder during the hottest part of the day. Could the outdoor temperature explain it?",
+              "k": 3
+            }
+          }
+        ],
+        "refuse": false,
+        "missing": [],
+        "source": "rule"
+      },
+      "plan_source": "rule",
+      "refuse_flag": false,
+      "missing": [],
+      "plan_error": null,
+      "behavior": "answer",
+      "answer": "Conclusion: According to nsk_guide §Inspection under operating conditions p.E4: Inspect the bearing while it runs: check lubricant properties and replenishment, operating temperature, vibration and noise. During maintenance, inspect the raceway and decide whether the bearing can be reused or should be replaced. According to nsk_guide §Applicability p.E5: The guide addresses general rolling bearings in industrial machines. It does not describe the ball-ring specimen, its load, speed or lubrication, and it cannot supply a specimen-specific limit.\nData evidence: none.\nDocumentation: [nsk_inspect] nsk_guide §Inspection under operating conditions p.E4: \"Inspect the bearing while it runs: check lubricant properties and replenishment, operating temperature, vibration and noise. During maintenance, inspect the raceway and decide whether the bearing can be reused or should be replaced.\" (PDF page 147; https://www.nsk.com/content/dam/nsk/am/en_us/documents/bearings-americas/Bearing-Maintenance-Guide.pdf#page=147) | [nsk_scope] nsk_guide §Applicability p.E5: \"The guide addresses general rolling bearings in industrial machines. It does not describe the ball-ring specimen, its load, speed or lubrication, and it cannot supply a specimen-specific limit.\" (PDF page 148; https://www.nsk.com/content/dam/nsk/am/en_us/documents/bearings-americas/Bearing-Maintenance-Guide.pdf#page=148) | [release_scope] release_note §Official release p.1: \"The Xi-an Jiaotong University group released the first multimodal full-life wear-degradation dataset for a rolling friction pair. It focuses on the ball-ring contact unit of a rolling bearing, tested on a self-built rolling friction bench, and covers debris, vibration and worn topography.\"\nLimitations: none stated.",
+      "conclusion": "According to nsk_guide §Inspection under operating conditions p.E4: Inspect the bearing while it runs: check lubricant properties and replenishment, operating temperature, vibration and noise. During maintenance, inspect the raceway and decide whether the bearing can be reused or should be replaced. According to nsk_guide §Applicability p.E5: The guide addresses general rolling bearings in industrial machines. It does not describe the ball-ring specimen, its load, speed or lubrication, and it cannot supply a specimen-specific limit.",
+      "citations": [
+        "nsk_inspect",
+        "nsk_scope",
+        "release_scope"
+      ],
+      "primary_citations": [
+        "nsk_inspect",
+        "nsk_scope"
+      ],
+      "numbers": [],
+      "tool_errors": [],
+      "evidence_report": null,
+      "synthesis": null,
+      "docs_k": null,
+      "claim_check": true,
+      "latency_s": 0.001,
+      "llm_requests": [],
+      "structured_evidence": [],
+      "document_locations": [
+        {
+          "chunk_id": "nsk_inspect",
+          "section": "Inspection under operating conditions",
+          "page": "E4",
+          "pdf_page": 147,
+          "source_url": "https://www.nsk.com/content/dam/nsk/am/en_us/documents/bearings-americas/Bearing-Maintenance-Guide.pdf#page=147"
+        },
+        {
+          "chunk_id": "nsk_scope",
+          "section": "Applicability",
+          "page": "E5",
+          "pdf_page": 148,
+          "source_url": "https://www.nsk.com/content/dam/nsk/am/en_us/documents/bearings-americas/Bearing-Maintenance-Guide.pdf#page=148"
+        },
+        {
+          "chunk_id": "release_scope",
+          "section": "Official release",
+          "page": 1,
+          "source_url": "https://gr.xjtu.edu.cn/wutonghai/zh_CN/article/461202/content/34741.htm"
+        }
+      ]
+    },
+    {
+      "id": "maint_96878",
+      "type": "maintenance",
+      "strategy": "rule",
+      "plan": [
+        {
+          "tool": "search_docs",
+          "args": {
+            "query": "My bicycle hub feels rough, and solvent did not remove the dark patches on the bearing cup. How can I tell whether it can be cleaned or repaired?",
+            "k": 3
+          }
+        }
+      ],
+      "plan_result": {
+        "plan": [
+          {
+            "tool": "search_docs",
+            "args": {
+              "query": "My bicycle hub feels rough, and solvent did not remove the dark patches on the bearing cup. How can I tell whether it can be cleaned or repaired?",
+              "k": 3
+            }
+          }
+        ],
+        "refuse": false,
+        "missing": [],
+        "source": "rule"
+      },
+      "plan_source": "rule",
+      "refuse_flag": false,
+      "missing": [],
+      "plan_error": null,
+      "behavior": "answer",
+      "answer": "Conclusion: According to nsk_guide §Inspection under operating conditions p.E4: Inspect the bearing while it runs: check lubricant properties and replenishment, operating temperature, vibration and noise. During maintenance, inspect the raceway and decide whether the bearing can be reused or should be replaced. According to nsk_guide §Vibration evaluation p.E5: Vibration can be measured and analysed with a spectrum analyser to locate the source and to detect defects. The guide states that measured data vary with operating conditions and pickup location, so evaluation standards must be determined for the application; it gives no universal replacement threshold.\nData evidence: none.\nDocumentation: [nsk_inspect] nsk_guide §Inspection under operating conditions p.E4: \"Inspect the bearing while it runs: check lubricant properties and replenishment, operating temperature, vibration and noise. During maintenance, inspect the raceway and decide whether the bearing can be reused or should be replaced.\" (PDF page 147; https://www.nsk.com/content/dam/nsk/am/en_us/documents/bearings-americas/Bearing-Maintenance-Guide.pdf#page=147) | [nsk_vibration] nsk_guide §Vibration evaluation p.E5: \"Vibration can be measured and analysed with a spectrum analyser to locate the source and to detect defects. The guide states that measured data vary with operating conditions and pickup location, so evaluation standards must be determined for the application; it gives no universal replacement threshold.\" (PDF page 148; https://www.nsk.com/content/dam/nsk/am/en_us/documents/bearings-americas/Bearing-Maintenance-Guide.pdf#page=148) | [prov_distribution] provenance_note §What can be compared p.2: \"Because stages are not axially aligned, only distribution-level statistics such as percentile depth are comparable across stages. A pointwise subtraction of two stages is not a valid wear-volume measurement.\"\nLimitations: none stated.",
+      "conclusion": "According to nsk_guide §Inspection under operating conditions p.E4: Inspect the bearing while it runs: check lubricant properties and replenishment, operating temperature, vibration and noise. During maintenance, inspect the raceway and decide whether the bearing can be reused or should be replaced. According to nsk_guide §Vibration evaluation p.E5: Vibration can be measured and analysed with a spectrum analyser to locate the source and to detect defects. The guide states that measured data vary with operating conditions and pickup location, so evaluation standards must be determined for the application; it gives no universal replacement threshold.",
+      "citations": [
+        "nsk_inspect",
+        "nsk_vibration",
+        "prov_distribution"
+      ],
+      "primary_citations": [
+        "nsk_inspect",
+        "nsk_vibration"
+      ],
+      "numbers": [],
+      "tool_errors": [],
+      "evidence_report": null,
+      "synthesis": null,
+      "docs_k": null,
+      "claim_check": true,
+      "latency_s": 0.001,
+      "llm_requests": [],
+      "structured_evidence": [],
+      "document_locations": [
+        {
+          "chunk_id": "nsk_inspect",
+          "section": "Inspection under operating conditions",
+          "page": "E4",
+          "pdf_page": 147,
+          "source_url": "https://www.nsk.com/content/dam/nsk/am/en_us/documents/bearings-americas/Bearing-Maintenance-Guide.pdf#page=147"
+        },
+        {
+          "chunk_id": "nsk_vibration",
+          "section": "Vibration evaluation",
+          "page": "E5",
+          "pdf_page": 148,
+          "source_url": "https://www.nsk.com/content/dam/nsk/am/en_us/documents/bearings-americas/Bearing-Maintenance-Guide.pdf#page=148"
+        },
+        {
+          "chunk_id": "prov_distribution",
+          "section": "What can be compared",
+          "page": 2,
+          "source_url": ""
+        }
+      ]
+    },
+    {
+      "id": "maint_96973",
+      "type": "maintenance",
+      "strategy": "rule",
+      "plan": [
+        {
+          "tool": "search_docs",
+          "args": {
+            "query": "New cartridge bearings spun freely out of the box but turn stiffly after pressing them into the hub. What could make them bind after installation?",
+            "k": 3
+          }
+        }
+      ],
+      "plan_result": {
+        "plan": [
+          {
+            "tool": "search_docs",
+            "args": {
+              "query": "New cartridge bearings spun freely out of the box but turn stiffly after pressing them into the hub. What could make them bind after installation?",
+              "k": 3
+            }
+          }
+        ],
+        "refuse": false,
+        "missing": [],
+        "source": "rule"
+      },
+      "plan_source": "rule",
+      "refuse_flag": false,
+      "missing": [],
+      "plan_error": null,
+      "behavior": "answer",
+      "answer": "Conclusion: According to companion_paper §Morphology and vibration p.1: After controlling for operating time, surface roughness Rq is positively associated with vibration RMS (partial r = 0.716) and negatively associated with spectral entropy (partial r = -0.639). Adding Rq to a time-based RMS model reduces temporally blocked cross-validation RMSE by 27.8%. According to provenance_note §What can be compared p.2: Because stages are not axially aligned, only distribution-level statistics such as percentile depth are comparable across stages. A pointwise subtraction of two stages is not a valid wear-volume measurement.\nData evidence: none.\nDocumentation: [paper_vibration] companion_paper §Morphology and vibration p.1: \"After controlling for operating time, surface roughness Rq is positively associated with vibration RMS (partial r = 0.716) and negatively associated with spectral entropy (partial r = -0.639). Adding Rq to a time-based RMS model reduces temporally blocked cross-validation RMSE by 27.8%.\" | [prov_distribution] provenance_note §What can be compared p.2: \"Because stages are not axially aligned, only distribution-level statistics such as percentile depth are comparable across stages. A pointwise subtraction of two stages is not a valid wear-volume measurement.\" | [nsk_inspect] nsk_guide §Inspection under operating conditions p.E4: \"Inspect the bearing while it runs: check lubricant properties and replenishment, operating temperature, vibration and noise. During maintenance, inspect the raceway and decide whether the bearing can be reused or should be replaced.\" (PDF page 147; https://www.nsk.com/content/dam/nsk/am/en_us/documents/bearings-americas/Bearing-Maintenance-Guide.pdf#page=147)\nLimitations: none stated.",
+      "conclusion": "According to companion_paper §Morphology and vibration p.1: After controlling for operating time, surface roughness Rq is positively associated with vibration RMS (partial r = 0.716) and negatively associated with spectral entropy (partial r = -0.639). Adding Rq to a time-based RMS model reduces temporally blocked cross-validation RMSE by 27.8%. According to provenance_note §What can be compared p.2: Because stages are not axially aligned, only distribution-level statistics such as percentile depth are comparable across stages. A pointwise subtraction of two stages is not a valid wear-volume measurement.",
+      "citations": [
+        "paper_vibration",
+        "prov_distribution",
+        "nsk_inspect"
+      ],
+      "primary_citations": [
+        "paper_vibration",
+        "prov_distribution"
+      ],
+      "numbers": [],
+      "tool_errors": [],
+      "evidence_report": null,
+      "synthesis": null,
+      "docs_k": null,
+      "claim_check": true,
+      "latency_s": 0.001,
+      "llm_requests": [],
+      "structured_evidence": [],
+      "document_locations": [
+        {
+          "chunk_id": "paper_vibration",
+          "section": "Morphology and vibration",
+          "page": 1,
+          "source_url": "https://doi.org/10.1016/j.wear.2026.207117"
+        },
+        {
+          "chunk_id": "prov_distribution",
+          "section": "What can be compared",
+          "page": 2,
+          "source_url": ""
+        },
+        {
+          "chunk_id": "nsk_inspect",
+          "section": "Inspection under operating conditions",
+          "page": "E4",
+          "pdf_page": 147,
+          "source_url": "https://www.nsk.com/content/dam/nsk/am/en_us/documents/bearings-americas/Bearing-Maintenance-Guide.pdf#page=147"
+        }
+      ]
+    },
+    {
+      "id": "maint_97019",
+      "type": "maintenance",
+      "strategy": "rule",
+      "plan": [
+        {
+          "tool": "search_docs",
+          "args": {
+            "query": "I am servicing a rear bicycle hub. After removing the cassette, I am stuck at the smooth pieces covering the ends of the axle. How can I get to the bearings?",
+            "k": 3
+          }
+        }
+      ],
+      "plan_result": {
+        "plan": [
+          {
+            "tool": "search_docs",
+            "args": {
+              "query": "I am servicing a rear bicycle hub. After removing the cassette, I am stuck at the smooth pieces covering the ends of the axle. How can I get to the bearings?",
+              "k": 3
+            }
+          }
+        ],
+        "refuse": false,
+        "missing": [],
+        "source": "rule"
+      },
+      "plan_source": "rule",
+      "refuse_flag": false,
+      "missing": [],
+      "plan_error": null,
+      "behavior": "answer",
+      "answer": "Conclusion: According to dataset_readme §Stage to time p.1: Stage 1 covers hours 1–10. Stage 9 is at 90 h, stage 10 at 100 h, stage 21 at 240 h and stage 22 at 250 h. The release prints 2210 h for stage 18. The debris and vibration monitoring window ends at 210 h, so the v4 inspection table uses 210 h as inferred. Stage 30 is at 326 h, when vibration exceeded the instrument limit. According to provenance_note §End of test p.2: The test was stopped at 326 h because the vibration amplitude exceeded the sensor range. This is an instrument limit, not a defined physical failure of the specimen. Any remaining-life statement must therefore use a user-defined threshold and cannot treat 326 h as the failure time.\nData evidence: none.\nDocumentation: [readme_time] dataset_readme §Stage to time p.1: \"Stage 1 covers hours 1–10. Stage 9 is at 90 h, stage 10 at 100 h, stage 21 at 240 h and stage 22 at 250 h. The release prints 2210 h for stage 18. The debris and vibration monitoring window ends at 210 h, so the v4 inspection table uses 210 h as inferred. Stage 30 is at 326 h, when vibration exceeded the instrument limit.\" | [prov_stop] provenance_note §End of test p.2: \"The test was stopped at 326 h because the vibration amplitude exceeded the sensor range. This is an instrument limit, not a defined physical failure of the specimen. Any remaining-life statement must therefore use a user-defined threshold and cannot treat 326 h as the failure time.\" | [prov_stage1] provenance_note §Missing stage 1 p.2: \"Stage 1 topography does not cover the full circumference of the ring; only a partial region was acquired, so it is not included in the 3D release. Analysis starts at stage 2.\"\nLimitations: none stated.",
+      "conclusion": "According to dataset_readme §Stage to time p.1: Stage 1 covers hours 1–10. Stage 9 is at 90 h, stage 10 at 100 h, stage 21 at 240 h and stage 22 at 250 h. The release prints 2210 h for stage 18. The debris and vibration monitoring window ends at 210 h, so the v4 inspection table uses 210 h as inferred. Stage 30 is at 326 h, when vibration exceeded the instrument limit. According to provenance_note §End of test p.2: The test was stopped at 326 h because the vibration amplitude exceeded the sensor range. This is an instrument limit, not a defined physical failure of the specimen. Any remaining-life statement must therefore use a user-defined threshold and cannot treat 326 h as the failure time.",
+      "citations": [
+        "readme_time",
+        "prov_stop",
+        "prov_stage1"
+      ],
+      "primary_citations": [
+        "readme_time",
+        "prov_stop"
+      ],
+      "numbers": [],
+      "tool_errors": [],
+      "evidence_report": null,
+      "synthesis": null,
+      "docs_k": null,
+      "claim_check": true,
+      "latency_s": 0.001,
+      "llm_requests": [],
+      "structured_evidence": [],
+      "document_locations": [
+        {
+          "chunk_id": "readme_time",
+          "section": "Stage to time",
+          "page": 1,
+          "source_url": "https://doi.org/10.13140/RG.2.2.25027.05924"
+        },
+        {
+          "chunk_id": "prov_stop",
+          "section": "End of test",
+          "page": 2,
+          "source_url": ""
+        },
+        {
+          "chunk_id": "prov_stage1",
+          "section": "Missing stage 1",
+          "page": 2,
+          "source_url": ""
+        }
+      ]
+    }
+  ],
+  "data_profile": "v4"
+}

@@ -1,0 +1,1780 @@
+{
+  "method_id": "xjtu-sampled-48col-v1",
+  "source_doi": "10.13140/RG.2.2.25027.05924",
+  "row_stride": 8,
+  "column_count": 48,
+  "input_unit": "um",
+  "depth_transform": "maximum(-height, 0)",
+  "quantile_method": "linear",
+  "rows": [
+    {
+      "stage": 2,
+      "source_file": "WornTopography/3D_02.npy",
+      "source_shape": [
+        142989,
+        2048
+      ],
+      "sample_count": 857952,
+      "windows": [
+        {
+          "fraction": 0.25,
+          "column_starts_zero_based": [
+            63,
+            319,
+            575,
+            831,
+            1087,
+            1343,
+            1599,
+            1855
+          ],
+          "sample_sha256": "975ea9ee4bb4b5e8d4951e84b19653307d1ec17520dbc8140dbcd08f8165383c",
+          "p99_um": 2.880415
+        },
+        {
+          "fraction": 0.5,
+          "column_starts_zero_based": [
+            127,
+            383,
+            639,
+            895,
+            1151,
+            1407,
+            1663,
+            1919
+          ],
+          "sample_sha256": "a457292d0969467909ab5fda7d2e5f5399e9fc6fd5009539dd0f6ff0ddc02efc",
+          "p99_um": 3.067892
+        },
+        {
+          "fraction": 0.75,
+          "column_starts_zero_based": [
+            190,
+            446,
+            702,
+            958,
+            1214,
+            1470,
+            1726,
+            1982
+          ],
+          "sample_sha256": "497b7ed786b1a9ecf1dd86b1262dbc4bded2d88b6940ae797b8eb54ffa5a7e27",
+          "p99_um": 3.870057
+        }
+      ],
+      "sample_p99_um": 3.349851,
+      "sample_p99_9_um": 6.182626,
+      "sample_max_um": 14.558112,
+      "sample_worn_frac": 0.11430243,
+      "window_p99_range_um": 0.989642
+    },
+    {
+      "stage": 3,
+      "source_file": "WornTopography/3D_03.npy",
+      "source_shape": [
+        143093,
+        2048
+      ],
+      "sample_count": 858576,
+      "windows": [
+        {
+          "fraction": 0.25,
+          "column_starts_zero_based": [
+            63,
+            319,
+            575,
+            831,
+            1087,
+            1343,
+            1599,
+            1855
+          ],
+          "sample_sha256": "1523c7eee797067b3c08ad758ec51752ee9ee307f148063d088ef4ba2f2ff1f1",
+          "p99_um": 3.243953
+        },
+        {
+          "fraction": 0.5,
+          "column_starts_zero_based": [
+            127,
+            383,
+            639,
+            895,
+            1151,
+            1407,
+            1663,
+            1919
+          ],
+          "sample_sha256": "607e939417c3b675d805cd776835b91c3c117f6e610be8ff52e61a2766778541",
+          "p99_um": 3.397165
+        },
+        {
+          "fraction": 0.75,
+          "column_starts_zero_based": [
+            190,
+            446,
+            702,
+            958,
+            1214,
+            1470,
+            1726,
+            1982
+          ],
+          "sample_sha256": "a40524688d2760c472f7ac6f20223f392c8d0d3e1f2063408a88cba0ee4c675f",
+          "p99_um": 3.393285
+        }
+      ],
+      "sample_p99_um": 3.348696,
+      "sample_p99_9_um": 6.187107,
+      "sample_max_um": 14.125309,
+      "sample_worn_frac": 0.12289768,
+      "window_p99_range_um": 0.153212
+    },
+    {
+      "stage": 4,
+      "source_file": "WornTopography/3D_04.npy",
+      "source_shape": [
+        143249,
+        2048
+      ],
+      "sample_count": 859536,
+      "windows": [
+        {
+          "fraction": 0.25,
+          "column_starts_zero_based": [
+            63,
+            319,
+            575,
+            831,
+            1087,
+            1343,
+            1599,
+            1855
+          ],
+          "sample_sha256": "c477eb492fccd462d5960be41c6e91727bc55b3f19679964837b8451dbc3ad77",
+          "p99_um": 4.177946
+        },
+        {
+          "fraction": 0.5,
+          "column_starts_zero_based": [
+            127,
+            383,
+            639,
+            895,
+            1151,
+            1407,
+            1663,
+            1919
+          ],
+          "sample_sha256": "e473bbfac3c4884dc2495bba4444fdbe36f17c307ac37050b550edc7230a66ab",
+          "p99_um": 4.213541
+        },
+        {
+          "fraction": 0.75,
+          "column_starts_zero_based": [
+            190,
+            446,
+            702,
+            958,
+            1214,
+            1470,
+            1726,
+            1982
+          ],
+          "sample_sha256": "b3049e341b32741d34b92e633c516b485286e9c648dabc83c9717e078e0bf297",
+          "p99_um": 4.335781
+        }
+      ],
+      "sample_p99_um": 4.236071,
+      "sample_p99_9_um": 7.884514,
+      "sample_max_um": 20.49122,
+      "sample_worn_frac": 0.1729468,
+      "window_p99_range_um": 0.157835
+    },
+    {
+      "stage": 5,
+      "source_file": "WornTopography/3D_05.npy",
+      "source_shape": [
+        143216,
+        2048
+      ],
+      "sample_count": 859296,
+      "windows": [
+        {
+          "fraction": 0.25,
+          "column_starts_zero_based": [
+            63,
+            319,
+            575,
+            831,
+            1087,
+            1343,
+            1599,
+            1855
+          ],
+          "sample_sha256": "100e7472f22eb8d2389995735f0a698e8e06a7a45bebb30c247e277911a17462",
+          "p99_um": 4.439666
+        },
+        {
+          "fraction": 0.5,
+          "column_starts_zero_based": [
+            127,
+            383,
+            639,
+            895,
+            1151,
+            1407,
+            1663,
+            1919
+          ],
+          "sample_sha256": "c2af34ab081083037f8a401cc43003b4ff5c026bb12c2efe81bcdab720a6998a",
+          "p99_um": 3.997423
+        },
+        {
+          "fraction": 0.75,
+          "column_starts_zero_based": [
+            190,
+            446,
+            702,
+            958,
+            1214,
+            1470,
+            1726,
+            1982
+          ],
+          "sample_sha256": "183901f6e75ae2cfa1199a712dc430f97a279b3eb53f3a6746084255ca66b5c5",
+          "p99_um": 4.582085
+        }
+      ],
+      "sample_p99_um": 4.351753,
+      "sample_p99_9_um": 7.47616,
+      "sample_max_um": 14.901362,
+      "sample_worn_frac": 0.19261,
+      "window_p99_range_um": 0.584662
+    },
+    {
+      "stage": 6,
+      "source_file": "WornTopography/3D_06.npy",
+      "source_shape": [
+        141763,
+        2048
+      ],
+      "sample_count": 850608,
+      "windows": [
+        {
+          "fraction": 0.25,
+          "column_starts_zero_based": [
+            63,
+            319,
+            575,
+            831,
+            1087,
+            1343,
+            1599,
+            1855
+          ],
+          "sample_sha256": "38748b858cbb1cb51172817cdf84de9e7e7aa27706760d5117e6f7df505abdb0",
+          "p99_um": 4.222342
+        },
+        {
+          "fraction": 0.5,
+          "column_starts_zero_based": [
+            127,
+            383,
+            639,
+            895,
+            1151,
+            1407,
+            1663,
+            1919
+          ],
+          "sample_sha256": "afc067cbd1f2c2d6558262bc91b0275acaeebaf19d630578e3741bd32f1c2b75",
+          "p99_um": 3.638594
+        },
+        {
+          "fraction": 0.75,
+          "column_starts_zero_based": [
+            190,
+            446,
+            702,
+            958,
+            1214,
+            1470,
+            1726,
+            1982
+          ],
+          "sample_sha256": "bfcbd792791c03e15ea1ee99bd0938dc169595e7e1dfa0949b7afdd948d8dd5e",
+          "p99_um": 4.619532
+        }
+      ],
+      "sample_p99_um": 4.181142,
+      "sample_p99_9_um": 7.842432,
+      "sample_max_um": 17.527435,
+      "sample_worn_frac": 0.18507115,
+      "window_p99_range_um": 0.980938
+    },
+    {
+      "stage": 7,
+      "source_file": "WornTopography/3D_07.npy",
+      "source_shape": [
+        143109,
+        2048
+      ],
+      "sample_count": 858672,
+      "windows": [
+        {
+          "fraction": 0.25,
+          "column_starts_zero_based": [
+            63,
+            319,
+            575,
+            831,
+            1087,
+            1343,
+            1599,
+            1855
+          ],
+          "sample_sha256": "d595e44898fde97a9011dd038038813be8d6d8eeb90f8350bef66e2f05a52606",
+          "p99_um": 4.129905
+        },
+        {
+          "fraction": 0.5,
+          "column_starts_zero_based": [
+            127,
+            383,
+            639,
+            895,
+            1151,
+            1407,
+            1663,
+            1919
+          ],
+          "sample_sha256": "3365bc092faeab0bf3750e2420d2972949e668671a25be21bb45de0b9cd6d39a",
+          "p99_um": 3.488565
+        },
+        {
+          "fraction": 0.75,
+          "column_starts_zero_based": [
+            190,
+            446,
+            702,
+            958,
+            1214,
+            1470,
+            1726,
+            1982
+          ],
+          "sample_sha256": "74bb242ae3231bed3a91c549fd18bcdfc267eb73dd75d326b7d46c8e52c2bf31",
+          "p99_um": 4.327765
+        }
+      ],
+      "sample_p99_um": 3.995221,
+      "sample_p99_9_um": 7.382314,
+      "sample_max_um": 16.596622,
+      "sample_worn_frac": 0.17465808,
+      "window_p99_range_um": 0.8392
+    },
+    {
+      "stage": 8,
+      "source_file": "WornTopography/3D_08.npy",
+      "source_shape": [
+        142979,
+        2048
+      ],
+      "sample_count": 857904,
+      "windows": [
+        {
+          "fraction": 0.25,
+          "column_starts_zero_based": [
+            63,
+            319,
+            575,
+            831,
+            1087,
+            1343,
+            1599,
+            1855
+          ],
+          "sample_sha256": "591fdb88f25e38e08db22a563efcf7b1b276bf215c8edbf652aaae0dc66e0c15",
+          "p99_um": 4.378234
+        },
+        {
+          "fraction": 0.5,
+          "column_starts_zero_based": [
+            127,
+            383,
+            639,
+            895,
+            1151,
+            1407,
+            1663,
+            1919
+          ],
+          "sample_sha256": "14efd1bf4f1e1ccb55d26005fee512bc8fb9ebff5a3bd78ec506562aa502b850",
+          "p99_um": 4.201817
+        },
+        {
+          "fraction": 0.75,
+          "column_starts_zero_based": [
+            190,
+            446,
+            702,
+            958,
+            1214,
+            1470,
+            1726,
+            1982
+          ],
+          "sample_sha256": "77d4ae8451a69827c8c57fde9e86f2e40fac3c2f4fec96fb7e4442309c79be37",
+          "p99_um": 4.788693
+        }
+      ],
+      "sample_p99_um": 4.468846,
+      "sample_p99_9_um": 8.055461,
+      "sample_max_um": 16.313581,
+      "sample_worn_frac": 0.19689033,
+      "window_p99_range_um": 0.586876
+    },
+    {
+      "stage": 9,
+      "source_file": "WornTopography/3D_09.npy",
+      "source_shape": [
+        143168,
+        2048
+      ],
+      "sample_count": 859008,
+      "windows": [
+        {
+          "fraction": 0.25,
+          "column_starts_zero_based": [
+            63,
+            319,
+            575,
+            831,
+            1087,
+            1343,
+            1599,
+            1855
+          ],
+          "sample_sha256": "6c1c7e984b294d8ebe47a917a4a90b7fdf9e55c88770741446261e056bf84449",
+          "p99_um": 5.167348
+        },
+        {
+          "fraction": 0.5,
+          "column_starts_zero_based": [
+            127,
+            383,
+            639,
+            895,
+            1151,
+            1407,
+            1663,
+            1919
+          ],
+          "sample_sha256": "b0e27d260436b94b1f349cb46bd626bbc016a78bd27ce1657e44885aa2094cbf",
+          "p99_um": 4.789913
+        },
+        {
+          "fraction": 0.75,
+          "column_starts_zero_based": [
+            190,
+            446,
+            702,
+            958,
+            1214,
+            1470,
+            1726,
+            1982
+          ],
+          "sample_sha256": "718248a7bddaa8fcd12063c7878e5df24bbd854f81de16db68958cf7b417c64f",
+          "p99_um": 4.002872
+        }
+      ],
+      "sample_p99_um": 4.725038,
+      "sample_p99_9_um": 8.213766,
+      "sample_max_um": 18.107674,
+      "sample_worn_frac": 0.20167216,
+      "window_p99_range_um": 1.164476
+    },
+    {
+      "stage": 10,
+      "source_file": "WornTopography/3D_10.npy",
+      "source_shape": [
+        143492,
+        2048
+      ],
+      "sample_count": 860976,
+      "windows": [
+        {
+          "fraction": 0.25,
+          "column_starts_zero_based": [
+            63,
+            319,
+            575,
+            831,
+            1087,
+            1343,
+            1599,
+            1855
+          ],
+          "sample_sha256": "0587471ad9003ec17f11b478fa6117fde4218e5b61c8da98d5bde9a044840542",
+          "p99_um": 4.80353
+        },
+        {
+          "fraction": 0.5,
+          "column_starts_zero_based": [
+            127,
+            383,
+            639,
+            895,
+            1151,
+            1407,
+            1663,
+            1919
+          ],
+          "sample_sha256": "0f52c321bf1af3d88ed0f58b3be52ae39e413792226df109cc87ff9e9045af9a",
+          "p99_um": 4.233521
+        },
+        {
+          "fraction": 0.75,
+          "column_starts_zero_based": [
+            190,
+            446,
+            702,
+            958,
+            1214,
+            1470,
+            1726,
+            1982
+          ],
+          "sample_sha256": "5b6691d63146e15eec0c0a75912409181a0da7babba7973a073c8b56996dec1f",
+          "p99_um": 3.044498
+        }
+      ],
+      "sample_p99_um": 4.15755,
+      "sample_p99_9_um": 7.61085,
+      "sample_max_um": 16.917099,
+      "sample_worn_frac": 0.18906799,
+      "window_p99_range_um": 1.759032
+    },
+    {
+      "stage": 11,
+      "source_file": "WornTopography/3D_11.npy",
+      "source_shape": [
+        142914,
+        2048
+      ],
+      "sample_count": 857520,
+      "windows": [
+        {
+          "fraction": 0.25,
+          "column_starts_zero_based": [
+            63,
+            319,
+            575,
+            831,
+            1087,
+            1343,
+            1599,
+            1855
+          ],
+          "sample_sha256": "2642c2ec420b98c89ddc09f8b7bd37df1ac0489301fe1ac6671b1a369f5eed64",
+          "p99_um": 4.271801
+        },
+        {
+          "fraction": 0.5,
+          "column_starts_zero_based": [
+            127,
+            383,
+            639,
+            895,
+            1151,
+            1407,
+            1663,
+            1919
+          ],
+          "sample_sha256": "e1fa61021d8b081d36259c2dc01f9d8e123d60e45142d45c80cfd9e887ad65d3",
+          "p99_um": 4.555614
+        },
+        {
+          "fraction": 0.75,
+          "column_starts_zero_based": [
+            190,
+            446,
+            702,
+            958,
+            1214,
+            1470,
+            1726,
+            1982
+          ],
+          "sample_sha256": "f6a5d85b28f2cf29e4e4243ae91d0d7258ac4db8e361a0bfec6ff2e55e27f5c6",
+          "p99_um": 5.969541
+        }
+      ],
+      "sample_p99_um": 5.026802,
+      "sample_p99_9_um": 9.117284,
+      "sample_max_um": 19.002201,
+      "sample_worn_frac": 0.20377134,
+      "window_p99_range_um": 1.69774
+    },
+    {
+      "stage": 12,
+      "source_file": "WornTopography/3D_12.npy",
+      "source_shape": [
+        141282,
+        2048
+      ],
+      "sample_count": 847728,
+      "windows": [
+        {
+          "fraction": 0.25,
+          "column_starts_zero_based": [
+            63,
+            319,
+            575,
+            831,
+            1087,
+            1343,
+            1599,
+            1855
+          ],
+          "sample_sha256": "a3a95fddc80284bdef2fe720273aabe3201114e9e61dc269638c9349f4c68911",
+          "p99_um": 6.111534
+        },
+        {
+          "fraction": 0.5,
+          "column_starts_zero_based": [
+            127,
+            383,
+            639,
+            895,
+            1151,
+            1407,
+            1663,
+            1919
+          ],
+          "sample_sha256": "27b6fa85e9d2cc449e0aea3563195140e987d352445c0776160a906b28797180",
+          "p99_um": 5.278104
+        },
+        {
+          "fraction": 0.75,
+          "column_starts_zero_based": [
+            190,
+            446,
+            702,
+            958,
+            1214,
+            1470,
+            1726,
+            1982
+          ],
+          "sample_sha256": "cf161db3f41e2c244dcb0818dc5290912a0069410dcf0c85260723cf045eac88",
+          "p99_um": 3.930495
+        }
+      ],
+      "sample_p99_um": 5.263626,
+      "sample_p99_9_um": 9.277214,
+      "sample_max_um": 18.568045,
+      "sample_worn_frac": 0.22014608,
+      "window_p99_range_um": 2.181039
+    },
+    {
+      "stage": 13,
+      "source_file": "WornTopography/3D_13.npy",
+      "source_shape": [
+        143238,
+        2048
+      ],
+      "sample_count": 859440,
+      "windows": [
+        {
+          "fraction": 0.25,
+          "column_starts_zero_based": [
+            63,
+            319,
+            575,
+            831,
+            1087,
+            1343,
+            1599,
+            1855
+          ],
+          "sample_sha256": "5d72189667ec983275f804a0fb0af0566b0ac3c51d5b43bea1a11bec93d2649a",
+          "p99_um": 4.798528
+        },
+        {
+          "fraction": 0.5,
+          "column_starts_zero_based": [
+            127,
+            383,
+            639,
+            895,
+            1151,
+            1407,
+            1663,
+            1919
+          ],
+          "sample_sha256": "b6f7a79525dbb0a4f3519c0d1c583b59ec5713abaf9fb2b82fd7f9134e7a416f",
+          "p99_um": 3.83254
+        },
+        {
+          "fraction": 0.75,
+          "column_starts_zero_based": [
+            190,
+            446,
+            702,
+            958,
+            1214,
+            1470,
+            1726,
+            1982
+          ],
+          "sample_sha256": "34e90a09a04118dd6bdf6d38188faa2a5c40e8678f515321a8772feea9f92a80",
+          "p99_um": 5.652901
+        }
+      ],
+      "sample_p99_um": 4.821913,
+      "sample_p99_9_um": 9.069622,
+      "sample_max_um": 22.764421,
+      "sample_worn_frac": 0.20076212,
+      "window_p99_range_um": 1.820361
+    },
+    {
+      "stage": 14,
+      "source_file": "WornTopography/3D_14.npy",
+      "source_shape": [
+        143099,
+        2048
+      ],
+      "sample_count": 858624,
+      "windows": [
+        {
+          "fraction": 0.25,
+          "column_starts_zero_based": [
+            63,
+            319,
+            575,
+            831,
+            1087,
+            1343,
+            1599,
+            1855
+          ],
+          "sample_sha256": "318d1a828b6e46d2bab92e0124d02b8d4aa6b3d401b4a2f1c1d97a34f21779d9",
+          "p99_um": 5.919867
+        },
+        {
+          "fraction": 0.5,
+          "column_starts_zero_based": [
+            127,
+            383,
+            639,
+            895,
+            1151,
+            1407,
+            1663,
+            1919
+          ],
+          "sample_sha256": "5c9980ce453b6a919114ded9c6ebb82b788225c51299dc97504c2c8addb290c0",
+          "p99_um": 5.099898
+        },
+        {
+          "fraction": 0.75,
+          "column_starts_zero_based": [
+            190,
+            446,
+            702,
+            958,
+            1214,
+            1470,
+            1726,
+            1982
+          ],
+          "sample_sha256": "4401b19b18968f6a90c9b4a7028fa8073ffa4b56e63a108ec10552c310a4bd0d",
+          "p99_um": 3.932253
+        }
+      ],
+      "sample_p99_um": 5.142845,
+      "sample_p99_9_um": 9.042735,
+      "sample_max_um": 18.342197,
+      "sample_worn_frac": 0.22139493,
+      "window_p99_range_um": 1.987614
+    },
+    {
+      "stage": 15,
+      "source_file": "WornTopography/3D_15.npy",
+      "source_shape": [
+        141521,
+        2048
+      ],
+      "sample_count": 849168,
+      "windows": [
+        {
+          "fraction": 0.25,
+          "column_starts_zero_based": [
+            63,
+            319,
+            575,
+            831,
+            1087,
+            1343,
+            1599,
+            1855
+          ],
+          "sample_sha256": "41f874d70dd14f181522f6ae3a9ce7b7612d235bcd1964251037baf3b15332a6",
+          "p99_um": 5.610542
+        },
+        {
+          "fraction": 0.5,
+          "column_starts_zero_based": [
+            127,
+            383,
+            639,
+            895,
+            1151,
+            1407,
+            1663,
+            1919
+          ],
+          "sample_sha256": "7fefd623b25eb3daa140971ad00571ddb24913325d3041f5af4f99af02676360",
+          "p99_um": 5.213115
+        },
+        {
+          "fraction": 0.75,
+          "column_starts_zero_based": [
+            190,
+            446,
+            702,
+            958,
+            1214,
+            1470,
+            1726,
+            1982
+          ],
+          "sample_sha256": "9c5c7f1d4f93bdbaf59ba0683d1cd604caf396aa0d845cc1a8fc070990456380",
+          "p99_um": 3.921537
+        }
+      ],
+      "sample_p99_um": 5.036645,
+      "sample_p99_9_um": 9.0914,
+      "sample_max_um": 18.439428,
+      "sample_worn_frac": 0.22173586,
+      "window_p99_range_um": 1.689005
+    },
+    {
+      "stage": 16,
+      "source_file": "WornTopography/3D_16.npy",
+      "source_shape": [
+        142912,
+        2048
+      ],
+      "sample_count": 857472,
+      "windows": [
+        {
+          "fraction": 0.25,
+          "column_starts_zero_based": [
+            63,
+            319,
+            575,
+            831,
+            1087,
+            1343,
+            1599,
+            1855
+          ],
+          "sample_sha256": "aadbded249254b60552692ebbc23ec4c1b3fe66bc7a694703de5de339d2841a5",
+          "p99_um": 5.414723
+        },
+        {
+          "fraction": 0.5,
+          "column_starts_zero_based": [
+            127,
+            383,
+            639,
+            895,
+            1151,
+            1407,
+            1663,
+            1919
+          ],
+          "sample_sha256": "8b3635693423b2bd917e3a167323a8198a4c74114747ba68c1bba89872d87152",
+          "p99_um": 4.831785
+        },
+        {
+          "fraction": 0.75,
+          "column_starts_zero_based": [
+            190,
+            446,
+            702,
+            958,
+            1214,
+            1470,
+            1726,
+            1982
+          ],
+          "sample_sha256": "33efff7aaa9f4273169e5d4290f68cae14b9018b8e907bb0190a1db3a65468cb",
+          "p99_um": 6.49624
+        }
+      ],
+      "sample_p99_um": 5.630419,
+      "sample_p99_9_um": 10.432408,
+      "sample_max_um": 22.232981,
+      "sample_worn_frac": 0.25239425,
+      "window_p99_range_um": 1.664455
+    },
+    {
+      "stage": 17,
+      "source_file": "WornTopography/3D_17.npy",
+      "source_shape": [
+        142916,
+        2048
+      ],
+      "sample_count": 857520,
+      "windows": [
+        {
+          "fraction": 0.25,
+          "column_starts_zero_based": [
+            63,
+            319,
+            575,
+            831,
+            1087,
+            1343,
+            1599,
+            1855
+          ],
+          "sample_sha256": "c3929d036c14f557c5d62b717b4a91ea7c860026a11e23920c2350d3f0ecc7f1",
+          "p99_um": 5.28181
+        },
+        {
+          "fraction": 0.5,
+          "column_starts_zero_based": [
+            127,
+            383,
+            639,
+            895,
+            1151,
+            1407,
+            1663,
+            1919
+          ],
+          "sample_sha256": "c33111ddf84fa6689d064e4428611d5e9cff1d5ffcea906a813983ae85a9e705",
+          "p99_um": 4.957612
+        },
+        {
+          "fraction": 0.75,
+          "column_starts_zero_based": [
+            190,
+            446,
+            702,
+            958,
+            1214,
+            1470,
+            1726,
+            1982
+          ],
+          "sample_sha256": "def4816bc9954985f4591c13a57c0e1597a2a221d8196d6e0aa2a368afad66f1",
+          "p99_um": 4.681949
+        }
+      ],
+      "sample_p99_um": 5.00602,
+      "sample_p99_9_um": 9.203427,
+      "sample_max_um": 20.641857,
+      "sample_worn_frac": 0.22211027,
+      "window_p99_range_um": 0.599861
+    },
+    {
+      "stage": 18,
+      "source_file": "WornTopography/3D_18.npy",
+      "source_shape": [
+        141764,
+        2048
+      ],
+      "sample_count": 850608,
+      "windows": [
+        {
+          "fraction": 0.25,
+          "column_starts_zero_based": [
+            63,
+            319,
+            575,
+            831,
+            1087,
+            1343,
+            1599,
+            1855
+          ],
+          "sample_sha256": "ddbf059e752019268eab1301f305bd8250e1de29d4ed135c2a43ae9177713705",
+          "p99_um": 5.151038
+        },
+        {
+          "fraction": 0.5,
+          "column_starts_zero_based": [
+            127,
+            383,
+            639,
+            895,
+            1151,
+            1407,
+            1663,
+            1919
+          ],
+          "sample_sha256": "6867153d73a53fd4a6cef312e9aea4417dd429b7ed7c523109fc8b1d501c201f",
+          "p99_um": 5.675361
+        },
+        {
+          "fraction": 0.75,
+          "column_starts_zero_based": [
+            190,
+            446,
+            702,
+            958,
+            1214,
+            1470,
+            1726,
+            1982
+          ],
+          "sample_sha256": "55ab00cb836d9cceaeb9cc31caef523a2edb3d8779e4a96e32917d538032d5e2",
+          "p99_um": 5.687049
+        }
+      ],
+      "sample_p99_um": 5.503444,
+      "sample_p99_9_um": 10.496057,
+      "sample_max_um": 21.844547,
+      "sample_worn_frac": 0.22599482,
+      "window_p99_range_um": 0.536011
+    },
+    {
+      "stage": 19,
+      "source_file": "WornTopography/3D_19.npy",
+      "source_shape": [
+        140290,
+        2048
+      ],
+      "sample_count": 841776,
+      "windows": [
+        {
+          "fraction": 0.25,
+          "column_starts_zero_based": [
+            63,
+            319,
+            575,
+            831,
+            1087,
+            1343,
+            1599,
+            1855
+          ],
+          "sample_sha256": "7b2030d2baf39287b67845a64aa706f8282f9e8441c5ef238ba25b6cad9a1ada",
+          "p99_um": 5.807633
+        },
+        {
+          "fraction": 0.5,
+          "column_starts_zero_based": [
+            127,
+            383,
+            639,
+            895,
+            1151,
+            1407,
+            1663,
+            1919
+          ],
+          "sample_sha256": "6b01c3f6d5f6349872614cce141a0a7e83e25de3f9af4d1b26c36e05b8ff6243",
+          "p99_um": 5.719945
+        },
+        {
+          "fraction": 0.75,
+          "column_starts_zero_based": [
+            190,
+            446,
+            702,
+            958,
+            1214,
+            1470,
+            1726,
+            1982
+          ],
+          "sample_sha256": "292e358ee65f32636e009eb441be87f6e8ee4e867af0eac9975ea0452d6ec723",
+          "p99_um": 5.034703
+        }
+      ],
+      "sample_p99_um": 5.558759,
+      "sample_p99_9_um": 9.935826,
+      "sample_max_um": 22.061287,
+      "sample_worn_frac": 0.24683883,
+      "window_p99_range_um": 0.77293
+    },
+    {
+      "stage": 20,
+      "source_file": "WornTopography/3D_20.npy",
+      "source_shape": [
+        141748,
+        2048
+      ],
+      "sample_count": 850512,
+      "windows": [
+        {
+          "fraction": 0.25,
+          "column_starts_zero_based": [
+            63,
+            319,
+            575,
+            831,
+            1087,
+            1343,
+            1599,
+            1855
+          ],
+          "sample_sha256": "88a8e2852c568216dafa176d15835ad1810738108b89b7e042c4cd97da40be46",
+          "p99_um": 6.316188
+        },
+        {
+          "fraction": 0.5,
+          "column_starts_zero_based": [
+            127,
+            383,
+            639,
+            895,
+            1151,
+            1407,
+            1663,
+            1919
+          ],
+          "sample_sha256": "18bfc3fc797152fb847a4a2a2290d1f63fb1b7b85861111535b43ff5b0b405c2",
+          "p99_um": 6.060055
+        },
+        {
+          "fraction": 0.75,
+          "column_starts_zero_based": [
+            190,
+            446,
+            702,
+            958,
+            1214,
+            1470,
+            1726,
+            1982
+          ],
+          "sample_sha256": "0ef81df58e3c060b652d110e413ffa82b7994b30b6d34c94dc96a6e1c69d5f80",
+          "p99_um": 6.108871
+        }
+      ],
+      "sample_p99_um": 6.164783,
+      "sample_p99_9_um": 11.105746,
+      "sample_max_um": 21.547066,
+      "sample_worn_frac": 0.26327906,
+      "window_p99_range_um": 0.256133
+    },
+    {
+      "stage": 21,
+      "source_file": "WornTopography/3D_21.npy",
+      "source_shape": [
+        142383,
+        2048
+      ],
+      "sample_count": 854304,
+      "windows": [
+        {
+          "fraction": 0.25,
+          "column_starts_zero_based": [
+            63,
+            319,
+            575,
+            831,
+            1087,
+            1343,
+            1599,
+            1855
+          ],
+          "sample_sha256": "6d176daa76f6453f8a08d5519081efc4a4bc405f4493ae1581f0f249aade3343",
+          "p99_um": 6.882736
+        },
+        {
+          "fraction": 0.5,
+          "column_starts_zero_based": [
+            127,
+            383,
+            639,
+            895,
+            1151,
+            1407,
+            1663,
+            1919
+          ],
+          "sample_sha256": "b7739c448a3806250072a2f76abc8157f3c457f5fce7009742120a4d7b9a0984",
+          "p99_um": 6.296511
+        },
+        {
+          "fraction": 0.75,
+          "column_starts_zero_based": [
+            190,
+            446,
+            702,
+            958,
+            1214,
+            1470,
+            1726,
+            1982
+          ],
+          "sample_sha256": "e95a6fa850a370af9d3282f5aef85d9a7cdbe7f949cd071ac207f3a8e2ed8463",
+          "p99_um": 6.45711
+        }
+      ],
+      "sample_p99_um": 6.569569,
+      "sample_p99_9_um": 11.893996,
+      "sample_max_um": 29.901508,
+      "sample_worn_frac": 0.27761546,
+      "window_p99_range_um": 0.586225
+    },
+    {
+      "stage": 22,
+      "source_file": "WornTopography/3D_22.npy",
+      "source_shape": [
+        142687,
+        2048
+      ],
+      "sample_count": 856128,
+      "windows": [
+        {
+          "fraction": 0.25,
+          "column_starts_zero_based": [
+            63,
+            319,
+            575,
+            831,
+            1087,
+            1343,
+            1599,
+            1855
+          ],
+          "sample_sha256": "4e0ede0b2167fabd017af4b61bc1f75236cc11ce7563d98d549928e970515dd4",
+          "p99_um": 7.338501
+        },
+        {
+          "fraction": 0.5,
+          "column_starts_zero_based": [
+            127,
+            383,
+            639,
+            895,
+            1151,
+            1407,
+            1663,
+            1919
+          ],
+          "sample_sha256": "6a1b2cbe994a41d0cee9289560d20f68eb24c2edc13a650cb0a61828e15d8bcd",
+          "p99_um": 7.875344
+        },
+        {
+          "fraction": 0.75,
+          "column_starts_zero_based": [
+            190,
+            446,
+            702,
+            958,
+            1214,
+            1470,
+            1726,
+            1982
+          ],
+          "sample_sha256": "17b104e5689f9114db2ce37f25133c88f47ad1d3456fa23e068a8279b674945c",
+          "p99_um": 7.859549
+        }
+      ],
+      "sample_p99_um": 7.674748,
+      "sample_p99_9_um": 15.598969,
+      "sample_max_um": 33.658653,
+      "sample_worn_frac": 0.2641591,
+      "window_p99_range_um": 0.536843
+    },
+    {
+      "stage": 23,
+      "source_file": "WornTopography/3D_23.npy",
+      "source_shape": [
+        141903,
+        2048
+      ],
+      "sample_count": 851424,
+      "windows": [
+        {
+          "fraction": 0.25,
+          "column_starts_zero_based": [
+            63,
+            319,
+            575,
+            831,
+            1087,
+            1343,
+            1599,
+            1855
+          ],
+          "sample_sha256": "1b1ff6dd45dc0bcf405ba97ee22ef461427f8fc816dc49032cbbb79d797fe59d",
+          "p99_um": 7.85011
+        },
+        {
+          "fraction": 0.5,
+          "column_starts_zero_based": [
+            127,
+            383,
+            639,
+            895,
+            1151,
+            1407,
+            1663,
+            1919
+          ],
+          "sample_sha256": "cbe0d27e3f453282d790479640a9f707c9f88bce59d02204fe6ed3b54fbe27b1",
+          "p99_um": 7.965414
+        },
+        {
+          "fraction": 0.75,
+          "column_starts_zero_based": [
+            190,
+            446,
+            702,
+            958,
+            1214,
+            1470,
+            1726,
+            1982
+          ],
+          "sample_sha256": "8703d89b70768470bfa29ea38976e1da1627a7e49a67e8d84568308a568c16fe",
+          "p99_um": 8.530873
+        }
+      ],
+      "sample_p99_um": 8.145747,
+      "sample_p99_9_um": 15.191495,
+      "sample_max_um": 28.70484,
+      "sample_worn_frac": 0.27538571,
+      "window_p99_range_um": 0.680763
+    },
+    {
+      "stage": 24,
+      "source_file": "WornTopography/3D_24.npy",
+      "source_shape": [
+        139089,
+        2048
+      ],
+      "sample_count": 834576,
+      "windows": [
+        {
+          "fraction": 0.25,
+          "column_starts_zero_based": [
+            63,
+            319,
+            575,
+            831,
+            1087,
+            1343,
+            1599,
+            1855
+          ],
+          "sample_sha256": "0a9119f89f2f288b8d59447eeaf9597576eb228726ebfbfe0b271356e3a7a054",
+          "p99_um": 10.907744
+        },
+        {
+          "fraction": 0.5,
+          "column_starts_zero_based": [
+            127,
+            383,
+            639,
+            895,
+            1151,
+            1407,
+            1663,
+            1919
+          ],
+          "sample_sha256": "071d8fc51dd2235d98e7f6d10da9b0230f3299b4c0a37d86331b1dada65b3862",
+          "p99_um": 11.32366
+        },
+        {
+          "fraction": 0.75,
+          "column_starts_zero_based": [
+            190,
+            446,
+            702,
+            958,
+            1214,
+            1470,
+            1726,
+            1982
+          ],
+          "sample_sha256": "7877e74095b59e1659d728ef5c376d3d2f2207fb713964d13ff31458e6b2a6a9",
+          "p99_um": 7.936656
+        }
+      ],
+      "sample_p99_um": 10.197467,
+      "sample_p99_9_um": 19.923109,
+      "sample_max_um": 38.487206,
+      "sample_worn_frac": 0.27476467,
+      "window_p99_range_um": 3.387004
+    },
+    {
+      "stage": 25,
+      "source_file": "WornTopography/3D_25.npy",
+      "source_shape": [
+        142813,
+        2048
+      ],
+      "sample_count": 856896,
+      "windows": [
+        {
+          "fraction": 0.25,
+          "column_starts_zero_based": [
+            63,
+            319,
+            575,
+            831,
+            1087,
+            1343,
+            1599,
+            1855
+          ],
+          "sample_sha256": "147902ae1ad3281c49b17d02477b2db3a0c56792566e24c88bc33340e22fdde4",
+          "p99_um": 10.257335
+        },
+        {
+          "fraction": 0.5,
+          "column_starts_zero_based": [
+            127,
+            383,
+            639,
+            895,
+            1151,
+            1407,
+            1663,
+            1919
+          ],
+          "sample_sha256": "b3ce2079f218a59061096cbfbb485f903f139f90b402f51fd785cbe877aff3d2",
+          "p99_um": 10.452579
+        },
+        {
+          "fraction": 0.75,
+          "column_starts_zero_based": [
+            190,
+            446,
+            702,
+            958,
+            1214,
+            1470,
+            1726,
+            1982
+          ],
+          "sample_sha256": "c3501f858768de76e145cc767cae15bd7b69f8c0916706626f1550b9f0d54e2f",
+          "p99_um": 8.693436
+        }
+      ],
+      "sample_p99_um": 9.856981,
+      "sample_p99_9_um": 18.516106,
+      "sample_max_um": 33.702145,
+      "sample_worn_frac": 0.29950076,
+      "window_p99_range_um": 1.759143
+    },
+    {
+      "stage": 26,
+      "source_file": "WornTopography/3D_26.npy",
+      "source_shape": [
+        142876,
+        2048
+      ],
+      "sample_count": 857280,
+      "windows": [
+        {
+          "fraction": 0.25,
+          "column_starts_zero_based": [
+            63,
+            319,
+            575,
+            831,
+            1087,
+            1343,
+            1599,
+            1855
+          ],
+          "sample_sha256": "e665cd1398f3d5f87a011ad37c83c57d8e95b0f15a11426425944fff942b3a3a",
+          "p99_um": 9.394091
+        },
+        {
+          "fraction": 0.5,
+          "column_starts_zero_based": [
+            127,
+            383,
+            639,
+            895,
+            1151,
+            1407,
+            1663,
+            1919
+          ],
+          "sample_sha256": "476b593b09349248a4488c40069b235fa1f1773da2d22bc7180679d34d5b36ec",
+          "p99_um": 8.808853
+        },
+        {
+          "fraction": 0.75,
+          "column_starts_zero_based": [
+            190,
+            446,
+            702,
+            958,
+            1214,
+            1470,
+            1726,
+            1982
+          ],
+          "sample_sha256": "d00acf7ad88f90286862aeeb79e8d0c9e41d8e58629da56b399baa972c919066",
+          "p99_um": 7.307533
+        }
+      ],
+      "sample_p99_um": 8.553695,
+      "sample_p99_9_um": 15.26111,
+      "sample_max_um": 27.12899,
+      "sample_worn_frac": 0.28267544,
+      "window_p99_range_um": 2.086558
+    },
+    {
+      "stage": 27,
+      "source_file": "WornTopography/3D_27.npy",
+      "source_shape": [
+        142954,
+        2048
+      ],
+      "sample_count": 857760,
+      "windows": [
+        {
+          "fraction": 0.25,
+          "column_starts_zero_based": [
+            63,
+            319,
+            575,
+            831,
+            1087,
+            1343,
+            1599,
+            1855
+          ],
+          "sample_sha256": "b9e369f12033114a8aa0c74014bd0d8c2f05ae45de83144c3df4ba79f8a61986",
+          "p99_um": 9.70968
+        },
+        {
+          "fraction": 0.5,
+          "column_starts_zero_based": [
+            127,
+            383,
+            639,
+            895,
+            1151,
+            1407,
+            1663,
+            1919
+          ],
+          "sample_sha256": "294f63cd63d547900b24bbd5ec38193081538137fd14f9d5cf6f330cdb002827",
+          "p99_um": 11.343634
+        },
+        {
+          "fraction": 0.75,
+          "column_starts_zero_based": [
+            190,
+            446,
+            702,
+            958,
+            1214,
+            1470,
+            1726,
+            1982
+          ],
+          "sample_sha256": "2e109d4f403d7cd4061d0dc0ac160b4d84c717d890287dd577e7c1cffb0d6d24",
+          "p99_um": 11.381396
+        }
+      ],
+      "sample_p99_um": 10.829097,
+      "sample_p99_9_um": 19.091137,
+      "sample_max_um": 40.401585,
+      "sample_worn_frac": 0.32132065,
+      "window_p99_range_um": 1.671716
+    },
+    {
+      "stage": 28,
+      "source_file": "WornTopography/3D_28.npy",
+      "source_shape": [
+        142935,
+        2048
+      ],
+      "sample_count": 857616,
+      "windows": [
+        {
+          "fraction": 0.25,
+          "column_starts_zero_based": [
+            63,
+            319,
+            575,
+            831,
+            1087,
+            1343,
+            1599,
+            1855
+          ],
+          "sample_sha256": "71bda1a1f47d11b16bf155a02cbfeb6c3416997a310721c98bcdb8d2d184ed34",
+          "p99_um": 13.397651
+        },
+        {
+          "fraction": 0.5,
+          "column_starts_zero_based": [
+            127,
+            383,
+            639,
+            895,
+            1151,
+            1407,
+            1663,
+            1919
+          ],
+          "sample_sha256": "01302b053049af897377ac403b04a55b2aa37001d1c77617ecc2a31081bbc1f3",
+          "p99_um": 12.897864
+        },
+        {
+          "fraction": 0.75,
+          "column_starts_zero_based": [
+            190,
+            446,
+            702,
+            958,
+            1214,
+            1470,
+            1726,
+            1982
+          ],
+          "sample_sha256": "264bd2435a5ab4449af87c6fe3ed44291dea0d2ba9d93b95c71781778d110a47",
+          "p99_um": 11.397827
+        }
+      ],
+      "sample_p99_um": 12.587185,
+      "sample_p99_9_um": 22.759816,
+      "sample_max_um": 40.255951,
+      "sample_worn_frac": 0.30872908,
+      "window_p99_range_um": 1.999824
+    },
+    {
+      "stage": 29,
+      "source_file": "WornTopography/3D_29.npy",
+      "source_shape": [
+        142840,
+        2048
+      ],
+      "sample_count": 857040,
+      "windows": [
+        {
+          "fraction": 0.25,
+          "column_starts_zero_based": [
+            63,
+            319,
+            575,
+            831,
+            1087,
+            1343,
+            1599,
+            1855
+          ],
+          "sample_sha256": "c8f777b722203086e378bb60279c43d4ce43a6ee28352db6cc130faec455eff9",
+          "p99_um": 15.564944
+        },
+        {
+          "fraction": 0.5,
+          "column_starts_zero_based": [
+            127,
+            383,
+            639,
+            895,
+            1151,
+            1407,
+            1663,
+            1919
+          ],
+          "sample_sha256": "97499ff271f61eafa364ce871ee2ec40dc50d88a469fe152e5b569b152123240",
+          "p99_um": 14.657599
+        },
+        {
+          "fraction": 0.75,
+          "column_starts_zero_based": [
+            190,
+            446,
+            702,
+            958,
+            1214,
+            1470,
+            1726,
+            1982
+          ],
+          "sample_sha256": "a78b368ce9a4a356156b8139a752882e5b8625870a98d704d247a605b2c77c9a",
+          "p99_um": 18.175854
+        }
+      ],
+      "sample_p99_um": 16.262046,
+      "sample_p99_9_um": 25.905034,
+      "sample_max_um": 40.438953,
+      "sample_worn_frac": 0.39133529,
+      "window_p99_range_um": 3.518255
+    },
+    {
+      "stage": 30,
+      "source_file": "WornTopography/3D_30.npy",
+      "source_shape": [
+        142842,
+        2048
+      ],
+      "sample_count": 857088,
+      "windows": [
+        {
+          "fraction": 0.25,
+          "column_starts_zero_based": [
+            63,
+            319,
+            575,
+            831,
+            1087,
+            1343,
+            1599,
+            1855
+          ],
+          "sample_sha256": "51aad4d8800b62b256b605b1042710f19239c7395845347a083a1bf853bee6f1",
+          "p99_um": 15.140785
+        },
+        {
+          "fraction": 0.5,
+          "column_starts_zero_based": [
+            127,
+            383,
+            639,
+            895,
+            1151,
+            1407,
+            1663,
+            1919
+          ],
+          "sample_sha256": "9b49774d0b1c5c3f38366ab33bea1a8b614ea22fc357ec1f6343c6686952bc9f",
+          "p99_um": 17.843769
+        },
+        {
+          "fraction": 0.75,
+          "column_starts_zero_based": [
+            190,
+            446,
+            702,
+            958,
+            1214,
+            1470,
+            1726,
+            1982
+          ],
+          "sample_sha256": "a21bb9753a7f38241d7beb1c442e23107da6c3408fbe7590d7cf2a0275d2739f",
+          "p99_um": 19.171682
+        }
+      ],
+      "sample_p99_um": 17.606707,
+      "sample_p99_9_um": 27.249282,
+      "sample_max_um": 41.194336,
+      "sample_worn_frac": 0.40310213,
+      "window_p99_range_um": 4.030897
+    }
+  ]
+}

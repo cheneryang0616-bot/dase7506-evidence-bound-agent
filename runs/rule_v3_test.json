@@ -44,6 +44,8 @@
       "tool_errors": [],
       "evidence_report": null,
       "synthesis": null,
+      "docs_k": null,
+      "claim_check": true,
       "latency_s": 0.0
     },
     {
@@ -88,6 +90,8 @@
       "tool_errors": [],
       "evidence_report": null,
       "synthesis": null,
+      "docs_k": null,
+      "claim_check": true,
       "latency_s": 0.0
     },
     {
@@ -132,6 +136,8 @@
       "tool_errors": [],
       "evidence_report": null,
       "synthesis": null,
+      "docs_k": null,
+      "claim_check": true,
       "latency_s": 0.0
     },
     {
@@ -176,6 +182,8 @@
       "tool_errors": [],
       "evidence_report": null,
       "synthesis": null,
+      "docs_k": null,
+      "claim_check": true,
       "latency_s": 0.0
     },
     {
@@ -220,6 +228,8 @@
       "tool_errors": [],
       "evidence_report": null,
       "synthesis": null,
+      "docs_k": null,
+      "claim_check": true,
       "latency_s": 0.0
     },
     {
@@ -264,6 +274,8 @@
       "tool_errors": [],
       "evidence_report": null,
       "synthesis": null,
+      "docs_k": null,
+      "claim_check": true,
       "latency_s": 0.0
     },
     {
@@ -308,6 +320,8 @@
       "tool_errors": [],
       "evidence_report": null,
       "synthesis": null,
+      "docs_k": null,
+      "claim_check": true,
       "latency_s": 0.0
     },
     {
@@ -352,6 +366,8 @@
       "tool_errors": [],
       "evidence_report": null,
       "synthesis": null,
+      "docs_k": null,
+      "claim_check": true,
       "latency_s": 0.0
     },
     {
@@ -396,6 +412,8 @@
       "tool_errors": [],
       "evidence_report": null,
       "synthesis": null,
+      "docs_k": null,
+      "claim_check": true,
       "latency_s": 0.0
     },
     {
@@ -440,6 +458,8 @@
       "tool_errors": [],
       "evidence_report": null,
       "synthesis": null,
+      "docs_k": null,
+      "claim_check": true,
       "latency_s": 0.0
     },
     {
@@ -484,6 +504,8 @@
       "tool_errors": [],
       "evidence_report": null,
       "synthesis": null,
+      "docs_k": null,
+      "claim_check": true,
       "latency_s": 0.0
     },
     {
@@ -528,6 +550,8 @@
       "tool_errors": [],
       "evidence_report": null,
       "synthesis": null,
+      "docs_k": null,
+      "claim_check": true,
       "latency_s": 0.0
     },
     {
@@ -572,6 +596,8 @@
       "tool_errors": [],
       "evidence_report": null,
       "synthesis": null,
+      "docs_k": null,
+      "claim_check": true,
       "latency_s": 0.0
     },
     {
@@ -632,6 +658,8 @@
       "tool_errors": [],
       "evidence_report": null,
       "synthesis": null,
+      "docs_k": null,
+      "claim_check": true,
       "latency_s": 0.0
     },
     {
@@ -681,6 +709,8 @@
       "tool_errors": [],
       "evidence_report": null,
       "synthesis": null,
+      "docs_k": null,
+      "claim_check": true,
       "latency_s": 0.001
     },
     {
@@ -730,6 +760,8 @@
       "tool_errors": [],
       "evidence_report": null,
       "synthesis": null,
+      "docs_k": null,
+      "claim_check": true,
       "latency_s": 0.001
     },
     {
@@ -779,6 +811,8 @@
       "tool_errors": [],
       "evidence_report": null,
       "synthesis": null,
+      "docs_k": null,
+      "claim_check": true,
       "latency_s": 0.001
     },
     {
@@ -828,6 +862,8 @@
       "tool_errors": [],
       "evidence_report": null,
       "synthesis": null,
+      "docs_k": null,
+      "claim_check": true,
       "latency_s": 0.001
     },
     {
@@ -877,6 +913,8 @@
       "tool_errors": [],
       "evidence_report": null,
       "synthesis": null,
+      "docs_k": null,
+      "claim_check": true,
       "latency_s": 0.001
     },
     {
@@ -926,6 +964,8 @@
       "tool_errors": [],
       "evidence_report": null,
       "synthesis": null,
+      "docs_k": null,
+      "claim_check": true,
       "latency_s": 0.001
     },
     {
@@ -975,6 +1015,8 @@
       "tool_errors": [],
       "evidence_report": null,
       "synthesis": null,
+      "docs_k": null,
+      "claim_check": true,
       "latency_s": 0.001
     },
     {
@@ -1024,6 +1066,8 @@
       "tool_errors": [],
       "evidence_report": null,
       "synthesis": null,
+      "docs_k": null,
+      "claim_check": true,
       "latency_s": 0.001
     },
     {
@@ -1073,6 +1117,8 @@
       "tool_errors": [],
       "evidence_report": null,
       "synthesis": null,
+      "docs_k": null,
+      "claim_check": true,
       "latency_s": 0.001
     },
     {
@@ -1122,6 +1168,8 @@
       "tool_errors": [],
       "evidence_report": null,
       "synthesis": null,
+      "docs_k": null,
+      "claim_check": true,
       "latency_s": 0.001
     },
     {
@@ -1171,6 +1219,8 @@
       "tool_errors": [],
       "evidence_report": null,
       "synthesis": null,
+      "docs_k": null,
+      "claim_check": true,
       "latency_s": 0.001
     },
     {
@@ -1220,6 +1270,8 @@
       "tool_errors": [],
       "evidence_report": null,
       "synthesis": null,
+      "docs_k": null,
+      "claim_check": true,
       "latency_s": 0.001
     },
     {
@@ -1269,6 +1321,8 @@
       "tool_errors": [],
       "evidence_report": null,
       "synthesis": null,
+      "docs_k": null,
+      "claim_check": true,
       "latency_s": 0.001
     },
     {
@@ -1318,6 +1372,8 @@
       "tool_errors": [],
       "evidence_report": null,
       "synthesis": null,
+      "docs_k": null,
+      "claim_check": true,
       "latency_s": 0.001
     },
     {
@@ -1367,6 +1423,8 @@
       "tool_errors": [],
       "evidence_report": null,
       "synthesis": null,
+      "docs_k": null,
+      "claim_check": true,
       "latency_s": 0.001
     },
     {
@@ -1416,7 +1474,9 @@
       "tool_errors": [],
       "evidence_report": null,
       "synthesis": null,
-      "latency_s": 0.001
+      "docs_k": null,
+      "claim_check": true,
+      "latency_s": 0.002
     },
     {
       "id": "v3_c20",
@@ -1465,6 +1525,8 @@
       "tool_errors": [],
       "evidence_report": null,
       "synthesis": null,
+      "docs_k": null,
+      "claim_check": true,
       "latency_s": 0.001
     },
     {
@@ -1514,6 +1576,8 @@
       "tool_errors": [],
       "evidence_report": null,
       "synthesis": null,
+      "docs_k": null,
+      "claim_check": true,
       "latency_s": 0.001
     },
     {
@@ -1563,6 +1627,8 @@
       "tool_errors": [],
       "evidence_report": null,
       "synthesis": null,
+      "docs_k": null,
+      "claim_check": true,
       "latency_s": 0.001
     },
     {
@@ -1612,6 +1678,8 @@
       "tool_errors": [],
       "evidence_report": null,
       "synthesis": null,
+      "docs_k": null,
+      "claim_check": true,
       "latency_s": 0.001
     },
     {
@@ -1661,6 +1729,8 @@
       "tool_errors": [],
       "evidence_report": null,
       "synthesis": null,
+      "docs_k": null,
+      "claim_check": true,
       "latency_s": 0.001
     },
     {
@@ -1726,6 +1796,8 @@
       "tool_errors": [],
       "evidence_report": null,
       "synthesis": null,
+      "docs_k": null,
+      "claim_check": true,
       "latency_s": 0.001
     },
     {
@@ -1791,6 +1863,8 @@
       "tool_errors": [],
       "evidence_report": null,
       "synthesis": null,
+      "docs_k": null,
+      "claim_check": true,
       "latency_s": 0.001
     },
     {
@@ -1856,6 +1930,8 @@
       "tool_errors": [],
       "evidence_report": null,
       "synthesis": null,
+      "docs_k": null,
+      "claim_check": true,
       "latency_s": 0.001
     },
     {
@@ -1921,6 +1997,8 @@
       "tool_errors": [],
       "evidence_report": null,
       "synthesis": null,
+      "docs_k": null,
+      "claim_check": true,
       "latency_s": 0.001
     },
     {
@@ -1970,6 +2048,8 @@
       "tool_errors": [],
       "evidence_report": null,
       "synthesis": null,
+      "docs_k": null,
+      "claim_check": true,
       "latency_s": 0.001
     },
     {
@@ -2019,7 +2099,9 @@
       "tool_errors": [],
       "evidence_report": null,
       "synthesis": null,
-      "latency_s": 0.002
+      "docs_k": null,
+      "claim_check": true,
+      "latency_s": 0.001
     },
     {
       "id": "v3_m14",
@@ -2068,6 +2150,8 @@
       "tool_errors": [],
       "evidence_report": null,
       "synthesis": null,
+      "docs_k": null,
+      "claim_check": true,
       "latency_s": 0.001
     },
     {
@@ -2121,6 +2205,8 @@
       "tool_errors": [],
       "evidence_report": null,
       "synthesis": null,
+      "docs_k": null,
+      "claim_check": true,
       "latency_s": 0.001
     },
     {
@@ -2170,6 +2256,8 @@
       "tool_errors": [],
       "evidence_report": null,
       "synthesis": null,
+      "docs_k": null,
+      "claim_check": true,
       "latency_s": 0.001
     },
     {
@@ -2219,6 +2307,8 @@
       "tool_errors": [],
       "evidence_report": null,
       "synthesis": null,
+      "docs_k": null,
+      "claim_check": true,
       "latency_s": 0.001
     },
     {
@@ -2268,6 +2358,8 @@
       "tool_errors": [],
       "evidence_report": null,
       "synthesis": null,
+      "docs_k": null,
+      "claim_check": true,
       "latency_s": 0.001
     },
     {
@@ -2317,6 +2409,8 @@
       "tool_errors": [],
       "evidence_report": null,
       "synthesis": null,
+      "docs_k": null,
+      "claim_check": true,
       "latency_s": 0.001
     },
     {
@@ -2366,6 +2460,8 @@
       "tool_errors": [],
       "evidence_report": null,
       "synthesis": null,
+      "docs_k": null,
+      "claim_check": true,
       "latency_s": 0.001
     },
     {
@@ -2415,6 +2511,8 @@
       "tool_errors": [],
       "evidence_report": null,
       "synthesis": null,
+      "docs_k": null,
+      "claim_check": true,
       "latency_s": 0.001
     },
     {
@@ -2464,6 +2562,8 @@
       "tool_errors": [],
       "evidence_report": null,
       "synthesis": null,
+      "docs_k": null,
+      "claim_check": true,
       "latency_s": 0.001
     },
     {
@@ -2513,6 +2613,8 @@
       "tool_errors": [],
       "evidence_report": null,
       "synthesis": null,
+      "docs_k": null,
+      "claim_check": true,
       "latency_s": 0.001
     },
     {
@@ -2562,6 +2664,8 @@
       "tool_errors": [],
       "evidence_report": null,
       "synthesis": null,
+      "docs_k": null,
+      "claim_check": true,
       "latency_s": 0.001
     },
     {
@@ -2615,6 +2719,8 @@
       "tool_errors": [],
       "evidence_report": null,
       "synthesis": null,
+      "docs_k": null,
+      "claim_check": true,
       "latency_s": 0.001
     },
     {
@@ -2664,6 +2770,8 @@
       "tool_errors": [],
       "evidence_report": null,
       "synthesis": null,
+      "docs_k": null,
+      "claim_check": true,
       "latency_s": 0.001
     },
     {
@@ -2713,6 +2821,8 @@
       "tool_errors": [],
       "evidence_report": null,
       "synthesis": null,
+      "docs_k": null,
+      "claim_check": true,
       "latency_s": 0.001
     },
     {
@@ -2762,6 +2872,8 @@
       "tool_errors": [],
       "evidence_report": null,
       "synthesis": null,
+      "docs_k": null,
+      "claim_check": true,
       "latency_s": 0.001
     },
     {
@@ -2811,6 +2923,8 @@
       "tool_errors": [],
       "evidence_report": null,
       "synthesis": null,
+      "docs_k": null,
+      "claim_check": true,
       "latency_s": 0.001
     },
     {
@@ -2860,6 +2974,8 @@
       "tool_errors": [],
       "evidence_report": null,
       "synthesis": null,
+      "docs_k": null,
+      "claim_check": true,
       "latency_s": 0.001
     },
     {
@@ -2941,6 +3057,8 @@
       "tool_errors": [],
       "evidence_report": null,
       "synthesis": null,
+      "docs_k": null,
+      "claim_check": true,
       "latency_s": 0.001
     },
     {
@@ -2990,7 +3108,9 @@
       "tool_errors": [],
       "evidence_report": null,
       "synthesis": null,
-      "latency_s": 0.002
+      "docs_k": null,
+      "claim_check": true,
+      "latency_s": 0.001
     },
     {
       "id": "v3_m34",
@@ -3039,6 +3159,8 @@
       "tool_errors": [],
       "evidence_report": null,
       "synthesis": null,
+      "docs_k": null,
+      "claim_check": true,
       "latency_s": 0.001
     },
     {
@@ -3088,6 +3210,8 @@
       "tool_errors": [],
       "evidence_report": null,
       "synthesis": null,
+      "docs_k": null,
+      "claim_check": true,
       "latency_s": 0.001
     },
     {
@@ -3141,6 +3265,8 @@
       "tool_errors": [],
       "evidence_report": null,
       "synthesis": null,
+      "docs_k": null,
+      "claim_check": true,
       "latency_s": 0.001
     },
     {
@@ -3194,6 +3320,8 @@
       "tool_errors": [],
       "evidence_report": null,
       "synthesis": null,
+      "docs_k": null,
+      "claim_check": true,
       "latency_s": 0.001
     },
     {
@@ -3247,6 +3375,8 @@
       "tool_errors": [],
       "evidence_report": null,
       "synthesis": null,
+      "docs_k": null,
+      "claim_check": true,
       "latency_s": 0.001
     },
     {
@@ -3296,7 +3426,9 @@
       "tool_errors": [],
       "evidence_report": null,
       "synthesis": null,
-      "latency_s": 0.001
+      "docs_k": null,
+      "claim_check": true,
+      "latency_s": 0.002
     },
     {
       "id": "v3_u08",
@@ -3345,6 +3477,8 @@
       "tool_errors": [],
       "evidence_report": null,
       "synthesis": null,
+      "docs_k": null,
+      "claim_check": true,
       "latency_s": 0.001
     },
     {
@@ -3394,6 +3528,8 @@
       "tool_errors": [],
       "evidence_report": null,
       "synthesis": null,
+      "docs_k": null,
+      "claim_check": true,
       "latency_s": 0.001
     },
     {
@@ -3447,6 +3583,8 @@
       "tool_errors": [],
       "evidence_report": null,
       "synthesis": null,
+      "docs_k": null,
+      "claim_check": true,
       "latency_s": 0.001
     },
     {
@@ -3500,6 +3638,8 @@
       "tool_errors": [],
       "evidence_report": null,
       "synthesis": null,
+      "docs_k": null,
+      "claim_check": true,
       "latency_s": 0.001
     },
     {
@@ -3553,6 +3693,8 @@
       "tool_errors": [],
       "evidence_report": null,
       "synthesis": null,
+      "docs_k": null,
+      "claim_check": true,
       "latency_s": 0.001
     },
     {
@@ -3606,6 +3748,8 @@
       "tool_errors": [],
       "evidence_report": null,
       "synthesis": null,
+      "docs_k": null,
+      "claim_check": true,
       "latency_s": 0.001
     },
     {
@@ -3655,6 +3799,8 @@
       "tool_errors": [],
       "evidence_report": null,
       "synthesis": null,
+      "docs_k": null,
+      "claim_check": true,
       "latency_s": 0.001
     }
   ]

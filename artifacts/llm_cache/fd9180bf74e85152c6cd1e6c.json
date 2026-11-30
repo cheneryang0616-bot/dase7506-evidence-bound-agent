@@ -1,0 +1,19 @@
+{
+  "content": "",
+  "model": "deepseek-reasoner",
+  "request_hash": "fd9180bf74e85152c6cd1e6c",
+  "created_at": "2026-11-30T16:13:54Z",
+  "usage": {
+    "prompt_tokens": 626,
+    "completion_tokens": 700,
+    "total_tokens": 1326,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 700
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 242
+  }
+}

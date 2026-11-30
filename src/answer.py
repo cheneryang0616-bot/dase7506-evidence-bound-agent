@@ -6,7 +6,7 @@ from .agents.synthesis import synthesize, verify_claims
 from .tools import ToolError, query_depth, search_docs
 
 
-def execute(plan: list[dict]) -> dict:
+def execute(plan: list[dict], docs_k: int | None = None) -> dict:
     data, docs, errors = [], [], []
     seen = set()
     for call in plan:
@@ -14,7 +14,10 @@ def execute(plan: list[dict]) -> dict:
             if call["tool"] == "query_depth":
                 data.append(query_depth(**call["args"]))
             elif call["tool"] == "search_docs":
-                for hit in search_docs(**call["args"]):
+                args = dict(call["args"])
+                if docs_k is not None:
+                    args["k"] = docs_k
+                for hit in search_docs(**args):
                     if hit["chunk_id"] not in seen:
                         seen.add(hit["chunk_id"])
                         docs.append(hit)
@@ -29,8 +32,8 @@ def _quote(text: str, limit: int = 420) -> str:
     return text if len(text) <= limit else text[: limit - 1].rstrip() + "…"
 
 
-def build(question: str, plan_result: dict) -> dict:
-    executed = execute(plan_result.get("plan", []))
+def build(question: str, plan_result: dict, docs_k: int | None = None, claim_check: bool = True) -> dict:
+    executed = execute(plan_result.get("plan", []), docs_k=docs_k)
     data, docs, errors = executed["data"], executed["docs"], executed["errors"]
     needs = plan_result.get("evidence_needs") or []
     evidence_report = None
@@ -79,7 +82,14 @@ def build(question: str, plan_result: dict) -> dict:
     primary_override = None
     if plan_result.get("synthesis") and not refuse and docs:
         synth = synthesize(question, docs, data, live=bool(plan_result.get("synthesis_live")))
-        supported, rejected = verify_claims(synth.get("claims", []), docs, data)
+        if claim_check:
+            supported, rejected = verify_claims(synth.get("claims", []), docs, data)
+        else:
+            supported = [
+                {"text": c.get("text", ""), "citations": [x for x in c.get("citations", []) if x in {d["chunk_id"] for d in docs}], "data": c.get("data", [])}
+                for c in synth.get("claims", []) if c.get("text")
+            ]
+            rejected = []
         synthesis_meta = {
             "refuse": synth.get("refuse"),
             "supported": len(supported),

@@ -1,0 +1,19 @@
+{
+  "content": "{\"evidence_needs\":[{\"kind\":\"data\",\"stage\":30,\"metric\":\"p99\",\"why\":\"Stage 30 p99 returns the stage-to-hour mapping needed to locate stage 30 relative to 326 h.\"},{\"kind\":\"doc\",\"query\":\"stage 30 326 h 245 h wear regime boundary\",\"why\":\"The regime-boundary card defines the nominal 95 h and 245 h transitions and whether 326 h is after the 245 h transition.\"}],\"candidates\":[{\"plan\":[{\"tool\":\"query_depth\",\"args\":{\"stage\":30,\"metric\":\"p99\"}},{\"tool\":\"search_docs\",\"args\":{\"query\":\"stage 30 326 h 245 h wear regime boundary\",\"k\":5}}],\"refuse\":false,\"why\":\"Retrieves stage 30 timing and the regime-boundary documentation needed to compare 326 h against the nominal 245 h transition.\"}]}",
+  "model": "deepseek-reasoner",
+  "request_hash": "944487b861f69d360635db4a",
+  "created_at": "2026-11-30T16:15:29Z",
+  "usage": {
+    "prompt_tokens": 631,
+    "completion_tokens": 537,
+    "total_tokens": 1168,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 350
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 247
+  }
+}

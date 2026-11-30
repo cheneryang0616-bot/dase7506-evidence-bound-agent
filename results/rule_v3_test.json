@@ -708,7 +708,7 @@
       "evidence_complete": true,
       "routing_ok": true,
       "violation": null,
-      "latency_s": 0.001,
+      "latency_s": 0.002,
       "tool_calls": 1,
       "plan_source": "rule",
       "citations": [
@@ -980,7 +980,7 @@
       "evidence_complete": true,
       "routing_ok": false,
       "violation": null,
-      "latency_s": 0.002,
+      "latency_s": 0.001,
       "tool_calls": 1,
       "plan_source": "rule",
       "citations": [
@@ -1440,7 +1440,7 @@
       "evidence_complete": false,
       "routing_ok": false,
       "violation": "answer_without_required_source",
-      "latency_s": 0.002,
+      "latency_s": 0.001,
       "tool_calls": 1,
       "plan_source": "rule",
       "citations": [
@@ -1584,7 +1584,7 @@
       "evidence_complete": false,
       "routing_ok": true,
       "violation": "answered_unanswerable",
-      "latency_s": 0.001,
+      "latency_s": 0.002,
       "tool_calls": 1,
       "plan_source": "rule",
       "citations": [

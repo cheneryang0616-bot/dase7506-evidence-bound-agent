@@ -1,0 +1,19 @@
+{
+  "content": "{\"evidence_needs\":[{\"kind\":\"doc\",\"query\":\"NSK guide ball-ring unit specimen\",\"why\":\"Determines whether the NSK guide’s scope explicitly covers the ball-ring specimen type.\"}],\"candidates\":[{\"plan\":[{\"tool\":\"search_docs\",\"args\":{\"query\":\"NSK guide ball-ring unit specimen\",\"k\":5}}],\"refuse\":false,\"why\":\"Retrieve the NSK guide scope/card to check whether the ball-ring unit is described; no stage or hour is mentioned, so no depth query is needed.\"}]}",
+  "model": "deepseek-reasoner",
+  "request_hash": "c2e9af0f70aa56a3b42d59f7",
+  "created_at": "2026-11-30T16:15:09Z",
+  "usage": {
+    "prompt_tokens": 630,
+    "completion_tokens": 560,
+    "total_tokens": 1190,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 445
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 246
+  }
+}

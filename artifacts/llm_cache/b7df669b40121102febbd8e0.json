@@ -1,0 +1,19 @@
+{
+  "content": "{\"evidence_needs\":[{\"kind\":\"data\",\"stage\":8,\"metric\":\"p99\",\"why\":\"Confirm stage 8 depth/time context so the 80 h inspection point can be mapped to the stage.\"},{\"kind\":\"doc\",\"query\":\"wear regime boundaries stage 8 80 h\",\"why\":\"Retrieve the regime-boundary card to determine which wear regime contains 80 h.\"}],\"candidates\":[{\"plan\":[{\"tool\":\"query_depth\",\"args\":{\"stage\":8,\"metric\":\"p99\"}},{\"tool\":\"search_docs\",\"args\":{\"query\":\"wear regime boundaries stage 8 80 h\",\"k\":5}}],\"refuse\":false,\"why\":\"Stage 8 depth data plus the regime-boundary card are sufficient to classify the 80 h inspection point.\"}]}",
+  "model": "deepseek-reasoner",
+  "request_hash": "b7df669b40121102febbd8e0",
+  "created_at": "2026-11-30T16:14:03Z",
+  "usage": {
+    "prompt_tokens": 631,
+    "completion_tokens": 524,
+    "total_tokens": 1155,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 362
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 247
+  }
+}

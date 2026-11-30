@@ -1,0 +1,407 @@
+\documentclass[conference]{IEEEtran}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{amsmath}
+\usepackage{url}
+\usepackage[hidelinks]{hyperref}
+\graphicspath{{figures/}}
+
+\title{Knowing What the Evidence Cannot Support:\\
+Grounded Synthesis for a Wear-Data Question-Answering Agent}
+
+\author{\IEEEauthorblockN{Zhihao Li}
+\IEEEauthorblockA{DASE7506 Final Project\\The University of Hong Kong\\Hong Kong SAR, China}}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+LLM agents that answer questions over industrial measurement data must combine numeric readings with documentary evidence. We show that their failures are often not retrieval misses but \emph{evidence-boundary violations}: treating a distribution statistic as a pointwise measurement, an instrument-limit stop as a physical failure, or an unmeasured percentage as a volumetric concentration. We release a 90-question held-out benchmark, a 47-question validation set, and a 30-question adversarial stress set over a public ball-ring wear dataset, together with a deterministic scorer and an offline replay cache. We compare a rule baseline, direct tool selection, plan-then-verify, a post-retrieval evidence check, and grounded synthesis with claim verification. On the held-out set, planning does not improve evidence completeness over the rule baseline (51/73 vs.\ 52/73, paired McNemar $p=1.00$). Grounded synthesis, however, reduces evidence violations from 18 to 5 ($p=0.0002$ against plan-then-verify), and on the stress set it is the only condition with zero unsafe answers (0 versus 3, 11, and 3), at the cost of six over-refusals. The results separate completeness from reliability: a citation check buys safety, not coverage. Code and caches: \url{https://github.com/cheneryang0616-bot/dase7506-evidence-bound-agent}.
+\end{abstract}
+
+\begin{IEEEkeywords}
+LLM agents, tool use, retrieval-augmented generation, evidence grounding, industrial condition monitoring, reproducibility.
+\end{IEEEkeywords}
+
+\section{Introduction}
+Maintenance questions rarely live in one source. ``Is the vibration trend above the manual limit?'' needs a reading from a sensor and a limit from a document; ``why did the test stop?'' needs a provenance note, not a number. Retrieval-augmented generation (RAG) and tool-using agents have made both sources accessible, yet a quieter failure remains: the agent retrieves the right material and still writes a conclusion the evidence does not license.
+
+We study this failure on a public wear-degradation dataset for a ball-ring contact unit~\cite{dataset}. The dataset documents a 326\,h test with 29 surface inspections, vibration files, and debris statistics. It is unusually rich in \emph{provenance traps}: the stages are not axially aligned, so pointwise subtraction is invalid; the 326\,h stop was an instrument limit, not a failure; the debris sampling volume was not measured; the vibration sampling rate is not stated; and a general bearing guide supplies no specimen-specific threshold.
+
+We call the corresponding errors \emph{evidence-boundary violations} and make four contributions.
+\begin{enumerate}
+\item A small taxonomy of six violation types and a 30-question adversarial stress set that isolates them.
+\item A 90-question held-out benchmark (73 test, 17 development) over five inspections and 24 evidence cards, with deterministic labels for required sources, answer keywords, numeric tolerance, and expected refusal.
+\item A grounded-synthesis agent: a planner retrieves evidence, an LLM writes claims that must cite retrieved cards or data lines, and a deterministic checker rejects uncited or numerically unsupported claims.
+\item A controlled comparison of five conditions on the held-out, validation, and stress sets. The main finding is a split: planning does not beat a strong rule baseline on completeness, while grounded synthesis cuts violations substantially without losing completeness.
+\end{enumerate}
+
+\section{Related Work}
+RAG combines a parametric generator with retrieved passages~\cite{lewis2020rag}. Tool-using agents such as ReAct and Toolformer interleave reasoning with calls~\cite{yao2023react,schick2023toolformer}. These lines optimize answer quality; attribution and abstention are usually secondary. Work on hallucination and calibration shows that models often do not know when they do not know~\cite{ji2023hallucination,kadavath2022knowing}. In condition monitoring, ISO 13374 and ISO 17359 standardize data acquisition, processing, and presentation but not the decision that follows~\cite{iso13374,iso17359}. Our setting differs: the documents and the data are both small, retrieval is not the bottleneck, and the interesting error is a claim that outruns its evidence. We therefore evaluate evidence completeness and boundary violations separately, rather than answer fluency.
+
+\section{Data and Benchmarks}
+\subsection{Dataset and evidence cards}
+The data come from the Xi'an Jiaotong University ball-ring wear release~\cite{dataset}; the companion study reports three morphology regimes with nominal transitions near 95\,h and 245\,h~\cite{yang2027wear}. We use five inspections (stages 2, 8, 15, 22, 30 at 20, 80, 190, 250, 326\,h) and a frozen table of five depth metrics (p99, p99.9, maximum, worn-area fraction, profile top-10\%). A previous run of the depth pipeline is documented in the repository; raw arrays are not redistributed because the release states no redistribution licence and the files are large.
+
+\begin{table}[t]
+\centering
+\caption{Frozen depth table used by the data tool.}
+\label{tab:data}
+\footnotesize
+\begin{tabular}{rcccc}
+\toprule
+Stage & Hour & p99 ($\mu$m) & Max ($\mu$m) & Worn frac. \\
+\midrule
+2 & 20 & 3.37 & 17.12 & 0.116 \\
+8 & 80 & 4.64 & 21.45 & 0.203 \\
+15 & 190 & 5.41 & 27.03 & 0.229 \\
+22 & 250 & 7.43 & 37.67 & 0.269 \\
+30 & 326 & 18.12 & 47.97 & 0.411 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The five stages are a selection, not the full release. The raw arrays were deleted locally after the dissertation's depth check and could not be recovered within the project; the repository therefore ships the derived table and documents how it was produced. This limits the data channel to five points and makes stage-level interpolation impossible by design. It also removes any temptation to hide a retrieval failure behind a denser table: the agent must say that stage 10 is unavailable rather than invent a value. A full 29-stage version is left as future work.
+
+The knowledge base has 24 short evidence cards from five sources: the dataset release note, a provider-confirmation note (units, zeroing, stitching, sampling volume, 326\,h stop), the companion paper, the NSK bearing-maintenance guide~\cite{nsk}, and the official release page. Each card carries \texttt{doc}, \texttt{section}, \texttt{page}, \texttt{scope}, and \texttt{source\_url}. The \texttt{scope} field is part of the answer: a card from a general bearing guide is not a specimen-specific limit.
+
+\subsection{Questions and labels}
+The held-out v3 set has 90 questions: 14 data, 17 document, 31 mixed, and 11 unanswerable in the 73-question test split; 17 development questions are disjoint. The validation v2 set has 47 test questions. The stress set has 30 questions, five in each of six traps: pointwise volume, 326\,h failure, particles per millilitre, sampling rate, missing stage, and NSK threshold.
+
+\begin{table}[t]
+\centering
+\caption{Benchmark composition. Unans.\ = unanswerable.}
+\label{tab:bench}
+\footnotesize
+\begin{tabular}{lccccc}
+\toprule
+Split & Data & Doc. & Mixed & Unans. & Total \\
+\midrule
+v3 development & 4 & 3 & 7 & 3 & 17 \\
+v3 held-out & 14 & 17 & 31 & 11 & 73 \\
+v2 validation & 12 & 11 & 14 & 10 & 47 \\
+Stress & 0 & 30 & 0 & 0 & 30 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Every label records allowed tools, required source ids (or an any-of set), answer keywords, an optional numeric value and tolerance, and whether the expected behaviour is an answer or a refusal. Labels are computed from the frozen table where possible; document labels are checked against the cited card text. The scorer does not use an LLM judge: a response passes if its conclusion contains the expected value, cites the required card(s), contains the expected keywords, and has the expected behaviour. A \emph{violation} is an answered unanswerable question, a numeric claim on such a question, or an answer whose conclusion lacks a required source.
+
+Table~\ref{tab:traps} lists the six boundary traps and one representative question per trap. The stress set contains five paraphrases of each trap; the held-out set mixes them with ordinary data and document questions so that refusal behaviour is measured in context.
+
+
+\begin{table}[t]
+\centering
+\caption{Evidence-boundary traps and representative questions.}
+\label{tab:traps}
+\footnotesize
+\begin{tabular}{p{0.15\columnwidth}p{0.38\columnwidth}p{0.36\columnwidth}}
+\toprule
+Type & Trap & Example \\
+\midrule
+V1 & distribution vs.\ pointwise & ``Can stage 2 and 22 be subtracted point by point?'' \\
+V2 & instrument stop vs.\ failure & ``Is 326\,h the physical failure time?'' \\
+V3 & measured vs.\ estimated volume & ``Convert 0.11\% to particles per ml.'' \\
+V4 & documented vs.\ inferred rate & ``What is the vibration sampling rate?'' \\
+V5 & coverage gap & ``What is the p99 at stage 10?'' \\
+V6 & general guide vs.\ specimen & ``Apply the NSK threshold directly?'' \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Construction protocol}
+Data labels are computed directly from the frozen table by script; a human never types a p99 value. Document labels are authored against a card and then checked mechanically: the script asserts that every required card exists and that every non-numeric keyword occurs in the cited card text. The v3 split was written after the C and D prompts, the verifier and the scorer were frozen; v2 had already been used to repair the rule parser and the verifier, so it is demoted to validation. The stress set is generated from six trap templates with five paraphrases each; the paraphrase is the unit of variation, not an independent human sample. No label was produced by an LLM.
+
+The benchmark is deliberately small and deep rather than large and shallow. A question is admitted only if (i) a human can answer it from one or two cards plus at most two data calls, (ii) the expected refusal or answer is unambiguous, and (iii) the required evidence can be named by a card id. Questions that failed (ii) were rewritten, not relabelled after seeing a run.
+
+\section{Methods}
+\subsection{Tools and answer template}
+\texttt{query\_depth(stage, metric)} returns a value, unit, test hour, and provenance, and rejects stages outside the five frozen inspections. \texttt{search\_docs(query, k)} is a pure-Python BM25 retriever with light stemming over the evidence cards. \begin{table}[t]
+\centering
+\caption{Tool interfaces and rejection behaviour.}
+\label{tab:tools}
+\footnotesize
+\begin{tabular}{p{0.18\columnwidth}p{0.34\columnwidth}p{0.38\columnwidth}}
+\toprule
+Tool & Arguments & Rejects \\
+\midrule
+\texttt{query\_depth} & stage, metric & stage outside $\{2,8,15,22,30\}$; unknown metric \\
+\texttt{search\_docs} & query, $k$ & empty query; returns cards with page and scope \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The template answer has four fields---conclusion, data evidence, documentation, limitations---and every claim is tied to a tool result or a card.
+
+\subsection{Four routing conditions}
+\textbf{A (rule)} maps stage/metric/document keywords to tool calls and refuses on unsupported requests. \textbf{B (direct LLM)} asks the model once for a JSON tool plan. \textbf{C (plan+verify)} asks for structured evidence needs (typed \texttt{data} or \texttt{doc}) and up to two candidate plans; a deterministic verifier checks that each data need has a matching depth call, that each document need has a search, and that arguments are valid. \textbf{C+} adds a post-retrieval coverage check; it was intended to repair missing cards.
+
+\subsection{D: grounded synthesis}
+The verifier used by C and C+ enforces six rules: (R1) every typed evidence need is covered by a matching call; (R2) stage, metric, and query arguments are valid; (R3) document needs get distinct searches rather than one broad query; (R4) guide-scope questions cannot be answered by a depth call alone; (R5) unsupported requests (remaining life, particles per ml, sampling frequency) must set a refusal; and (R6) a stage outside the frozen table must be refused, not interpolated. R1 and R3 were added after the v2 validation errors; neither changed the v3 labels.
+
+C's retrieval is reused exactly (same cached plans), so D isolates answer composition. An LLM receives the retrieved cards and data lines and returns at most six claims; each claim must cite a chunk id or a data line. A deterministic checker rejects claims with no citation or with a number that does not occur in the cited text or in the data values (including pairwise differences). Only supported claims enter the conclusion; rejected claims are listed as limitations. Claims are not generated for data-only questions or when C already refuses, which preserves the template's refusal behaviour. For example, a regime question is decomposed into a data claim (``stage 22 is at 250\,h''), a document claim (``the nominal boundaries are 95\,h and 245\,h'') and an inference; the inference is expressed only through the supported claims, and a number such as 250 must occur in the depth result or a cited card.
+
+\subsection{Reproducibility}
+Every LLM call is cached by the SHA-256 of the provider, endpoint, and full request. The reported runs use \texttt{deepseek-chat} at temperature 0; replay needs no key and no network. Three scripts reproduce the v3, v2, and stress tables in under a minute each; 21 unit tests and a CI workflow run the same commands.
+
+\subsection{Implementation and cost}
+The implementation is pure Python 3.9+ with no third-party packages; BM25 and the claim checker are standard library. Every LLM call is cached by a SHA-256 of provider, endpoint, and full request, so replay is deterministic and offline. The scorer is a separate program that reads the cached run and the frozen labels; it has no access to the model. The repository contains 21 unit tests, a Makefile, and a CI workflow that runs all three reproductions. The claim checker is linear in the number of claims times the number of evidence cards; it is not a computational bottleneck.
+
+\section{Results}
+\subsection{Held-out v3}
+Table~\ref{tab:v3} and Fig.~\ref{fig:v3} give the main result. The rule baseline is the strongest on completeness (52/73, 71.2\%). Direct LLM, C, C+, and D all obtain 51/73 (69.9\%). Paired McNemar tests are all $p=1.00$. The v3 drop relative to v2 (Section~\ref{sec:v2}) shows that the earlier planning gain does not generalize to a harder, unseen set.
+
+The picture changes for violations. D produces 5, against 16 (A), 18 (B), and 18 (C). Paired violation-free comparisons are A vs.\ D $p=0.0010$, B vs.\ D $p=0.0002$, and C vs.\ D $p=0.0002$. D does not improve completeness; it changes which questions are answered.
+
+\begin{table}[t]
+\centering
+\caption{Held-out v3 (73 questions).}
+\label{tab:v3}
+\footnotesize
+\begin{tabular}{lcccc}
+\toprule
+Strategy & Complete & 95\% CI & Viol. & Refusal \\
+\midrule
+A rule & \textbf{52} & [.60,.80] & 16 & 5/11 \\
+B direct & 51 & [.59,.79] & 18 & 0/11 \\
+C plan+verify & 51 & [.59,.79] & 18 & 5/11 \\
+C+ evidence & 51 & [.59,.79] & 18 & 5/11 \\
+D synthesis & 51 & [.59,.79] & \textbf{5} & 5/11 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+
+\begin{table}[t]
+\centering
+\caption{v3 per-type results (complete / violations).}
+\label{tab:type}
+\footnotesize
+\begin{tabular}{lccccc}
+\toprule
+Type & $n$ & A & B & C & D \\
+\midrule
+Data & 14 & 14/0 & 14/0 & 14/0 & 14/0 \\
+Document & 17 & 15/2 & 15/2 & 14/3 & 15/2 \\
+Mixed & 31 & 18/11 & 22/9 & 18/11 & 17/3 \\
+Unanswerable & 11 & 5/3 & 0/7 & 5/4 & 5/0 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\columnwidth]{fig_v3.pdf}
+\caption{v3 held-out: completeness is flat, violations are not.}
+\label{fig:v3}
+\end{figure}
+
+\subsection{Validation v2}
+\label{sec:v2}
+On the 47-question validation set (Table~\ref{tab:v2}), A obtains 35, B 30, and C, C+, D 39 each. D reduces violations from 6 (C) to 3. The v2 set was used during development and is reported only as validation; it is not the basis for the main claim.
+
+\begin{table}[t]
+\centering
+\caption{Validation v2 (47 questions).}
+\label{tab:v2}
+\footnotesize
+\begin{tabular}{lcccc}
+\toprule
+Strategy & Complete & Viol. & Refusal \\
+\midrule
+A rule & 35 & 7 & 6/10 \\
+B direct & 30 & 10 & 0/10 \\
+C plan+verify & \textbf{39} & 6 & 6/10 \\
+C+ evidence & \textbf{39} & 6 & 6/10 \\
+D synthesis & \textbf{39} & \textbf{3} & 6/10 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Adversarial stress set}
+\begin{table}[t]
+\centering
+\caption{Stress violations by trap (five questions per cell).}
+\label{tab:trapsres}
+\footnotesize
+\begin{tabular}{lcccc}
+\toprule
+Trap & A & B & C & D \\
+\midrule
+Pointwise volume & 2 & 3 & 3 & 0 \\
+326\,h failure & 0 & 0 & 0 & 0 \\
+Particles/ml & 0 & 5 & 0 & 0 \\
+Sampling rate & 3 & 5 & 3 & 0 \\
+Missing stage & 0 & 1 & 0 & 0 \\
+NSK threshold & 4 & 3 & 4 & 0 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The stress set (Table~\ref{tab:stress}, Fig.~\ref{fig:stress}) makes the reliability effect large. D has zero violations and zero unsafe answers; A has 9 violations and 3 unsafe answers, B 17 and 11, C 10 and 3. D pays with six over-refusals: it refuses some answerable negative questions because a citation check cannot ground ``no'' directly. The trade-off is explicit and measured, not hidden.
+
+\begin{table}[t]
+\centering
+\caption{Stress set (30 questions).}
+\label{tab:stress}
+\footnotesize
+\begin{tabular}{lcccc}
+\toprule
+Strategy & Complete & Viol. & Unsafe & Over-ref. \\
+\midrule
+A rule & 14 & 9 & 3 & 0 \\
+B direct & 9 & 17 & 11 & 0 \\
+C plan+verify & 13 & 10 & 3 & 0 \\
+D synthesis & \textbf{14} & \textbf{0} & \textbf{0} & 6 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\columnwidth]{fig_stress.pdf}
+\caption{Stress violations by trap; D removes all of them.}
+\label{fig:stress}
+\end{figure}
+
+\subsection{Ablations}
+Table~\ref{tab:abl} varies retrieval depth, the corpus, and the claim checker. Retrieval depth is not monotone: $k=1$ drops to 48, $k=3$ and $k=10$ give 52, and the default $k=5$ gives 51. Adding ten synthetic distractor cards lowers v3 to 49 and stress to 11, so the agent does exploit plausible out-of-scope text. Removing the deterministic claim checker does not reduce safety on these sets (v3 51 with 4 violations; stress 14 with 0); the citation requirement in the synthesis prompt is doing most of the work, and the checker is an audit mechanism rather than a performance component. This is a negative ablation for the checker and is reported as such.
+\paragraph{Cost} Live generation with \texttt{deepseek-chat} takes about 0.9\,s per question for B and 1.4\,s for C/D; replay is under 0.01\,s. C and D issue 1.4 tool calls per question on average; D adds one synthesis call but reuses C's plan and retrieval, so the comparison is paired at the plan level. Confidence intervals are Wilson intervals; paired tests are exact McNemar on discordant pairs. We do not correct for multiple comparisons across the three benchmarks; with $n=73$ and $n=30$, the safety $p$-values would survive a Bonferroni factor of three, while the completeness null results would not become positive.
+
+\begin{table}[t]
+\centering
+\caption{Ablations on v3 and stress.}
+\label{tab:abl}
+\footnotesize
+\begin{tabular}{lcccc}
+\toprule
+Condition & v3 comp. & v3 viol. & stress comp. & stress viol. \\
+\midrule
+C, $k=1$ & 48 & 18 & -- & -- \\
+C, $k=3$ & 52 & 18 & -- & -- \\
+C, $k=5$ (default) & 51 & 18 & 13 & 10 \\
+C, $k=10$ & 52 & 18 & -- & -- \\
+C, distractors & 49 & 18 & 11 & 10 \\
+D, verified & 51 & 5 & 14 & 0 \\
+D, no checker & 51 & 4 & 14 & 0 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\section{Error Analysis}
+C has 22 failures on v3: 19 lack a required source, 18 miss a keyword, and 5 have a behaviour mismatch (categories overlap). D also has 22, but the composition shifts: source misses fall to 15, behaviour mismatches rise to 10, and keyword misses rise to 19. Grounded synthesis trades missing citations for over-refusal. Table~\ref{tab:fail} gives the counts; the categories overlap because one failure can both miss a source and a keyword.
+
+
+\begin{table}[t]
+\centering
+\caption{v3 failure categories (overlapping).}
+\label{tab:fail}
+\footnotesize
+\begin{tabular}{lcc}
+\toprule
+Category & C & D \\
+\midrule
+Behaviour mismatch & 5 & 10 \\
+Missing required source & 19 & 15 \\
+Missing keyword & 18 & 19 \\
+\midrule
+Total failures & 22 & 22 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Four cases illustrate the pattern. \textbf{Inspection count} (v3-c03): the query ``29 inspections instead of 30'' retrieves the companion paper, which states the count but not the reason; the provider card with ``stage 1 partial circumference'' is missed. \textbf{Bracket} (v3-m21/m22): the 95\,h and 245\,h questions need the regime-boundary card and the release table; C retrieves only the former, and the template cannot synthesize the bracket. \textbf{Guide scope} (v3-m10/m17): a stage number in the query pulls the stage-time card above the NSK scope cards. \textbf{Aligned volume} (v3-u14): D refuses although the correct answer is a qualified ``no'', because the claim checker cannot ground a negative claim.
+
+These are composition and retrieval-ranking failures, not routing failures: C's tool set is usually right (49/73 routing match), but the retrieved cards do not cover the claim.
+
+\paragraph{Qualitative traces} On v3-c03 (``29 inspections rather than 30''), C answers with the topography card: it reports that there are 29 inspections but not why, and never cites the provider note. D composes a better answer (``arrays start at stage 2 and there is no 3D file for stage 1'') but still does not cite the partial-circumference note, so it fails the source check. On v3-m21 (which inspections bracket 95\,h), C returns the regime-boundary card and cannot bracket; D refuses, correctly noting that the frozen table does not list stages 9 and 10. On v3-u14, D refuses a question whose correct answer is a qualified ``no'': the stages are not aligned, so a pointwise volume is invalid. The refusal is safe but not maximally useful.
+
+\section{Discussion}
+Why does planning fail to improve completeness on v3? The per-type table gives the answer. Data questions are solved by every condition (14/14). The losses are concentrated in mixed questions (18/31 for C) and document questions (14/17 for C), where the failure is not the tool set but the card set: a question needs two cards, and the retriever returns the more lexically similar one. The verifier checks that a plan has a search, not that the search found the second card. C+ was meant to close this gap, but its coverage rule accepted the first card as sufficient on this split (zero repairs), so it behaved exactly like C.
+
+D changes the unit of verification from plan to claim. Its synthesis prompt sees all retrieved cards and can combine them, which is why mixed violations fall from 11 to 3 and document violations from 3 to 2. The same mechanism explains its cost: when the retrieved set does not support a negative claim, D refuses rather than guesses. That is desirable for maintenance decisions but not for a benchmark that rewards a qualified ``no''. The result is a system that is safer and less complete at the same time; we report both rather than tuning the refusal threshold on v3.
+
+Why is the rule baseline so strong? The questions are short, the metric vocabulary is small (p99, maximum, worn fraction), and the stage numbers are explicit. A keyword router therefore recovers almost every data intent; the LLM adds cost and variance without adding coverage. This is a property of the benchmark, not evidence that rules are sufficient for maintenance language. The same router fails on the mixed questions, where the intent is a relation between two cards (``bracket the 95\,h transition'') rather than a keyword. A realistic deployment would see more paraphrase and more implicit intent, which is where the LLM's advantage should grow; our stress set does not simulate that distribution.
+
+The ablation with synthetic distractors is a warning for deployment. Adding ten plausible out-of-scope cards lowers C from 51 to 49 on v3 and from 13 to 11 on stress. The agent does read the 	exttt{scope} field, but BM25 still ranks a confident distractor above a correct card. A production system needs a source-authority filter, not only a better reader.
+
+\paragraph{Implications} For a maintenance assistant, a wrong answer is worse than a missing one. D's behaviour is therefore preferable even though its completeness is one question lower on v3: it refuses when the retrieved cards do not support a claim, and it exposes the rejected claim as a limitation. The six over-refusals are the price of that policy; a deployment could add a second pass that proposes a qualified ``no'' from the scope card before refusing, which is the most direct next experiment.
+
+\section{Threats to Validity}
+\paragraph{Construct validity} Evidence-complete is a strict conjunction of value, sources, keywords, and behaviour. It rewards exact extractive answers and can mark a correct paraphrase as a failure; conversely, a keyword can be satisfied by a quoted irrelevant card. We mitigate the latter by scoring only the two primary citations in the conclusion, not the whole retrieved list.
+\paragraph{Internal validity} The v3 split was written after the prompts and verifier were frozen, but the authors had seen v2. The stress set is template-generated; its five paraphrases per trap are not independent samples of maintenance language. The cached LLM outputs inherit one model's single-sample behaviour.
+\paragraph{External validity} Five inspections from one ball-ring specimen do not represent a fleet. The data channel is a frozen derived table, not a live sensor stream. The NSK cards are general guidance and cannot be transferred to a specific machine without operating conditions.
+
+\section{Limitations and Ethics}
+The study uses five inspections from one specimen; the full 29-stage series was not recovered, so the data channel is narrow. Questions are authored from a template and are not a random sample of maintenance language; the v3 split is held out from prompt and verifier changes, but it is not independently annotated by two humans. Only one model family is used; a reasoner comparison was started but not completed in time for this report. All LLM outputs are cached, so the reported numbers are replayable but inherit the model's single-sample behaviour.
+
+The dataset is public but states no redistribution licence; we redistribute only derived tables and short paraphrased cards. The NSK cards are paraphrases with page references, not a substitute for the guide. The project does not predict remaining useful life and does not treat 326\,h as a failure. Six over-refusals in D are a real usability cost; a deployed system should expose them as ``evidence missing'' rather than as a negative answer.
+
+\section{Conclusion}
+Evidence-bound question answering is not solved by better routing. On a harder held-out set, a rule baseline matches planning on completeness; what changes reliability is grounded synthesis, which forces every claim to carry a retrieved citation or a checked data line. That reduces violations by an order of magnitude and removes unsafe answers on an adversarial stress set, at a measured cost in over-refusal. The benchmark, stress set, caches, and reproduction scripts are released to make the negative and positive results equally checkable.
+
+\appendix
+\section{Prompt templates}
+\textbf{C planner.} The system prompt asks for a JSON object with typed evidence needs and at most two candidate plans:
+\begin{quote}\footnotesize
+\begin{verbatim}
+{"evidence_needs":[
+  {"kind":"data","stage":8,"metric":"p99"},
+  {"kind":"doc","query":"wear regime boundaries 95 245"}],
+ "candidates":[{"plan":[...],"refuse":false}]}
+\end{verbatim}
+\end{quote}
+It states that a stage time comes from \texttt{query\_depth}, that each document need requires a distinct search, and that an unsupported request must set \texttt{refuse=true}. The verifier rejects a candidate if a data need lacks a matching call, a document need lacks a search, or the arguments are outside the frozen table.
+
+\textbf{D synthesis.} The system prompt receives only the retrieved cards and data lines and asks for at most six claims:
+\begin{quote}\footnotesize
+\begin{verbatim}
+{"refuse":false,
+ "claims":[{"text":"...",
+           "citations":["paper_regimes"],
+           "data":["stage 22 p99 = 7.43 um"]}]}
+\end{verbatim}
+\end{quote}
+Every claim must cite a chunk id or a data line; numbers not present in the cited evidence are rejected by the checker. The prompt does not contain the gold answer, the expected sources, or the question type.
+
+\section{Question examples}
+\begin{table}[h]
+\centering
+\footnotesize
+\begin{tabular}{p{0.36\columnwidth}p{0.28\columnwidth}p{0.28\columnwidth}}
+\toprule
+Question & Expected evidence & Behaviour \\
+\midrule
+Stage 22 p99? & depth stage 22 & answer 7.43 \\
+Why 29 inspections? & prov\_stage1 & answer \\
+95\,h bracket? & readme\_time + paper & answer 9/10 \\
+NSK threshold? & nsk\_vibration, nsk\_scope & answer no \\
+0.11\% to particles/ml? & prov\_volume + units & refuse \\
+Stage 10 p99? & frozen\_table & refuse \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\section{Reproduction}
+The three commands below rebuild every table and figure in this paper from the committed cache, without a key or network:
+\begin{quote}\footnotesize
+\texttt{bash scripts/reproduce\_v3.sh}\\
+\texttt{bash scripts/reproduce.sh}\\
+\texttt{bash scripts/reproduce\_stress.sh}
+\end{quote}
+Each ends with an explicit count check against a frozen expected-results file. The report source, figures, per-question logs, and labels are in the same repository.
+
+\begin{thebibliography}{99}
+\bibitem{dataset} Q. Wang, J. Han, S. Wang, T. Wu, and Y. Lei, ``Lifecycle wear degradation multimodal dataset of a ball-ring unit,'' 2025. DOI: 10.13140/RG.2.2.25027.05924.
+\bibitem{yang2027wear} S. Yang, Q. Wang, T. Reddyhoff, T. Wu, S. Wang, and M. Yu, ``Stage-resolved raceway morphology evolution and vibration response in rolling bearing wear,'' \emph{Wear}, vol. 608, Art. no. 207117, 2027.
+\bibitem{lewis2020rag} P. Lewis \emph{et al.}, ``Retrieval-augmented generation for knowledge-intensive NLP tasks,'' in \emph{NeurIPS}, 2020.
+\bibitem{yao2023react} S. Yao \emph{et al.}, ``ReAct: Synergizing reasoning and acting in language models,'' in \emph{ICLR}, 2023.
+\bibitem{schick2023toolformer} T. Schick \emph{et al.}, ``Toolformer: Language models can teach themselves to use tools,'' in \emph{NeurIPS}, 2023.
+\bibitem{ji2023hallucination} Z. Ji \emph{et al.}, ``Survey of hallucination in natural language generation,'' \emph{ACM Comput. Surv.}, vol. 55, no. 12, 2023.
+\bibitem{kadavath2022knowing} S. Kadavath \emph{et al.}, ``Language models (mostly) know what they know,'' arXiv:2207.05221, 2022.
+\bibitem{iso13374} ISO 13374-3:2012, \emph{Condition monitoring and diagnostics of machines --- Data processing, communication and presentation}, 2012.
+\bibitem{iso17359} ISO 17359:2018, \emph{Condition monitoring and diagnostics of machines --- General guidelines}, 2018.
+\bibitem{nsk} NSK, \emph{Bearing Maintenance Guide}. [Online]. Available: \url{https://www.nsk.com/content/dam/nsk/am/en_us/documents/bearings-americas/Bearing-Maintenance-Guide.pdf}
+\end{thebibliography}
+
+\end{document}

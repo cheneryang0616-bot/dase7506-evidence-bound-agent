@@ -1,0 +1,19 @@
+{
+  "content": "{\"evidence_needs\":[{\"kind\":\"data\",\"stage\":22,\"metric\":\"profile_top10\",\"why\":\"The question asks directly for the profile top-10% depth value recorded at stage 22.\"}],\"candidates\":[{\"plan\":[{\"tool\":\"query_depth\",\"args\":{\"stage\":22,\"metric\":\"profile_top10\"}}],\"refuse\":false,\"why\":\"Stage 22 is one of the frozen stages supported by query_depth, and profile_top10 is the requested metric.\"}]}",
+  "model": "deepseek-reasoner",
+  "request_hash": "24be09f23168eb6bbc1cdfd4",
+  "created_at": "2026-11-30T16:12:50Z",
+  "usage": {
+    "prompt_tokens": 628,
+    "completion_tokens": 256,
+    "total_tokens": 884,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 154
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 244
+  }
+}

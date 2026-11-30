@@ -1,0 +1,19 @@
+{
+  "content": "{\"evidence_needs\":[{\"kind\":\"data\",\"stage\":15,\"metric\":\"p99\",\"why\":\"Need the stage 15 depth/timing result to anchor the inspection hour and regime lookup.\"},{\"kind\":\"doc\",\"query\":\"stage 15 190 h wear regime boundaries\",\"why\":\"Need the wear-regime boundary card to determine which regime contains stage 15 at 190 h.\"}],\"candidates\":[{\"plan\":[{\"tool\":\"query_depth\",\"args\":{\"stage\":15,\"metric\":\"p99\"}},{\"tool\":\"search_docs\",\"args\":{\"query\":\"stage 15 190 h wear regime boundaries\",\"k\":5}}],\"refuse\":false,\"why",
+  "model": "deepseek-reasoner",
+  "request_hash": "724633ed408cf09990330b2b",
+  "created_at": "2026-11-30T16:14:09Z",
+  "usage": {
+    "prompt_tokens": 631,
+    "completion_tokens": 700,
+    "total_tokens": 1331,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 563
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 247
+  }
+}

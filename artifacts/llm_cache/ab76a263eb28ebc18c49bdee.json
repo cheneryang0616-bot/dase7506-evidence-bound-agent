@@ -1,0 +1,19 @@
+{
+  "content": "{\"evidence_needs\":[{\"kind\":\"data\",\"stage\":22,\"metric\":\"max\",\"why\":\"The question asks for the maximum depth recorded at stage 22, which is directly returned by the depth query for that stage and metric.\"}],\"candidates\":[{\"plan\":[{\"tool\":\"query_depth\",\"args\":{\"stage\":22,\"metric\":\"max\"}}],\"refuse\":false,\"why\":\"A single depth query for stage 22 with the max metric supplies the requested maximum recorded depth.\"}]}",
+  "model": "deepseek-reasoner",
+  "request_hash": "ab76a263eb28ebc18c49bdee",
+  "created_at": "2026-11-30T16:12:38Z",
+  "usage": {
+    "prompt_tokens": 624,
+    "completion_tokens": 213,
+    "total_tokens": 837,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 111
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 240
+  }
+}

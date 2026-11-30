@@ -32,6 +32,8 @@ def main() -> int:
     ap.add_argument("--limit", type=int, default=None)
     ap.add_argument("--out", default=None)
     ap.add_argument("--plans", default=None, help="reuse plan_result from a previous run (for C+)")
+    ap.add_argument("--docs-k", type=int, default=None, help="override retrieval depth for an ablation")
+    ap.add_argument("--no-claim-check", action="store_true", help="ablate the claim/number verifier")
     args = ap.parse_args()
 
     questions = load_questions(args.split)
@@ -53,7 +55,7 @@ def main() -> int:
             plan["source"] = plan.get("source", "plan_verify") + "+evidence"
         else:
             plan = strategy.plan(q["question"], live=args.live) if args.strategy != "rule" else strategy.plan(q["question"])
-        answer = build(q["question"], plan)
+        answer = build(q["question"], plan, docs_k=args.docs_k, claim_check=not args.no_claim_check)
         records.append(
             {
                 "id": q["id"],
@@ -74,6 +76,8 @@ def main() -> int:
                 "tool_errors": answer["tool_errors"],
                 "evidence_report": answer.get("evidence_report"),
                 "synthesis": answer.get("synthesis"),
+                "docs_k": args.docs_k,
+                "claim_check": not args.no_claim_check,
                 "latency_s": round(time.time() - t0, 3),
             }
         )

@@ -1,0 +1,19 @@
+{
+  "content": "{\"evidence_needs\":[{\"kind\":\"data\",\"stage\":30,\"metric\":\"p99\",\"why\":\"Need the stage 30 depth/time reference to anchor remaining useful life at that stage.\"},{\"kind\":\"doc\",\"query\":\"stage 30 end of test\",\"why\":\"Need the end-of-test or terminal-hour card to compute remaining useful life from stage 30 to test end.\"}],\"candidates\":[{\"plan\":[{\"tool\":\"query_depth\",\"args\":{\"stage\":30,\"metric\":\"p99\"}},{\"tool\":\"search_docs\",\"args\":{\"query\":\"stage 30 end of test\",\"k\":5}}],\"refuse\":false,\"why\":\"",
+  "model": "deepseek-reasoner",
+  "request_hash": "b466a99d7a527163f432c607",
+  "created_at": "2026-11-30T16:16:27Z",
+  "usage": {
+    "prompt_tokens": 625,
+    "completion_tokens": 700,
+    "total_tokens": 1325,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 567
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 241
+  }
+}

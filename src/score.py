@@ -107,7 +107,7 @@ def main() -> int:
     }
     rows = [score_record(rec, labels[rec["id"]]) for rec in run["records"]]
     summary = summarize(rows)
-    out = Path(args.out) if args.out else ROOT / "results" / f"{run['strategy']}_{args.split}.json"
+    out = Path(args.out) if args.out else ROOT / "results" / f"{Path(args.run).stem}.json"
     out.parent.mkdir(parents=True, exist_ok=True)
     out.write_text(json.dumps({"strategy": run["strategy"], "split": args.split, "summary": summary, "rows": rows}, ensure_ascii=False, indent=2), encoding="utf-8")
 

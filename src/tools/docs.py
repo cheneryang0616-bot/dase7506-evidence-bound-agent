@@ -3,12 +3,15 @@ from __future__ import annotations
 
 import json
 import math
+import os
 import re
 from collections import Counter
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
-CORPUS = ROOT / "data" / "corpus" / "cards.jsonl"
+CORPUS = Path(os.environ.get("CORPUS_PATH", str(ROOT / "data" / "corpus" / "cards.jsonl")))
+if not CORPUS.is_absolute():
+    CORPUS = ROOT / CORPUS
 
 _WORD = re.compile(r"[a-z0-9]+")
 _CJK = re.compile(r"[\u4e00-\u9fff]")

@@ -1,6 +1,8 @@
 # Evidence-Bound Tool Use for Wear-Degradation Data
 
-**DASE7506 final project (individual).** Status: v3 held-out benchmark and five strategies complete; the adversarial stress set and v2 validation set are also reported. The repository runs offline with no API key and no third-party packages. The 30-question v1 benchmark is archived at tag `v0.1-course`.
+**DASE7506 final project (individual).** Status: v3 held-out benchmark, five strategies, ablations and the IEEE report are complete. The repository runs offline with no API key and no third-party packages. The 30-question v1 benchmark is archived at tag `v0.1-course`.
+
+**Report:** [`DASE7506_3036837382_LI Zhihao.pdf`](DASE7506_3036837382_LI%20Zhihao.pdf) (6 pages; 5 pages main text, appendix and references excluded from the main-text limit). Source: [`report/main.tex`](report/main.tex).
 
 Repository: **https://github.com/cheneryang0616-bot/dase7506-evidence-bound-agent**
 
@@ -119,11 +121,14 @@ Live calls write a cache entry keyed by the SHA-256 of the provider, endpoint an
 - Cross-stage topography is not axially aligned. Only distribution-level statistics are comparable; pointwise subtraction is invalid.
 - The NSK guide cards are short paraphrases for research use, with page references and a link to the original. They are not a substitute for the guide.
 
+## Ablations
+
+`results/ablations.md` reports retrieval depth, distractor cards, and the claim checker. Retrieval is non-monotone ($k=1$: 48/73; $k=3$ and $k=10$: 52/73; default $k=5$: 51/73). Ten synthetic distractor cards lower v3 to 49/73 and stress to 11/30. Removing the deterministic checker does not reduce safety on these sets (v3: 51/73, 4 violations; stress: 14/30, 0 violations), so the checker is an audit mechanism rather than the source of D's gain.
+
 ## Next
 
-1. Ablations: retrieval top-k (1/3/5), synthesis without claim verification, `deepseek-reasoner` vs `deepseek-chat`, and a distractor-card condition.
-2. An 8-page IEEE report with the v3 held-out table, the v2 validation table, the stress safety table, and a failure taxonomy.
-3. Optional: recover the full 29-stage topography series for a richer data channel; the current five stages are a documented limitation.
+1. Optional: recover the full 29-stage topography series for a richer data channel; the current five stages are a documented limitation.
+2. Optional: complete the `deepseek-reasoner` comparison; the run was started but not completed, and the report lists this as a limitation.
 
 ## Licence and disclosure
 

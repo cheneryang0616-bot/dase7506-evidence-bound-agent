@@ -43,14 +43,22 @@ Expected: all checks `PASS`, including `depth p99 values`, `depth difference`, a
 
 ## LLM mode (development only)
 
-The reported results will use a **replay cache** so that a reproduction agent needs neither a key nor a network. For development:
+The reported results will use a **replay cache** so that a reproduction agent needs neither a key nor a network.
+
+Two interchangeable providers are configured:
+
+| Config | Endpoint | Model | Key env |
+|---|---|---|---|
+| `configs/model.deepseek.json` (preferred) | `https://api.deepseek.com` | `deepseek-chat` | `DEEPSEEK_API_KEY` |
+| `configs/model.json` (fallback relay) | `https://rawchat.cn/v1` | `gpt-6.2-sol` | `RAWCHAT_API_KEY` |
 
 ```bash
-export RAWCHAT_API_KEY=...        # never commit this
-python scripts/check_llm.py "Return exactly: {\"ok\":true}"
+export DEEPSEEK_API_KEY=...       # never commit this
+MODEL_CONFIG=configs/model.deepseek.json \
+  python scripts/check_llm.py "Return exactly: {\"ok\":true}"
 ```
 
-`src/llm/client.py` sets a browser user agent because the endpoint rejects the default Python agent. Live calls write a cache entry keyed by the SHA-256 of the full request; `chat(..., live=False)` replays it.
+Live calls write a cache entry keyed by the SHA-256 of the provider, endpoint and full request; `chat(..., live=False)` replays it. The relay config sets a browser user agent because that endpoint rejects the default Python agent.
 
 ## Roadmap before 2026-12-10
 

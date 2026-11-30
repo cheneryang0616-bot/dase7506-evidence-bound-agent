@@ -16,7 +16,9 @@ import urllib.request
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
-CONFIG = ROOT / "configs" / "model.json"
+CONFIG = Path(os.environ.get("MODEL_CONFIG", str(ROOT / "configs" / "model.json")))
+if not CONFIG.is_absolute():
+    CONFIG = ROOT / CONFIG
 UA = "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124 Safari/537.36"
 
 
@@ -25,7 +27,12 @@ def load_config() -> dict:
 
 
 def _cache_path(cfg: dict, request: dict) -> Path:
-    payload = json.dumps(request, ensure_ascii=False, sort_keys=True, separators=(",", ":"))
+    payload = json.dumps(
+        {"request": request, "provider": cfg.get("provider"), "base_url": cfg.get("base_url")},
+        ensure_ascii=False,
+        sort_keys=True,
+        separators=(",", ":"),
+    )
     digest = hashlib.sha256(payload.encode("utf-8")).hexdigest()[:24]
     return ROOT / cfg.get("cache_dir", "artifacts/llm_cache") / f"{digest}.json"
 

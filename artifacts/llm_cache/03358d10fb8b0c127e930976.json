@@ -1,0 +1,16 @@
+{
+  "content": "{\"refuse\":false,\"claims\":[{\"text\":\"Topography arrays start at stage 2; there is no 3D file for stage 1.\",\"citations\":[\"readme_layout\"],\"data\":[]},{\"text\":\"There are 29 inspections, from 20 h (stage 2) to 326 h (stage 30).\",\"citations\":[\"readme_topography\"],\"data\":[]},{\"text\":\"The companion study analyses a 326 h experiment with 29 successive surface inspections.\",\"citations\":[\"paper_design\"],\"data\":[]}]}",
+  "model": "deepseek-chat",
+  "request_hash": "03358d10fb8b0c127e930976",
+  "created_at": "2026-11-30T15:46:21Z",
+  "usage": {
+    "prompt_tokens": 608,
+    "completion_tokens": 120,
+    "total_tokens": 728,
+    "prompt_tokens_details": {
+      "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 480
+  }
+}

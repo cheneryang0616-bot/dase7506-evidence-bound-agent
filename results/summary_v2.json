@@ -156,30 +156,75 @@
       }
     }
   },
+  "plan_verify_synthesis": {
+    "n": 47,
+    "evidence_complete": 40,
+    "rate": 0.8511,
+    "ci95": [
+      0.723,
+      0.926
+    ],
+    "routing": 41,
+    "violations": 3,
+    "violation_types": {
+      "answer_without_required_source": 3
+    },
+    "refusal_correct": 6,
+    "refusal_n": 10,
+    "mean_tool_calls": 1.55,
+    "by_type": {
+      "data": {
+        "n": 12,
+        "evidence_complete": 12,
+        "violations": 0
+      },
+      "doc": {
+        "n": 11,
+        "evidence_complete": 10,
+        "violations": 1
+      },
+      "mixed": {
+        "n": 14,
+        "evidence_complete": 12,
+        "violations": 1
+      },
+      "unanswerable": {
+        "n": 10,
+        "evidence_complete": 6,
+        "violations": 1
+      }
+    }
+  },
   "paired": {
+    "rule_vs_plan_verify_synthesis": {
+      "both": 33,
+      "first_only": 2,
+      "second_only": 7,
+      "p": 0.1797
+    },
+    "direct_vs_plan_verify_synthesis": {
+      "both": 30,
+      "first_only": 0,
+      "second_only": 10,
+      "p": 0.002
+    },
+    "plan_verify_vs_plan_verify_synthesis": {
+      "both": 39,
+      "first_only": 0,
+      "second_only": 1,
+      "p": 1.0
+    },
     "rule_vs_plan_verify_plus": {
       "both": 33,
       "first_only": 2,
       "second_only": 6,
       "p": 0.2891
     },
-    "direct_vs_plan_verify_plus": {
-      "both": 30,
-      "first_only": 0,
-      "second_only": 9,
-      "p": 0.0039
-    },
     "plan_verify_vs_plan_verify_plus": {
       "both": 39,
       "first_only": 0,
       "second_only": 0,
       "p": 1.0
-    },
-    "rule_vs_plan_verify": {
-      "both": 33,
-      "first_only": 2,
-      "second_only": 6,
-      "p": 0.2891
     }
   },
   "failures": {
@@ -229,6 +274,15 @@
     "plan_verify_plus": [
       "v2_c03",
       "v2_m10",
+      "v2_m11",
+      "v2_m12",
+      "v2_u04",
+      "v2_u06",
+      "v2_u10",
+      "v2_u12"
+    ],
+    "plan_verify_synthesis": [
+      "v2_c03",
       "v2_m11",
       "v2_m12",
       "v2_u04",

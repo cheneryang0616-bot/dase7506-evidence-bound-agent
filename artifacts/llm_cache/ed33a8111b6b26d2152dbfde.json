@@ -1,0 +1,16 @@
+{
+  "content": "{\"refuse\":false,\"claims\":[{\"text\":\"Topography heights are in micrometres, and the measured unworn region is set to zero.\",\"citations\":[\"prov_units\",\"readme_topography\"],\"data\":[]},{\"text\":\"Because the unworn region is zero, negative values measure depth below the original surface.\",\"citations\":[\"readme_topography\"],\"data\":[]},{\"text\":\"The reported depth is therefore the material missing below the original surface.\",\"citations\":[\"prov_units\"],\"data\":[]}]}",
+  "model": "deepseek-chat",
+  "request_hash": "ed33a8111b6b26d2152dbfde",
+  "created_at": "2026-11-30T15:46:23Z",
+  "usage": {
+    "prompt_tokens": 500,
+    "completion_tokens": 114,
+    "total_tokens": 614,
+    "prompt_tokens_details": {
+      "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 372
+  }
+}

@@ -22,5 +22,11 @@
     "routing": 41,
     "violations": 6,
     "refusal_correct": 6
+  },
+  "plan_verify_synthesis": {
+    "evidence_complete": 40,
+    "routing": 41,
+    "violations": 3,
+    "refusal_correct": 6
   }
 }

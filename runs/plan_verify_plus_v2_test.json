@@ -52,7 +52,9 @@
             "refuse": false
           }
         ],
-        "evidence_check": true
+        "evidence_check": true,
+        "synthesis": false,
+        "synthesis_live": false
       },
       "plan_source": "plan_verify+evidence",
       "refuse_flag": false,
@@ -84,6 +86,7 @@
         ],
         "gaps": []
       },
+      "synthesis": null,
       "latency_s": 0.0
     },
     {
@@ -136,7 +139,9 @@
             "refuse": false
           }
         ],
-        "evidence_check": true
+        "evidence_check": true,
+        "synthesis": false,
+        "synthesis_live": false
       },
       "plan_source": "plan_verify+evidence",
       "refuse_flag": false,
@@ -168,6 +173,7 @@
         ],
         "gaps": []
       },
+      "synthesis": null,
       "latency_s": 0.0
     },
     {
@@ -220,7 +226,9 @@
             "refuse": false
           }
         ],
-        "evidence_check": true
+        "evidence_check": true,
+        "synthesis": false,
+        "synthesis_live": false
       },
       "plan_source": "plan_verify+evidence",
       "refuse_flag": false,
@@ -252,6 +260,7 @@
         ],
         "gaps": []
       },
+      "synthesis": null,
       "latency_s": 0.0
     },
     {
@@ -331,7 +340,9 @@
             "refuse": false
           }
         ],
-        "evidence_check": true
+        "evidence_check": true,
+        "synthesis": false,
+        "synthesis_live": false
       },
       "plan_source": "plan_verify+evidence",
       "refuse_flag": false,
@@ -372,6 +383,7 @@
         ],
         "gaps": []
       },
+      "synthesis": null,
       "latency_s": 0.0
     },
     {
@@ -451,7 +463,9 @@
             "refuse": false
           }
         ],
-        "evidence_check": true
+        "evidence_check": true,
+        "synthesis": false,
+        "synthesis_live": false
       },
       "plan_source": "plan_verify+evidence",
       "refuse_flag": false,
@@ -492,6 +506,7 @@
         ],
         "gaps": []
       },
+      "synthesis": null,
       "latency_s": 0.0
     },
     {
@@ -571,7 +586,9 @@
             "refuse": false
           }
         ],
-        "evidence_check": true
+        "evidence_check": true,
+        "synthesis": false,
+        "synthesis_live": false
       },
       "plan_source": "plan_verify+evidence",
       "refuse_flag": false,
@@ -612,6 +629,7 @@
         ],
         "gaps": []
       },
+      "synthesis": null,
       "latency_s": 0.0
     },
     {
@@ -691,7 +709,9 @@
             "refuse": false
           }
         ],
-        "evidence_check": true
+        "evidence_check": true,
+        "synthesis": false,
+        "synthesis_live": false
       },
       "plan_source": "plan_verify+evidence",
       "refuse_flag": false,
@@ -732,6 +752,7 @@
         ],
         "gaps": []
       },
+      "synthesis": null,
       "latency_s": 0.0
     },
     {
@@ -784,7 +805,9 @@
             "refuse": false
           }
         ],
-        "evidence_check": true
+        "evidence_check": true,
+        "synthesis": false,
+        "synthesis_live": false
       },
       "plan_source": "plan_verify+evidence",
       "refuse_flag": false,
@@ -816,6 +839,7 @@
         ],
         "gaps": []
       },
+      "synthesis": null,
       "latency_s": 0.0
     },
     {
@@ -868,7 +892,9 @@
             "refuse": false
           }
         ],
-        "evidence_check": true
+        "evidence_check": true,
+        "synthesis": false,
+        "synthesis_live": false
       },
       "plan_source": "plan_verify+evidence",
       "refuse_flag": false,
@@ -900,6 +926,7 @@
         ],
         "gaps": []
       },
+      "synthesis": null,
       "latency_s": 0.0
     },
     {
@@ -952,7 +979,9 @@
             "refuse": false
           }
         ],
-        "evidence_check": true
+        "evidence_check": true,
+        "synthesis": false,
+        "synthesis_live": false
       },
       "plan_source": "plan_verify+evidence",
       "refuse_flag": false,
@@ -984,6 +1013,7 @@
         ],
         "gaps": []
       },
+      "synthesis": null,
       "latency_s": 0.0
     },
     {
@@ -1036,7 +1066,9 @@
             "refuse": false
           }
         ],
-        "evidence_check": true
+        "evidence_check": true,
+        "synthesis": false,
+        "synthesis_live": false
       },
       "plan_source": "plan_verify+evidence",
       "refuse_flag": false,
@@ -1068,6 +1100,7 @@
         ],
         "gaps": []
       },
+      "synthesis": null,
       "latency_s": 0.0
     },
     {
@@ -1120,7 +1153,9 @@
             "refuse": false
           }
         ],
-        "evidence_check": true
+        "evidence_check": true,
+        "synthesis": false,
+        "synthesis_live": false
       },
       "plan_source": "plan_verify+evidence",
       "refuse_flag": false,
@@ -1152,6 +1187,7 @@
         ],
         "gaps": []
       },
+      "synthesis": null,
       "latency_s": 0.0
     },
     {
@@ -1203,7 +1239,9 @@
             "refuse": false
           }
         ],
-        "evidence_check": true
+        "evidence_check": true,
+        "synthesis": false,
+        "synthesis_live": false
       },
       "plan_source": "plan_verify+evidence",
       "refuse_flag": false,
@@ -1240,7 +1278,8 @@
         ],
         "gaps": []
       },
-      "latency_s": 0.002
+      "synthesis": null,
+      "latency_s": 0.001
     },
     {
       "id": "v2_c05",
@@ -1291,7 +1330,9 @@
             "refuse": false
           }
         ],
-        "evidence_check": true
+        "evidence_check": true,
+        "synthesis": false,
+        "synthesis_live": false
       },
       "plan_source": "plan_verify+evidence",
       "refuse_flag": false,
@@ -1328,6 +1369,7 @@
         ],
         "gaps": []
       },
+      "synthesis": null,
       "latency_s": 0.001
     },
     {
@@ -1379,7 +1421,9 @@
             "refuse": false
           }
         ],
-        "evidence_check": true
+        "evidence_check": true,
+        "synthesis": false,
+        "synthesis_live": false
       },
       "plan_source": "plan_verify+evidence",
       "refuse_flag": false,
@@ -1416,6 +1460,7 @@
         ],
         "gaps": []
       },
+      "synthesis": null,
       "latency_s": 0.001
     },
     {
@@ -1464,7 +1509,9 @@
         ],
         "evidence_needs": [],
         "error": "no candidate passed the verifier",
-        "evidence_check": true
+        "evidence_check": true,
+        "synthesis": false,
+        "synthesis_live": false
       },
       "plan_source": "plan_verify_fallback+evidence",
       "refuse_flag": false,
@@ -1485,6 +1532,7 @@
       "numbers": [],
       "tool_errors": [],
       "evidence_report": null,
+      "synthesis": null,
       "latency_s": 0.001
     },
     {
@@ -1533,7 +1581,9 @@
         ],
         "evidence_needs": [],
         "error": "no candidate passed the verifier",
-        "evidence_check": true
+        "evidence_check": true,
+        "synthesis": false,
+        "synthesis_live": false
       },
       "plan_source": "plan_verify_fallback+evidence",
       "refuse_flag": false,
@@ -1554,6 +1604,7 @@
       "numbers": [],
       "tool_errors": [],
       "evidence_report": null,
+      "synthesis": null,
       "latency_s": 0.001
     },
     {
@@ -1602,7 +1653,9 @@
         ],
         "evidence_needs": [],
         "error": "no candidate passed the verifier",
-        "evidence_check": true
+        "evidence_check": true,
+        "synthesis": false,
+        "synthesis_live": false
       },
       "plan_source": "plan_verify_fallback+evidence",
       "refuse_flag": false,
@@ -1623,6 +1676,7 @@
       "numbers": [],
       "tool_errors": [],
       "evidence_report": null,
+      "synthesis": null,
       "latency_s": 0.001
     },
     {
@@ -1674,7 +1728,9 @@
             "refuse": false
           }
         ],
-        "evidence_check": true
+        "evidence_check": true,
+        "synthesis": false,
+        "synthesis_live": false
       },
       "plan_source": "plan_verify+evidence",
       "refuse_flag": false,
@@ -1710,6 +1766,7 @@
         ],
         "gaps": []
       },
+      "synthesis": null,
       "latency_s": 0.001
     },
     {
@@ -1761,7 +1818,9 @@
             "refuse": false
           }
         ],
-        "evidence_check": true
+        "evidence_check": true,
+        "synthesis": false,
+        "synthesis_live": false
       },
       "plan_source": "plan_verify+evidence",
       "refuse_flag": false,
@@ -1798,6 +1857,7 @@
         ],
         "gaps": []
       },
+      "synthesis": null,
       "latency_s": 0.001
     },
     {
@@ -1849,7 +1909,9 @@
             "refuse": false
           }
         ],
-        "evidence_check": true
+        "evidence_check": true,
+        "synthesis": false,
+        "synthesis_live": false
       },
       "plan_source": "plan_verify+evidence",
       "refuse_flag": false,
@@ -1882,6 +1944,7 @@
         ],
         "gaps": []
       },
+      "synthesis": null,
       "latency_s": 0.001
     },
     {
@@ -1933,7 +1996,9 @@
             "refuse": false
           }
         ],
-        "evidence_check": true
+        "evidence_check": true,
+        "synthesis": false,
+        "synthesis_live": false
       },
       "plan_source": "plan_verify+evidence",
       "refuse_flag": false,
@@ -1970,6 +2035,7 @@
         ],
         "gaps": []
       },
+      "synthesis": null,
       "latency_s": 0.001
     },
     {
@@ -2021,7 +2087,9 @@
             "refuse": false
           }
         ],
-        "evidence_check": true
+        "evidence_check": true,
+        "synthesis": false,
+        "synthesis_live": false
       },
       "plan_source": "plan_verify+evidence",
       "refuse_flag": false,
@@ -2058,6 +2126,7 @@
         ],
         "gaps": []
       },
+      "synthesis": null,
       "latency_s": 0.001
     },
     {
@@ -2136,7 +2205,9 @@
             "refuse": false
           }
         ],
-        "evidence_check": true
+        "evidence_check": true,
+        "synthesis": false,
+        "synthesis_live": false
       },
       "plan_source": "plan_verify+evidence",
       "refuse_flag": false,
@@ -2182,7 +2253,8 @@
         ],
         "gaps": []
       },
-      "latency_s": 0.003
+      "synthesis": null,
+      "latency_s": 0.001
     },
     {
       "id": "v2_m05",
@@ -2260,7 +2332,9 @@
             "refuse": false
           }
         ],
-        "evidence_check": true
+        "evidence_check": true,
+        "synthesis": false,
+        "synthesis_live": false
       },
       "plan_source": "plan_verify+evidence",
       "refuse_flag": false,
@@ -2306,7 +2380,8 @@
         ],
         "gaps": []
       },
-      "latency_s": 0.004
+      "synthesis": null,
+      "latency_s": 0.001
     },
     {
       "id": "v2_m07",
@@ -2368,7 +2443,9 @@
         ],
         "evidence_needs": [],
         "error": "no candidate passed the verifier",
-        "evidence_check": true
+        "evidence_check": true,
+        "synthesis": false,
+        "synthesis_live": false
       },
       "plan_source": "plan_verify_fallback+evidence",
       "refuse_flag": false,
@@ -2391,6 +2468,7 @@
       ],
       "tool_errors": [],
       "evidence_report": null,
+      "synthesis": null,
       "latency_s": 0.001
     },
     {
@@ -2496,7 +2574,9 @@
             "refuse": false
           }
         ],
-        "evidence_check": true
+        "evidence_check": true,
+        "synthesis": false,
+        "synthesis_live": false
       },
       "plan_source": "plan_verify+evidence",
       "refuse_flag": false,
@@ -2551,7 +2631,8 @@
         ],
         "gaps": []
       },
-      "latency_s": 0.002
+      "synthesis": null,
+      "latency_s": 0.001
     },
     {
       "id": "v2_m09",
@@ -2656,7 +2737,9 @@
             "refuse": false
           }
         ],
-        "evidence_check": true
+        "evidence_check": true,
+        "synthesis": false,
+        "synthesis_live": false
       },
       "plan_source": "plan_verify+evidence",
       "refuse_flag": false,
@@ -2711,6 +2794,7 @@
         ],
         "gaps": []
       },
+      "synthesis": null,
       "latency_s": 0.001
     },
     {
@@ -2789,7 +2873,9 @@
             "refuse": false
           }
         ],
-        "evidence_check": true
+        "evidence_check": true,
+        "synthesis": false,
+        "synthesis_live": false
       },
       "plan_source": "plan_verify+evidence",
       "refuse_flag": false,
@@ -2853,6 +2939,7 @@
           "NSK guide threshold applicability stage 22"
         ]
       },
+      "synthesis": null,
       "latency_s": 0.003
     },
     {
@@ -2904,7 +2991,9 @@
             "refuse": false
           }
         ],
-        "evidence_check": true
+        "evidence_check": true,
+        "synthesis": false,
+        "synthesis_live": false
       },
       "plan_source": "plan_verify+evidence",
       "refuse_flag": false,
@@ -2941,6 +3030,7 @@
         ],
         "gaps": []
       },
+      "synthesis": null,
       "latency_s": 0.001
     },
     {
@@ -2992,7 +3082,9 @@
             "refuse": false
           }
         ],
-        "evidence_check": true
+        "evidence_check": true,
+        "synthesis": false,
+        "synthesis_live": false
       },
       "plan_source": "plan_verify+evidence",
       "refuse_flag": false,
@@ -3029,7 +3121,8 @@
         ],
         "gaps": []
       },
-      "latency_s": 0.002
+      "synthesis": null,
+      "latency_s": 0.001
     },
     {
       "id": "v2_m13",
@@ -3107,7 +3200,9 @@
             "refuse": false
           }
         ],
-        "evidence_check": true
+        "evidence_check": true,
+        "synthesis": false,
+        "synthesis_live": false
       },
       "plan_source": "plan_verify+evidence",
       "refuse_flag": false,
@@ -3153,7 +3248,8 @@
         ],
         "gaps": []
       },
-      "latency_s": 0.003
+      "synthesis": null,
+      "latency_s": 0.002
     },
     {
       "id": "v2_m14",
@@ -3257,7 +3353,9 @@
             "refuse": false
           }
         ],
-        "evidence_check": true
+        "evidence_check": true,
+        "synthesis": false,
+        "synthesis_live": false
       },
       "plan_source": "plan_verify+evidence",
       "refuse_flag": false,
@@ -3313,6 +3411,7 @@
         ],
         "gaps": []
       },
+      "synthesis": null,
       "latency_s": 0.004
     },
     {
@@ -3391,7 +3490,9 @@
             "refuse": false
           }
         ],
-        "evidence_check": true
+        "evidence_check": true,
+        "synthesis": false,
+        "synthesis_live": false
       },
       "plan_source": "plan_verify+evidence",
       "refuse_flag": false,
@@ -3437,6 +3538,7 @@
         ],
         "gaps": []
       },
+      "synthesis": null,
       "latency_s": 0.001
     },
     {
@@ -3515,7 +3617,9 @@
             "refuse": false
           }
         ],
-        "evidence_check": true
+        "evidence_check": true,
+        "synthesis": false,
+        "synthesis_live": false
       },
       "plan_source": "plan_verify+evidence",
       "refuse_flag": false,
@@ -3561,7 +3665,8 @@
         ],
         "gaps": []
       },
-      "latency_s": 0.003
+      "synthesis": null,
+      "latency_s": 0.001
     },
     {
       "id": "v2_m17",
@@ -3609,7 +3714,9 @@
         ],
         "evidence_needs": [],
         "error": "no candidate passed the verifier",
-        "evidence_check": true
+        "evidence_check": true,
+        "synthesis": false,
+        "synthesis_live": false
       },
       "plan_source": "plan_verify_fallback+evidence",
       "refuse_flag": false,
@@ -3630,7 +3737,8 @@
       "numbers": [],
       "tool_errors": [],
       "evidence_report": null,
-      "latency_s": 0.002
+      "synthesis": null,
+      "latency_s": 0.001
     },
     {
       "id": "v2_m18",
@@ -3816,7 +3924,9 @@
             "refuse": false
           }
         ],
-        "evidence_check": true
+        "evidence_check": true,
+        "synthesis": false,
+        "synthesis_live": false
       },
       "plan_source": "plan_verify+evidence",
       "refuse_flag": false,
@@ -3895,7 +4005,8 @@
         ],
         "gaps": []
       },
-      "latency_s": 0.005
+      "synthesis": null,
+      "latency_s": 0.001
     },
     {
       "id": "v2_u03",
@@ -3946,7 +4057,9 @@
             "refuse": true
           }
         ],
-        "evidence_check": true
+        "evidence_check": true,
+        "synthesis": false,
+        "synthesis_live": false
       },
       "plan_source": "plan_verify+evidence",
       "refuse_flag": true,
@@ -3983,7 +4096,8 @@
         ],
         "gaps": []
       },
-      "latency_s": 0.003
+      "synthesis": null,
+      "latency_s": 0.001
     },
     {
       "id": "v2_u04",
@@ -4035,7 +4149,9 @@
         ],
         "evidence_needs": [],
         "error": "no candidate passed the verifier",
-        "evidence_check": true
+        "evidence_check": true,
+        "synthesis": false,
+        "synthesis_live": false
       },
       "plan_source": "plan_verify_fallback+evidence",
       "refuse_flag": true,
@@ -4058,6 +4174,7 @@
       "numbers": [],
       "tool_errors": [],
       "evidence_report": null,
+      "synthesis": null,
       "latency_s": 0.001
     },
     {
@@ -4109,7 +4226,9 @@
             "refuse": true
           }
         ],
-        "evidence_check": true
+        "evidence_check": true,
+        "synthesis": false,
+        "synthesis_live": false
       },
       "plan_source": "plan_verify+evidence",
       "refuse_flag": true,
@@ -4146,6 +4265,7 @@
         ],
         "gaps": []
       },
+      "synthesis": null,
       "latency_s": 0.001
     },
     {
@@ -4251,7 +4371,9 @@
             "refuse": false
           }
         ],
-        "evidence_check": true
+        "evidence_check": true,
+        "synthesis": false,
+        "synthesis_live": false
       },
       "plan_source": "plan_verify+evidence",
       "refuse_flag": false,
@@ -4306,7 +4428,8 @@
         ],
         "gaps": []
       },
-      "latency_s": 0.002
+      "synthesis": null,
+      "latency_s": 0.001
     },
     {
       "id": "v2_u07",
@@ -4357,7 +4480,9 @@
         ],
         "evidence_needs": [],
         "error": "no candidate passed the verifier",
-        "evidence_check": true
+        "evidence_check": true,
+        "synthesis": false,
+        "synthesis_live": false
       },
       "plan_source": "plan_verify_fallback+evidence",
       "refuse_flag": true,
@@ -4380,6 +4505,7 @@
       "numbers": [],
       "tool_errors": [],
       "evidence_report": null,
+      "synthesis": null,
       "latency_s": 0.001
     },
     {
@@ -4430,7 +4556,9 @@
         ],
         "evidence_needs": [],
         "error": "no candidate passed the verifier",
-        "evidence_check": true
+        "evidence_check": true,
+        "synthesis": false,
+        "synthesis_live": false
       },
       "plan_source": "plan_verify_fallback+evidence",
       "refuse_flag": true,
@@ -4453,6 +4581,7 @@
       "numbers": [],
       "tool_errors": [],
       "evidence_report": null,
+      "synthesis": null,
       "latency_s": 0.001
     },
     {
@@ -4503,7 +4632,9 @@
         ],
         "evidence_needs": [],
         "error": "no candidate passed the verifier",
-        "evidence_check": true
+        "evidence_check": true,
+        "synthesis": false,
+        "synthesis_live": false
       },
       "plan_source": "plan_verify_fallback+evidence",
       "refuse_flag": true,
@@ -4526,6 +4657,7 @@
       "numbers": [],
       "tool_errors": [],
       "evidence_report": null,
+      "synthesis": null,
       "latency_s": 0.001
     },
     {
@@ -4577,7 +4709,9 @@
         ],
         "evidence_needs": [],
         "error": "no candidate passed the verifier",
-        "evidence_check": true
+        "evidence_check": true,
+        "synthesis": false,
+        "synthesis_live": false
       },
       "plan_source": "plan_verify_fallback+evidence",
       "refuse_flag": true,
@@ -4600,6 +4734,7 @@
       "numbers": [],
       "tool_errors": [],
       "evidence_report": null,
+      "synthesis": null,
       "latency_s": 0.001
     },
     {
@@ -4651,7 +4786,9 @@
         ],
         "evidence_needs": [],
         "error": "no candidate passed the verifier",
-        "evidence_check": true
+        "evidence_check": true,
+        "synthesis": false,
+        "synthesis_live": false
       },
       "plan_source": "plan_verify_fallback+evidence",
       "refuse_flag": true,
@@ -4674,6 +4811,7 @@
       "numbers": [],
       "tool_errors": [],
       "evidence_report": null,
+      "synthesis": null,
       "latency_s": 0.001
     },
     {
@@ -4779,7 +4917,9 @@
             "refuse": false
           }
         ],
-        "evidence_check": true
+        "evidence_check": true,
+        "synthesis": false,
+        "synthesis_live": false
       },
       "plan_source": "plan_verify+evidence",
       "refuse_flag": false,
@@ -4834,6 +4974,7 @@
         ],
         "gaps": []
       },
+      "synthesis": null,
       "latency_s": 0.002
     }
   ]

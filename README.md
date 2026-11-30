@@ -18,8 +18,9 @@ The agent is deliberately narrow: an LLM proposes a **tool plan**; a determinist
 | B direct LLM | 30/47 (63.8%) | [0.49, 0.76] | 35/47 | 11 | 0/10 | 1.5 |
 | C plan+verify | 39/47 (83.0%) | [0.70, 0.91] | 41/47 | 6 | 6/10 | 1.6 |
 | C+ plan+verify+evidence check | 39/47 (83.0%) | [0.70, 0.91] | 41/47 | 6 | 6/10 | 1.6 |
+| D C retrieval + grounded synthesis | **40/47 (85.1%)** | [0.72, 0.93] | 41/47 | **3** | 6/10 | 1.6 |
 
-Paired McNemar: A vs C+ p = 0.289 (2 vs 6 discordant); B vs C+ p = 0.004 (0 vs 9). Plan+verify is **19 points above direct LLM selection** and **8.5 points above the rule baseline**, but the latter is not significant at n=47. The post-retrieval check (C+) added no evidence on this split: its coverage test accepted C's retrieved cards, so C and C+ are identical here. That is reported as a finding, not hidden.
+Paired McNemar: A vs D p = 0.180 (2 vs 7 discordant); B vs D p = 0.002 (0 vs 10); C vs D p = 1.000 (0 vs 1). D is **10 points above direct LLM selection** and **6 points above the rule baseline**; the latter is not significant at n=47. Its main gain is reliability: evidence violations fall from 6 (C) and 7 (rule) to **3 (D)**, because every synthesised claim must carry a retrieved citation or data line whose numbers are checked. D is applied only when C's plan does not refuse and at least one document was retrieved; otherwise C's template/refusal is kept. The post-retrieval check (C+) added no evidence on this split: its coverage test accepted C's retrieved cards, so C and C+ are identical here. That is reported as a finding, not hidden.
 
 The remaining failures are retrieval/composition failures: inspection-count wording (29 vs 30), a guide-scope question where the stage number dominates the query, and 95 h/245 h bracket questions that need the boundary card plus the release table. Full failure tables are in `results/summary_v2.md`.
 
@@ -40,6 +41,8 @@ Live generation used `deepseek-chat` at about 0.86 s/question (B) and 1.4 s/ques
 | `src/agents/direct.py` | B: one LLM call for a tool plan |
 | `src/agents/plan_verify.py` | C: structured evidence needs + up to two candidate plans + verifier |
 | `src/agents/evidence.py` | Post-retrieval coverage, targeted repair and per-need card selection |
+| `src/agents/synthesis.py` | D: grounded synthesis + claim verification (citations and numbers) |
+| `src/agents/plan_verify_synthesis.py` | D strategy: C's plan + grounded synthesis |
 | `src/agents/verifier.py` | R1–R6 plan checks |
 | `src/answer.py` | Executes a plan and builds an extractive, citation-bearing answer |
 | `src/score.py` | Deterministic scoring: behaviour, value, required sources, keywords, routing, violations |
@@ -57,7 +60,7 @@ python scripts/smoke_test.py     # tool checks
 bash scripts/reproduce.sh        # main table from cached plans
 ```
 
-`scripts/reproduce.sh` runs A, B, C and C+ on the v2 test split, re-scores them, rebuilds `results/summary_v2.md`, and ends with `OK: reproduced v2 counts match expected_results_v2.json`. It needs no API key and no network.
+`scripts/reproduce.sh` runs A, B, C, C+ and D on the v2 test split, re-scores them, rebuilds `results/summary_v2.md`, and ends with `OK: reproduced v2 counts match expected_results_v2.json`. It needs no API key and no network. D reuses C's exact plans (`--plans`), so the comparison isolates answer composition.
 
 ## LLM mode (development only)
 
@@ -86,7 +89,8 @@ Live calls write a cache entry keyed by the SHA-256 of the provider, endpoint an
 
 1. A stricter coverage test for C+: the current acceptance rule is too lenient, so the repair loop never fires. The next version should require a distinctive-term match, not just a token overlap.
 2. A genuinely held-out v3 test after that change; v2_test has now been used for diagnosis and is treated as validation.
-3. IEEE two-column report (8 pages) with this repository linked in the abstract, plus a figure by question type.
+3. A v3 held-out test after the next change; v2_test is now validation.
+4. IEEE two-column report (8 pages) with this repository linked in the abstract, plus a figure by question type.
 
 ## Licence and disclosure
 

@@ -11,9 +11,12 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
 
 from src.answer import build
-from src.agents import direct, plan_verify, plan_verify_plus, rule
+from src.agents import direct, plan_verify, plan_verify_plus, plan_verify_synthesis, rule
 
-STRATEGIES = {"rule": rule, "direct": direct, "plan_verify": plan_verify, "plan_verify_plus": plan_verify_plus}
+STRATEGIES = {
+    "rule": rule, "direct": direct, "plan_verify": plan_verify,
+    "plan_verify_plus": plan_verify_plus, "plan_verify_synthesis": plan_verify_synthesis,
+}
 
 
 def load_questions(split: str) -> list[dict]:
@@ -44,7 +47,9 @@ def main() -> int:
         t0 = time.time()
         if args.plans:
             plan = dict(plan_map[q["id"]])
-            plan["evidence_check"] = True
+            plan["evidence_check"] = args.strategy == "plan_verify_plus"
+            plan["synthesis"] = args.strategy == "plan_verify_synthesis"
+            plan["synthesis_live"] = args.live
             plan["source"] = plan.get("source", "plan_verify") + "+evidence"
         else:
             plan = strategy.plan(q["question"], live=args.live) if args.strategy != "rule" else strategy.plan(q["question"])
@@ -68,6 +73,7 @@ def main() -> int:
                 "numbers": answer["numbers"],
                 "tool_errors": answer["tool_errors"],
                 "evidence_report": answer.get("evidence_report"),
+                "synthesis": answer.get("synthesis"),
                 "latency_s": round(time.time() - t0, 3),
             }
         )

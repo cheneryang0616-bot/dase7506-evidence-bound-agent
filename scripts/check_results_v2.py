@@ -7,7 +7,7 @@ ROOT = Path(__file__).resolve().parents[1]
 summary = json.loads((ROOT / "results" / "summary_v2.json").read_text(encoding="utf-8"))
 expected = json.loads((ROOT / "expected_results_v2.json").read_text(encoding="utf-8"))
 problems = []
-for strategy in ("rule", "direct", "plan_verify", "plan_verify_plus"):
+for strategy in ("rule", "direct", "plan_verify", "plan_verify_plus", "plan_verify_synthesis"):
     for key in ("evidence_complete", "routing", "violations", "refusal_correct"):
         if summary[strategy][key] != expected[strategy][key]:
             problems.append(f"{strategy}.{key}: got {summary[strategy][key]}, expected {expected[strategy][key]}")

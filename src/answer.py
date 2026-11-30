@@ -2,6 +2,7 @@
 from __future__ import annotations
 
 from .agents import evidence
+from .agents.synthesis import synthesize, verify_claims
 from .tools import ToolError, query_depth, search_docs
 
 
@@ -74,6 +75,36 @@ def build(question: str, plan_result: dict) -> dict:
     else:
         conclusion = "Cannot answer from the available evidence."
 
+    synthesis_meta = None
+    primary_override = None
+    if plan_result.get("synthesis") and not refuse and docs:
+        synth = synthesize(question, docs, data, live=bool(plan_result.get("synthesis_live")))
+        supported, rejected = verify_claims(synth.get("claims", []), docs, data)
+        synthesis_meta = {
+            "refuse": synth.get("refuse"),
+            "supported": len(supported),
+            "rejected": rejected,
+            "error": synth.get("error"),
+        }
+        if synth.get("error"):
+            missing.append(f"synthesis failed: {synth['error']}")
+        elif synth.get("refuse") or not supported:
+            refuse = True
+            conclusion = "Cannot answer from the available evidence. " + " ".join(
+                c["text"] for c in supported
+            )
+            missing.extend(f"unsupported claim: {r['text']} ({r['reason']})" for r in rejected)
+            if not supported and not rejected:
+                missing.append("no grounded claim was produced")
+        else:
+            conclusion = " ".join(c["text"] for c in supported)
+            primary_override = []
+            for c in supported:
+                for cid in c["citations"]:
+                    if cid not in primary_override:
+                        primary_override.append(cid)
+            missing.extend(f"unsupported claim: {r['text']} ({r['reason']})" for r in rejected)
+
     if refuse:
         conclusion = "Cannot answer from the available evidence. " + conclusion
         if not missing:
@@ -90,9 +121,10 @@ def build(question: str, plan_result: dict) -> dict:
         "answer": "\n".join(body),
         "conclusion": conclusion,
         "citations": [d["chunk_id"] for d in docs],
-        "primary_citations": [d["chunk_id"] for d in top_docs],
+        "primary_citations": primary_override if primary_override is not None else [d["chunk_id"] for d in top_docs],
         "numbers": numbers,
         "tool_errors": errors,
         "missing": missing,
         "evidence_report": evidence_report,
+        "synthesis": synthesis_meta,
     }

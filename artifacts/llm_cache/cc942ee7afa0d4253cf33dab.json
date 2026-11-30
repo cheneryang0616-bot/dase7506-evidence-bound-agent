@@ -1,0 +1,16 @@
+{
+  "content": "{\"refuse\":true,\"claims\":[{\"text\":\"The evidence does not include a p99 depth value for stage 3; only stage 22 p99 = 7.43 um is supplied in the data, and the cited cards describe provenance and stage timing rather than stage 3 percentile depths.\",\"citations\":[\"prov_distribution\",\"readme_time\",\"prov_stage1\"]}]}",
+  "model": "deepseek-chat",
+  "request_hash": "cc942ee7afa0d4253cf33dab",
+  "created_at": "2026-11-30T15:46:53Z",
+  "usage": {
+    "prompt_tokens": 466,
+    "completion_tokens": 81,
+    "total_tokens": 547,
+    "prompt_tokens_details": {
+      "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 338
+  }
+}

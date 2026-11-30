@@ -1,0 +1,16 @@
+{
+  "content": "{\"refuse\":false,\"claims\":[{\"text\":\"The NSK guide addresses general rolling bearings in industrial machines and does not describe the ball-ring specimen, its load, speed or lubrication, so it cannot supply a specimen-specific limit.\",\"citations\":[\"nsk_scope\"],\"data\":[]},{\"text\":\"The guide gives no universal replacement threshold and states that evaluation standards must be determined for the application.\",\"citations\":[\"nsk_vibration\"],\"data\":[]},{\"text\":\"The companion paper does not define a failure threshold for maintenance decisions.\",\"citations\":[\"paper_scope\"],\"data\":[]},{\"text\":\"The stage 22 p99 value of 7.43 um is a distribution-level statistic, which is the only kind of statistic comparable across stages.\",\"citations\":[\"prov_distribution\"],\"data\":[\"stage 22 p99 = 7.43 um\"]}]}",
+  "model": "deepseek-chat",
+  "request_hash": "eda3e4ea801a45914febe56e",
+  "created_at": "2026-11-30T15:46:41Z",
+  "usage": {
+    "prompt_tokens": 613,
+    "completion_tokens": 186,
+    "total_tokens": 799,
+    "prompt_tokens_details": {
+      "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 485
+  }
+}

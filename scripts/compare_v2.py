@@ -8,8 +8,10 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 RESULTS = ROOT / "results"
-STRATS = ("rule", "direct", "plan_verify", "plan_verify_plus")
-NAMES = {"rule": "A rule", "direct": "B direct LLM", "plan_verify": "C plan+verify", "plan_verify_plus": "C+ plan+verify+evidence check"}
+STRATS = ("rule", "direct", "plan_verify", "plan_verify_plus", "plan_verify_synthesis")
+NAMES = {"rule": "A rule", "direct": "B direct LLM", "plan_verify": "C plan+verify",
+         "plan_verify_plus": "C+ plan+verify+evidence check",
+         "plan_verify_synthesis": "D C retrieval + grounded synthesis"}
 
 
 def load(s: str) -> dict:
@@ -47,7 +49,9 @@ def main() -> int:
 
     lines += ["\n## Paired comparisons (evidence-complete)\n",
               "| Comparison | Both | First only | Second only | McNemar exact p |", "|---|---|---|---|---|"]
-    pairs = [("rule", "plan_verify_plus"), ("direct", "plan_verify_plus"), ("plan_verify", "plan_verify_plus"), ("rule", "plan_verify")]
+    pairs = [("rule", "plan_verify_synthesis"), ("direct", "plan_verify_synthesis"),
+             ("plan_verify", "plan_verify_synthesis"), ("rule", "plan_verify_plus"),
+             ("plan_verify", "plan_verify_plus")]
     for a, b in pairs:
         pa = {r["id"]: r["evidence_complete"] for r in runs[a]["rows"]}
         pb = {r["id"]: r["evidence_complete"] for r in runs[b]["rows"]}

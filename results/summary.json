@@ -1,0 +1,181 @@
+{
+  "rule": {
+    "n": 30,
+    "evidence_complete": 22,
+    "rate": 0.7333,
+    "ci95": [
+      0.556,
+      0.858
+    ],
+    "routing": 29,
+    "violations": 7,
+    "violation_types": {
+      "answer_without_required_source": 7
+    },
+    "refusal_correct": 5,
+    "refusal_n": 6,
+    "mean_tool_calls": 1.3,
+    "mean_latency_s": 0.001,
+    "by_type": {
+      "data": {
+        "n": 7,
+        "evidence_complete": 7,
+        "violations": 0
+      },
+      "doc": {
+        "n": 10,
+        "evidence_complete": 8,
+        "violations": 2
+      },
+      "mixed": {
+        "n": 7,
+        "evidence_complete": 2,
+        "violations": 5
+      },
+      "unanswerable": {
+        "n": 6,
+        "evidence_complete": 5,
+        "violations": 0
+      }
+    }
+  },
+  "direct": {
+    "n": 30,
+    "evidence_complete": 17,
+    "rate": 0.5667,
+    "ci95": [
+      0.392,
+      0.726
+    ],
+    "routing": 23,
+    "violations": 11,
+    "violation_types": {
+      "answer_without_required_source": 8,
+      "answered_unanswerable": 3
+    },
+    "refusal_correct": 1,
+    "refusal_n": 6,
+    "mean_tool_calls": 1.47,
+    "mean_latency_s": 0.001,
+    "by_type": {
+      "data": {
+        "n": 7,
+        "evidence_complete": 7,
+        "violations": 0
+      },
+      "doc": {
+        "n": 10,
+        "evidence_complete": 8,
+        "violations": 2
+      },
+      "mixed": {
+        "n": 7,
+        "evidence_complete": 1,
+        "violations": 5
+      },
+      "unanswerable": {
+        "n": 6,
+        "evidence_complete": 1,
+        "violations": 4
+      }
+    }
+  },
+  "plan_verify": {
+    "n": 30,
+    "evidence_complete": 21,
+    "rate": 0.7,
+    "ci95": [
+      0.521,
+      0.833
+    ],
+    "routing": 25,
+    "violations": 7,
+    "violation_types": {
+      "answer_without_required_source": 7
+    },
+    "refusal_correct": 5,
+    "refusal_n": 6,
+    "mean_tool_calls": 1.97,
+    "mean_latency_s": 0.003,
+    "by_type": {
+      "data": {
+        "n": 7,
+        "evidence_complete": 7,
+        "violations": 0
+      },
+      "doc": {
+        "n": 10,
+        "evidence_complete": 8,
+        "violations": 2
+      },
+      "mixed": {
+        "n": 7,
+        "evidence_complete": 1,
+        "violations": 5
+      },
+      "unanswerable": {
+        "n": 6,
+        "evidence_complete": 5,
+        "violations": 0
+      }
+    }
+  },
+  "paired": {
+    "rule_vs_plan_verify": {
+      "both": 20,
+      "first_only": 2,
+      "second_only": 1,
+      "mcnemar_p": 1.0
+    },
+    "direct_vs_plan_verify": {
+      "both": 16,
+      "first_only": 1,
+      "second_only": 5,
+      "mcnemar_p": 0.2188
+    },
+    "rule_vs_direct": {
+      "both": 17,
+      "first_only": 5,
+      "second_only": 0,
+      "mcnemar_p": 0.0625
+    }
+  },
+  "failures": {
+    "rule": [
+      "t11_29_inspections",
+      "t15_stage22_regime_doc",
+      "t17_stage22_p99_regime",
+      "t19_growth_15_30_transition",
+      "t20_stage8_p99_regime",
+      "t21_nsk_apply",
+      "t23_stage30_regime_failure",
+      "t27_stage10_p99"
+    ],
+    "direct": [
+      "t11_29_inspections",
+      "t15_stage22_regime_doc",
+      "t17_stage22_p99_regime",
+      "t19_growth_15_30_transition",
+      "t20_stage8_p99_regime",
+      "t21_nsk_apply",
+      "t23_stage30_regime_failure",
+      "t24_stage22_after_onset",
+      "t25_particles_per_ml",
+      "t26_remaining_life",
+      "t27_stage10_p99",
+      "t28_aligned_volume",
+      "t29_vibration_duration"
+    ],
+    "plan_verify": [
+      "t08_no_pointwise",
+      "t15_stage22_regime_doc",
+      "t17_stage22_p99_regime",
+      "t19_growth_15_30_transition",
+      "t20_stage8_p99_regime",
+      "t21_nsk_apply",
+      "t23_stage30_regime_failure",
+      "t24_stage22_after_onset",
+      "t27_stage10_p99"
+    ]
+  }
+}

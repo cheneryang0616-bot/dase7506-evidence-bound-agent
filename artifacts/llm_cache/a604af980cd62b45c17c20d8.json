@@ -1,0 +1,16 @@
+{
+  "content": "{\"evidence_needs\":[\"maximum depth value at stage 30 (query_depth stage=30 metric=max)\",\"unit conversion/definition for depth in micrometres (field-definition card via search_docs)\"],\"candidates\":[{\"plan\":[{\"tool\":\"query_depth\",\"args\":{\"stage\":30,\"metric\":\"max\"}},{\"tool\":\"search_docs\",\"args\":{\"query\":\"depth units micrometres field definition\",\"k\":5}}],\"why\":\"Numeric max at stage 30 plus the field-definition card to confirm depth is reported in micrometres and any conversion.\"}]}",
+  "model": "deepseek-chat",
+  "request_hash": "a604af980cd62b45c17c20d8",
+  "created_at": "2026-11-30T15:16:01Z",
+  "usage": {
+    "prompt_tokens": 305,
+    "completion_tokens": 121,
+    "total_tokens": 426,
+    "prompt_tokens_details": {
+      "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 177
+  }
+}

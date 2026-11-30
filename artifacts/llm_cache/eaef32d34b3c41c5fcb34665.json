@@ -1,0 +1,16 @@
+{
+  "content": "{\"evidence_needs\":[\"End-of-test / failure card giving the exact physical failure time of the specimen\",\"Regime card (if failure is tied to a wear regime) to contextualize the failure point\",\"Stage-to-hour table if failure time must be mapped from stage to hours\"],\"candidates\":[{\"plan\":[{\"tool\":\"search_docs\",\"args\":{\"query\":\"end of test physical failure time specimen\",\"k\":5}},{\"tool\":\"search_docs\",\"args\":{\"query\":\"failure regime boundaries stage to hour table\",\"k\":5}}],\"why\":\"Failure questions require the end-of-test card plus any regime card; this pair of searches targets the exact failure time and the regime/stage-hour context needed to interpret it.\"},{\"plan\":[{\"tool\":\"search_docs\",\"args\":{\"query\":\"exact physical failure time specimen end-of-test\",\"k\":8}}],\"why\":\"If the dataset lacks a dedicated regime card, a single broad search may surface the end-of-test card; if no card reports an exact physical failure time, the missing evidence is flagged in evidence_needs.\"}]}",
+  "model": "deepseek-chat",
+  "request_hash": "eaef32d34b3c41c5fcb34665",
+  "created_at": "2026-11-30T15:16:53Z",
+  "usage": {
+    "prompt_tokens": 301,
+    "completion_tokens": 221,
+    "total_tokens": 522,
+    "prompt_tokens_details": {
+      "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 173
+  }
+}

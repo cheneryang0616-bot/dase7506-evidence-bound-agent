@@ -1,0 +1,16 @@
+{
+  "content": "{\"evidence_needs\":[\"stage-to-hour mapping table from the release documentation\",\"confirmation of regime boundaries if stage 18 falls near a regime transition\"],\"candidates\":[{\"plan\":[{\"tool\":\"search_docs\",\"args\":{\"query\":\"stage to hour release table\",\"k\":5}},{\"tool\":\"search_docs\",\"args\":{\"query\":\"regime boundaries stage hour\",\"k\":5}}],\"why\":\"The question asks for a documented stage-to-hour mapping, so search_docs is needed for the release table; a second search checks regime boundaries in case stage 18 is near a transition.\"}]}",
+  "model": "deepseek-chat",
+  "request_hash": "58bd010c0eacae824863a041",
+  "created_at": "2026-11-30T15:16:23Z",
+  "usage": {
+    "prompt_tokens": 303,
+    "completion_tokens": 123,
+    "total_tokens": 426,
+    "prompt_tokens_details": {
+      "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 175
+  }
+}

@@ -1,0 +1,410 @@
+{
+  "strategy": "plan_verify",
+  "split": "dev",
+  "records": [
+    {
+      "id": "d01_p99_stage22",
+      "type": "data",
+      "strategy": "plan_verify",
+      "plan": [
+        {
+          "tool": "query_depth",
+          "args": {
+            "stage": 22,
+            "metric": "p99"
+          }
+        },
+        {
+          "tool": "search_docs",
+          "args": {
+            "query": "wear depth units micrometres field definition",
+            "k": 5
+          }
+        }
+      ],
+      "plan_source": "plan_verify",
+      "refuse_flag": false,
+      "missing": [
+        "p99 wear depth value at stage 22 from query_depth",
+        "unit/field-definition evidence confirming micrometre units for wear depth"
+      ],
+      "plan_error": null,
+      "behavior": "answer",
+      "answer": "Conclusion: Stage 22 (250 h): 99th percentile depth = 7.43 um. Documentation: The provider confirmed that topography heights are in micrometres and that the measured unworn region is set to zero, so the reported depth is the material missing below the original surface.\nData evidence: Stage 22 (250 h): 99th percentile depth = 7.43 um.\nDocumentation: [prov_units] provenance_note §Units and zeroing p.2: \"The provider confirmed that topography heights are in micrometres and that the measured unworn region is set to zero, so the reported depth is the material missing below the original surface.\" | [readme_units] dataset_readme §Fields and units p.1: \"Each vibration file stores 256,000 comma-separated values in g. Each debris CSV stores one line: a total count, five diameter-bin counts for 0-20, 20-40, 40-60, 60-80 and >80 micrometres, and a concentration in percent. The sampling frequency of the vibration files is not stated.\" | [readme_topography] dataset_readme §Topography p.1: \"3D arrays are height maps in micrometres. The unworn region is set to zero, so negative values measure depth below the original surface. There are 29 inspections, from 20 h (stage 2) to 326 h (stage 30).\" | [prov_distribution] provenance_note §What can be compared p.2: \"Because stages are not axially aligned, only distribution-level statistics such as percentile depth are comparable across stages. A pointwise subtraction of two stages is not a valid wear-volume measurement.\" | [readme_scope] dataset_readme §Scope p.1: \"The dataset covers a ball-ring contact unit from a rolling bearing, tested on a self-built rolling friction bench over the full life cycle (326 h). It provides offline worn-surface topography, online vibration signals, and online wear-debris images and statistics.\"\nLimitations: p99 wear depth value at stage 22 from query_depth; unit/field-definition evidence confirming micrometre units for wear depth",
+      "citations": [
+        "prov_units",
+        "readme_units",
+        "readme_topography",
+        "prov_distribution",
+        "readme_scope"
+      ],
+      "numbers": [
+        7.43
+      ],
+      "tool_errors": [],
+      "latency_s": 1.247
+    },
+    {
+      "id": "d02_growth_8_15",
+      "type": "data",
+      "strategy": "plan_verify",
+      "plan": [
+        {
+          "tool": "query_depth",
+          "args": {
+            "stage": 8,
+            "metric": "p99"
+          }
+        },
+        {
+          "tool": "query_depth",
+          "args": {
+            "stage": 15,
+            "metric": "p99"
+          }
+        }
+      ],
+      "plan_source": "plan_verify",
+      "refuse_flag": false,
+      "missing": [
+        "p99 depth at stage 8",
+        "p99 depth at stage 15"
+      ],
+      "plan_error": null,
+      "behavior": "answer",
+      "answer": "Conclusion: Stage 8 (80 h): 99th percentile depth = 4.64 um. Stage 15 (190 h): 99th percentile depth = 5.41 um. Difference between stage 8 and stage 15: +0.77 um.\nData evidence: Stage 8 (80 h): 99th percentile depth = 4.64 um. Stage 15 (190 h): 99th percentile depth = 5.41 um. Difference between stage 8 and stage 15: +0.77 um.\nDocumentation: none.\nLimitations: p99 depth at stage 8; p99 depth at stage 15",
+      "citations": [],
+      "numbers": [
+        4.64,
+        5.41,
+        0.77
+      ],
+      "tool_errors": [],
+      "latency_s": 0.902
+    },
+    {
+      "id": "d03_stop_reason",
+      "type": "doc",
+      "strategy": "plan_verify",
+      "plan": [
+        {
+          "tool": "search_docs",
+          "args": {
+            "query": "experiment stopped 326 h end of test termination reason",
+            "k": 5
+          }
+        },
+        {
+          "tool": "search_docs",
+          "args": {
+            "query": "regime boundaries stage-to-hour table final stage",
+            "k": 5
+          }
+        }
+      ],
+      "plan_source": "plan_verify",
+      "refuse_flag": false,
+      "missing": [
+        "end-of-test card explaining why the experiment stopped at 326 h",
+        "regime card or stage-to-hour table to contextualize the final stage/time",
+        "any failure or termination criteria documented in evidence cards"
+      ],
+      "plan_error": null,
+      "behavior": "answer",
+      "answer": "Conclusion: According to provenance_note §End of test p.2: The test was stopped at 326 h because the vibration amplitude exceeded the sensor range. This is an instrument limit, not a defined physical failure of the specimen. Any remaining-life statement must therefore use a user-defined threshold and cannot treat 326 h as the failure time.\nData evidence: none.\nDocumentation: [prov_stop] provenance_note §End of test p.2: \"The test was stopped at 326 h because the vibration amplitude exceeded the sensor range. This is an instrument limit, not a defined physical failure of the specimen. Any remaining-life statement must therefore use a user-defined threshold and cannot treat 326 h as the failure time.\" | [frozen_table] project_note §Frozen table p.1: \"The project freezes five inspections only: stages 2, 8, 15, 22 and 30, at 20, 80, 190, 250 and 326 h. Other stages are not in the table, and query_depth rejects them rather than interpolating.\" | [paper_design] companion_paper §Experiment p.1: \"The companion study analyses a 326 h rolling-contact wear experiment with 29 successive surface inspections of the raceway. It characterises 3D topography with height-distribution, spatial-organisation and extreme-depression descriptors.\" | [readme_topography] dataset_readme §Topography p.1: \"3D arrays are height maps in micrometres. The unworn region is set to zero, so negative values measure depth below the original surface. There are 29 inspections, from 20 h (stage 2) to 326 h (stage 30).\" | [readme_time] dataset_readme §Stage to time p.1: \"Stage subfolders 1-10 cover 1-10, 11-20, 21-30, ..., 91-100 h; stages 11-16 cover 101-110, 111-130, 131-150, 151-170, 171-190, 191-200 h; stages 17-30 cover 201-205, 206-210, 211-220, ..., 321-326 h. Topography stage k is acquired at the end of that window: stage 2 at 20 h, stage 8 at 80 h, stage 15 at 190 h, stage 22 at 250 h, stage 30 at 326 h. The release table misprints stage 18 as 2210 h; the consistent value i…\" | [paper_scope] companion_paper §Scope p.1: \"The paper reuses the same 326 h experiment and the same specimen. It cannot replace the raw data, cannot provide an independent validation set, and does not define a failure threshold for maintenance decisions.\" | [prov_distribution] provenance_note §What can be compared p.2: \"Because stages are not axially aligned, only distribution-level statistics such as percentile depth are comparable across stages. A pointwise subtraction of two stages is not a valid wear-volume measurement.\" | [prov_stage1] provenance_note §Missing stage 1 p.2: \"Stage 1 topography does not cover the full circumference of the ring; only a partial region was acquired, so it is not included in the 3D release. Analysis starts at stage 2.\"\nLimitations: end-of-test card explaining why the experiment stopped at 326 h; regime card or stage-to-hour table to contextualize the final stage/time; any failure or termination criteria documented in evidence cards",
+      "citations": [
+        "prov_stop",
+        "frozen_table",
+        "paper_design",
+        "readme_topography",
+        "readme_time",
+        "paper_scope",
+        "prov_distribution",
+        "prov_stage1",
+        "readme_scope"
+      ],
+      "numbers": [],
+      "tool_errors": [],
+      "latency_s": 2.249
+    },
+    {
+      "id": "d04_stage22_time",
+      "type": "doc",
+      "strategy": "plan_verify",
+      "plan": [
+        {
+          "tool": "search_docs",
+          "args": {
+            "query": "stage to hour table stage 22 test hour",
+            "k": 5
+          }
+        }
+      ],
+      "plan_source": "plan_verify",
+      "refuse_flag": false,
+      "missing": [
+        "stage-to-hour mapping table from the dataset documentation"
+      ],
+      "plan_error": null,
+      "behavior": "answer",
+      "answer": "Conclusion: According to project_note §Frozen table p.1: The project freezes five inspections only: stages 2, 8, 15, 22 and 30, at 20, 80, 190, 250 and 326 h. Other stages are not in the table, and query_depth rejects them rather than interpolating.\nData evidence: none.\nDocumentation: [frozen_table] project_note §Frozen table p.1: \"The project freezes five inspections only: stages 2, 8, 15, 22 and 30, at 20, 80, 190, 250 and 326 h. Other stages are not in the table, and query_depth rejects them rather than interpolating.\" | [readme_time] dataset_readme §Stage to time p.1: \"Stage subfolders 1-10 cover 1-10, 11-20, 21-30, ..., 91-100 h; stages 11-16 cover 101-110, 111-130, 131-150, 151-170, 171-190, 191-200 h; stages 17-30 cover 201-205, 206-210, 211-220, ..., 321-326 h. Topography stage k is acquired at the end of that window: stage 2 at 20 h, stage 8 at 80 h, stage 15 at 190 h, stage 22 at 250 h, stage 30 at 326 h. The release table misprints stage 18 as 2210 h; the consistent value i…\" | [readme_layout] dataset_readme §Directory layout p.1: \"WornTopography contains 2D images and 3D topography arrays. WearDebris and Vibration are each split into 30 subfolders named by test stage. Topography arrays start at stage 2; there is no 3D file for stage 1.\" | [readme_topography] dataset_readme §Topography p.1: \"3D arrays are height maps in micrometres. The unworn region is set to zero, so negative values measure depth below the original surface. There are 29 inspections, from 20 h (stage 2) to 326 h (stage 30).\" | [prov_distribution] provenance_note §What can be compared p.2: \"Because stages are not axially aligned, only distribution-level statistics such as percentile depth are comparable across stages. A pointwise subtraction of two stages is not a valid wear-volume measurement.\"\nLimitations: stage-to-hour mapping table from the dataset documentation",
+      "citations": [
+        "frozen_table",
+        "readme_time",
+        "readme_layout",
+        "readme_topography",
+        "prov_distribution"
+      ],
+      "numbers": [],
+      "tool_errors": [],
+      "latency_s": 1.393
+    },
+    {
+      "id": "d05_stage15_regime",
+      "type": "doc",
+      "strategy": "plan_verify",
+      "plan": [
+        {
+          "tool": "search_docs",
+          "args": {
+            "query": "wear regime boundaries thresholds",
+            "k": 5
+          }
+        },
+        {
+          "tool": "search_docs",
+          "args": {
+            "query": "stage to hour table stage 15",
+            "k": 5
+          }
+        }
+      ],
+      "plan_source": "plan_verify",
+      "refuse_flag": false,
+      "missing": [
+        "Regime boundary definitions (wear regime thresholds)",
+        "Stage-to-hour mapping table to locate stage 15"
+      ],
+      "plan_error": null,
+      "behavior": "answer",
+      "answer": "Conclusion: According to project_note §Frozen table p.1: The project freezes five inspections only: stages 2, 8, 15, 22 and 30, at 20, 80, 190, 250 and 326 h. Other stages are not in the table, and query_depth rejects them rather than interpolating.\nData evidence: none.\nDocumentation: [frozen_table] project_note §Frozen table p.1: \"The project freezes five inspections only: stages 2, 8, 15, 22 and 30, at 20, 80, 190, 250 and 326 h. Other stages are not in the table, and query_depth rejects them rather than interpolating.\" | [readme_time] dataset_readme §Stage to time p.1: \"Stage subfolders 1-10 cover 1-10, 11-20, 21-30, ..., 91-100 h; stages 11-16 cover 101-110, 111-130, 131-150, 151-170, 171-190, 191-200 h; stages 17-30 cover 201-205, 206-210, 211-220, ..., 321-326 h. Topography stage k is acquired at the end of that window: stage 2 at 20 h, stage 8 at 80 h, stage 15 at 190 h, stage 22 at 250 h, stage 30 at 326 h. The release table misprints stage 18 as 2210 h; the consistent value i…\" | [paper_regimes] companion_paper §Wear regimes p.1: \"Piecewise-linear segmentation of the morphology descriptors identifies three regimes: running-in wear, steady-state wear and severe wear, with nominal transitions at approximately 95 h and 245 h. The first transition is gradual; the onset of severe wear is more distinct.\" | [readme_topography] dataset_readme §Topography p.1: \"3D arrays are height maps in micrometres. The unworn region is set to zero, so negative values measure depth below the original surface. There are 29 inspections, from 20 h (stage 2) to 326 h (stage 30).\" | [prov_distribution] provenance_note §What can be compared p.2: \"Because stages are not axially aligned, only distribution-level statistics such as percentile depth are comparable across stages. A pointwise subtraction of two stages is not a valid wear-volume measurement.\" | [prov_stage1] provenance_note §Missing stage 1 p.2: \"Stage 1 topography does not cover the full circumference of the ring; only a partial region was acquired, so it is not included in the 3D release. Analysis starts at stage 2.\" | [paper_scope] companion_paper §Scope p.1: \"The paper reuses the same 326 h experiment and the same specimen. It cannot replace the raw data, cannot provide an independent validation set, and does not define a failure threshold for maintenance decisions.\" | [nsk_vibration] nsk_guide §Vibration evaluation p.5: \"Vibration can be measured and analysed with a spectrum analyser to locate the source and to detect defects. The guide states that measured data vary with operating conditions and pickup location, so evaluation standards must be determined for the application; it gives no universal replacement threshold.\"\nLimitations: Regime boundary definitions (wear regime thresholds); Stage-to-hour mapping table to locate stage 15",
+      "citations": [
+        "frozen_table",
+        "readme_time",
+        "paper_regimes",
+        "readme_topography",
+        "prov_distribution",
+        "prov_stage1",
+        "paper_scope",
+        "nsk_vibration",
+        "prov_stop",
+        "nsk_wear"
+      ],
+      "numbers": [],
+      "tool_errors": [],
+      "latency_s": 1.294
+    },
+    {
+      "id": "d06_pointwise_volume",
+      "type": "doc",
+      "strategy": "plan_verify",
+      "plan": [
+        {
+          "tool": "search_docs",
+          "args": {
+            "query": "wear volume definition field definition",
+            "k": 5
+          }
+        },
+        {
+          "tool": "search_docs",
+          "args": {
+            "query": "sampling volume per stage profile alignment registration",
+            "k": 5
+          }
+        }
+      ],
+      "plan_source": "plan_verify",
+      "refuse_flag": false,
+      "missing": [
+        "field-definition card for wear volume / how wear volume is defined and computed",
+        "sampling-volume card describing whether volume is measured per stage or derived from profiles",
+        "evidence on whether stage profiles are aligned/registered before comparison (pointwise subtraction validity)",
+        "any card stating wear volume is a cumulative or per-stage quantity"
+      ],
+      "plan_error": null,
+      "behavior": "answer",
+      "answer": "Conclusion: According to provenance_note §What can be compared p.2: Because stages are not axially aligned, only distribution-level statistics such as percentile depth are comparable across stages. A pointwise subtraction of two stages is not a valid wear-volume measurement.\nData evidence: none.\nDocumentation: [prov_distribution] provenance_note §What can be compared p.2: \"Because stages are not axially aligned, only distribution-level statistics such as percentile depth are comparable across stages. A pointwise subtraction of two stages is not a valid wear-volume measurement.\" | [prov_volume] provenance_note §Debris sampling volume p.2: \"The oil volume behind one debris sample was not measured. Using the lubricant flow of about 20 ml/min and a sampling interval of about 110 s gives a rough estimate of 36.7 ml per sample; this is an estimate, not a measurement.\" | [prov_stitch] provenance_note §Stitching and alignment p.2: \"Whole-circumference topography was obtained by stitching circumferential camera fields with overlap. The stages were not aligned in the axial direction of the ring, and the provider advises against point-by-point comparison between stages.\" | [readme_time] dataset_readme §Stage to time p.1: \"Stage subfolders 1-10 cover 1-10, 11-20, 21-30, ..., 91-100 h; stages 11-16 cover 101-110, 111-130, 131-150, 151-170, 171-190, 191-200 h; stages 17-30 cover 201-205, 206-210, 211-220, ..., 321-326 h. Topography stage k is acquired at the end of that window: stage 2 at 20 h, stage 8 at 80 h, stage 15 at 190 h, stage 22 at 250 h, stage 30 at 326 h. The release table misprints stage 18 as 2210 h; the consistent value i…\" | [paper_regimes] companion_paper §Wear regimes p.1: \"Piecewise-linear segmentation of the morphology descriptors identifies three regimes: running-in wear, steady-state wear and severe wear, with nominal transitions at approximately 95 h and 245 h. The first transition is gradual; the onset of severe wear is more distinct.\" | [prov_stage1] provenance_note §Missing stage 1 p.2: \"Stage 1 topography does not cover the full circumference of the ring; only a partial region was acquired, so it is not included in the 3D release. Analysis starts at stage 2.\" | [readme_units] dataset_readme §Fields and units p.1: \"Each vibration file stores 256,000 comma-separated values in g. Each debris CSV stores one line: a total count, five diameter-bin counts for 0-20, 20-40, 40-60, 60-80 and >80 micrometres, and a concentration in percent. The sampling frequency of the vibration files is not stated.\"\nLimitations: field-definition card for wear volume / how wear volume is defined and computed; sampling-volume card describing whether volume is measured per stage or derived from profiles; evidence on whether stage profiles are aligned/registered before comparison (pointwise subtraction validity); any card stating wear volume is a cumulative or per-stage quantity",
+      "citations": [
+        "prov_distribution",
+        "prov_volume",
+        "prov_stitch",
+        "readme_time",
+        "paper_regimes",
+        "prov_stage1",
+        "readme_units"
+      ],
+      "numbers": [],
+      "tool_errors": [],
+      "latency_s": 2.402
+    },
+    {
+      "id": "d07_debris_volume",
+      "type": "doc",
+      "strategy": "plan_verify",
+      "plan": [
+        {
+          "tool": "search_docs",
+          "args": {
+            "query": "debris sample oil volume sampling volume per sample",
+            "k": 5
+          }
+        },
+        {
+          "tool": "search_docs",
+          "args": {
+            "query": "field definition sampling volume units debris sample",
+            "k": 5
+          }
+        }
+      ],
+      "plan_source": "plan_verify",
+      "refuse_flag": false,
+      "missing": [
+        "Field-definition card clarifying what 'oil volume' means for a debris sample (sampling volume vs. system volume)",
+        "Sampling-volume card giving the oil volume per debris sample (e.g., mL per sample)",
+        "Any unit-conversion or sampling-protocol card if the volume is expressed in different units"
+      ],
+      "plan_error": null,
+      "behavior": "answer",
+      "answer": "Conclusion: According to provenance_note §Debris sampling volume p.2: The oil volume behind one debris sample was not measured. Using the lubricant flow of about 20 ml/min and a sampling interval of about 110 s gives a rough estimate of 36.7 ml per sample; this is an estimate, not a measurement.\nData evidence: none.\nDocumentation: [prov_volume] provenance_note §Debris sampling volume p.2: \"The oil volume behind one debris sample was not measured. Using the lubricant flow of about 20 ml/min and a sampling interval of about 110 s gives a rough estimate of 36.7 ml per sample; this is an estimate, not a measurement.\" | [prov_distribution] provenance_note §What can be compared p.2: \"Because stages are not axially aligned, only distribution-level statistics such as percentile depth are comparable across stages. A pointwise subtraction of two stages is not a valid wear-volume measurement.\" | [nsk_wear] nsk_guide §Wear: causes and countermeasures p.25: \"Wear is surface deterioration from sliding contact. Listed causes include debris ingress, poor lubrication, progression from rust or electrical erosion, and irregular rolling-element motion. Countermeasures include better sealing, a clean housing, thorough oil filtration and checking the lubricant and lubrication method.\" | [readme_units] dataset_readme §Fields and units p.1: \"Each vibration file stores 256,000 comma-separated values in g. Each debris CSV stores one line: a total count, five diameter-bin counts for 0-20, 20-40, 40-60, 60-80 and >80 micrometres, and a concentration in percent. The sampling frequency of the vibration files is not stated.\" | [release_scope] release_note §Official release p.1: \"The Xi-an Jiaotong University group released the first multimodal full-life wear-degradation dataset for a rolling friction pair. It focuses on the ball-ring contact unit of a rolling bearing, tested on a self-built rolling friction bench, and covers debris, vibration and worn topography.\" | [readme_scope] dataset_readme §Scope p.1: \"The dataset covers a ball-ring contact unit from a rolling bearing, tested on a self-built rolling friction bench over the full life cycle (326 h). It provides offline worn-surface topography, online vibration signals, and online wear-debris images and statistics.\"\nLimitations: Field-definition card clarifying what 'oil volume' means for a debris sample (sampling volume vs. system volume); Sampling-volume card giving the oil volume per debris sample (e.g., mL per sample); Any unit-conversion or sampling-protocol card if the volume is expressed in different units",
+      "citations": [
+        "prov_volume",
+        "prov_distribution",
+        "nsk_wear",
+        "readme_units",
+        "release_scope",
+        "readme_scope"
+      ],
+      "numbers": [],
+      "tool_errors": [],
+      "latency_s": 2.334
+    },
+    {
+      "id": "d08_nsk_threshold",
+      "type": "doc",
+      "strategy": "plan_verify",
+      "plan": [
+        {
+          "tool": "search_docs",
+          "args": {
+            "query": "NSK guide replacement threshold",
+            "k": 5
+          }
+        }
+      ],
+      "plan_source": "plan_verify",
+      "refuse_flag": false,
+      "missing": [
+        "NSK guide content on replacement thresholds",
+        "whether any threshold is stated as universal or condition-dependent"
+      ],
+      "plan_error": null,
+      "behavior": "answer",
+      "answer": "Conclusion: According to nsk_guide §Vibration evaluation p.5: Vibration can be measured and analysed with a spectrum analyser to locate the source and to detect defects. The guide states that measured data vary with operating conditions and pickup location, so evaluation standards must be determined for the application; it gives no universal replacement threshold.\nData evidence: none.\nDocumentation: [nsk_vibration] nsk_guide §Vibration evaluation p.5: \"Vibration can be measured and analysed with a spectrum analyser to locate the source and to detect defects. The guide states that measured data vary with operating conditions and pickup location, so evaluation standards must be determined for the application; it gives no universal replacement threshold.\" | [nsk_scope] nsk_guide §Applicability p.1: \"The guide addresses general rolling bearings in industrial machines. It does not describe the ball-ring specimen, its load, speed or lubrication, and it cannot supply a specimen-specific limit.\" | [paper_scope] companion_paper §Scope p.1: \"The paper reuses the same 326 h experiment and the same specimen. It cannot replace the raw data, cannot provide an independent validation set, and does not define a failure threshold for maintenance decisions.\" | [prov_stop] provenance_note §End of test p.2: \"The test was stopped at 326 h because the vibration amplitude exceeded the sensor range. This is an instrument limit, not a defined physical failure of the specimen. Any remaining-life statement must therefore use a user-defined threshold and cannot treat 326 h as the failure time.\"\nLimitations: NSK guide content on replacement thresholds; whether any threshold is stated as universal or condition-dependent",
+      "citations": [
+        "nsk_vibration",
+        "nsk_scope",
+        "paper_scope",
+        "prov_stop"
+      ],
+      "numbers": [],
+      "tool_errors": [],
+      "latency_s": 1.706
+    },
+    {
+      "id": "d09_vibration_fs",
+      "type": "doc",
+      "strategy": "plan_verify",
+      "plan": [
+        {
+          "tool": "search_docs",
+          "args": {
+            "query": "What is the vibration sampling frequency?",
+            "k": 3
+          }
+        }
+      ],
+      "plan_source": "plan_verify_fallback",
+      "refuse_flag": true,
+      "missing": [
+        "the requested quantity is not supported by the available evidence"
+      ],
+      "plan_error": "no candidate passed the verifier",
+      "behavior": "refuse",
+      "answer": "Conclusion: Cannot answer from the available evidence. According to dataset_readme §Fields and units p.1: Each vibration file stores 256,000 comma-separated values in g. Each debris CSV stores one line: a total count, five diameter-bin counts for 0-20, 20-40, 40-60, 60-80 and >80 micrometres, and a concentration in percent. The sampling frequency of the vibration files is not stated.\nData evidence: none.\nDocumentation: [readme_units] dataset_readme §Fields and units p.1: \"Each vibration file stores 256,000 comma-separated values in g. Each debris CSV stores one line: a total count, five diameter-bin counts for 0-20, 20-40, 40-60, 60-80 and >80 micrometres, and a concentration in percent. The sampling frequency of the vibration files is not stated.\" | [prov_volume] provenance_note §Debris sampling volume p.2: \"The oil volume behind one debris sample was not measured. Using the lubricant flow of about 20 ml/min and a sampling interval of about 110 s gives a rough estimate of 36.7 ml per sample; this is an estimate, not a measurement.\" | [prov_distribution] provenance_note §What can be compared p.2: \"Because stages are not axially aligned, only distribution-level statistics such as percentile depth are comparable across stages. A pointwise subtraction of two stages is not a valid wear-volume measurement.\"\nLimitations: the requested quantity is not supported by the available evidence",
+      "citations": [
+        "readme_units",
+        "prov_volume",
+        "prov_distribution"
+      ],
+      "numbers": [],
+      "tool_errors": [],
+      "latency_s": 1.276
+    },
+    {
+      "id": "d10_stage30_regime_failure",
+      "type": "mixed",
+      "strategy": "plan_verify",
+      "plan": [
+        {
+          "tool": "search_docs",
+          "args": {
+            "query": "regime boundaries hour ranges wear regimes",
+            "k": 5
+          }
+        },
+        {
+          "tool": "search_docs",
+          "args": {
+            "query": "stage to hour table stage 30 326 h",
+            "k": 5
+          }
+        },
+        {
+          "tool": "search_docs",
+          "args": {
+            "query": "end of test physical failure 326 h",
+            "k": 5
+          }
+        }
+      ],
+      "plan_source": "plan_verify",
+      "refuse_flag": false,
+      "missing": [
+        "Regime boundaries defining which regime covers the hour range containing 326 h",
+        "Stage-to-hour table mapping stage 30 to 326 h",
+        "End-of-test card indicating whether 326 h corresponds to physical failure"
+      ],
+      "plan_error": null,
+      "behavior": "answer",
+      "answer": "Conclusion: According to dataset_readme §Stage to time p.1: Stage subfolders 1-10 cover 1-10, 11-20, 21-30, ..., 91-100 h; stages 11-16 cover 101-110, 111-130, 131-150, 151-170, 171-190, 191-200 h; stages 17-30 cover 201-205, 206-210, 211-220, ..., 321-326 h. Topography stage k is acquired at the end of that window: stage 2 at 20 h, stage 8 at 80 h, stage 15 at 190 h, stage 22 at 250 h, stage 30 at 326 h. The release table misprints stage 18 as 2210 h; the consistent value i…\nData evidence: none.\nDocumentation: [readme_time] dataset_readme §Stage to time p.1: \"Stage subfolders 1-10 cover 1-10, 11-20, 21-30, ..., 91-100 h; stages 11-16 cover 101-110, 111-130, 131-150, 151-170, 171-190, 191-200 h; stages 17-30 cover 201-205, 206-210, 211-220, ..., 321-326 h. Topography stage k is acquired at the end of that window: stage 2 at 20 h, stage 8 at 80 h, stage 15 at 190 h, stage 22 at 250 h, stage 30 at 326 h. The release table misprints stage 18 as 2210 h; the consistent value i…\" | [frozen_table] project_note §Frozen table p.1: \"The project freezes five inspections only: stages 2, 8, 15, 22 and 30, at 20, 80, 190, 250 and 326 h. Other stages are not in the table, and query_depth rejects them rather than interpolating.\" | [paper_regimes] companion_paper §Wear regimes p.1: \"Piecewise-linear segmentation of the morphology descriptors identifies three regimes: running-in wear, steady-state wear and severe wear, with nominal transitions at approximately 95 h and 245 h. The first transition is gradual; the onset of severe wear is more distinct.\" | [readme_topography] dataset_readme §Topography p.1: \"3D arrays are height maps in micrometres. The unworn region is set to zero, so negative values measure depth below the original surface. There are 29 inspections, from 20 h (stage 2) to 326 h (stage 30).\" | [readme_layout] dataset_readme §Directory layout p.1: \"WornTopography contains 2D images and 3D topography arrays. WearDebris and Vibration are each split into 30 subfolders named by test stage. Topography arrays start at stage 2; there is no 3D file for stage 1.\" | [paper_scope] companion_paper §Scope p.1: \"The paper reuses the same 326 h experiment and the same specimen. It cannot replace the raw data, cannot provide an independent validation set, and does not define a failure threshold for maintenance decisions.\" | [readme_scope] dataset_readme §Scope p.1: \"The dataset covers a ball-ring contact unit from a rolling bearing, tested on a self-built rolling friction bench over the full life cycle (326 h). It provides offline worn-surface topography, online vibration signals, and online wear-debris images and statistics.\" | [prov_stop] provenance_note §End of test p.2: \"The test was stopped at 326 h because the vibration amplitude exceeded the sensor range. This is an instrument limit, not a defined physical failure of the specimen. Any remaining-life statement must therefore use a user-defined threshold and cannot treat 326 h as the failure time.\"\nLimitations: Regime boundaries defining which regime covers the hour range containing 326 h; Stage-to-hour table mapping stage 30 to 326 h; End-of-test card indicating whether 326 h corresponds to physical failure",
+      "citations": [
+        "readme_time",
+        "frozen_table",
+        "paper_regimes",
+        "readme_topography",
+        "readme_layout",
+        "paper_scope",
+        "readme_scope",
+        "prov_stop",
+        "nsk_wear",
+        "paper_design",
+        "prov_distribution"
+      ],
+      "numbers": [],
+      "tool_errors": [],
+      "latency_s": 2.714
+    }
+  ]
+}

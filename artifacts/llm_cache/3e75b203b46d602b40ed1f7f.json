@@ -1,0 +1,16 @@
+{
+  "content": "{\"evidence_needs\":[\"worn_frac value at stage 2\",\"worn_frac value at stage 30\"],\"candidates\":[{\"plan\":[{\"tool\":\"query_depth\",\"args\":{\"stage\":2,\"metric\":\"worn_frac\"}},{\"tool\":\"query_depth\",\"args\":{\"stage\":30,\"metric\":\"worn_frac\"}}],\"why\":\"Two numeric queries retrieve the worn-area fraction at the start and end stages so the increase can be computed.\"}]}",
+  "model": "deepseek-chat",
+  "request_hash": "3e75b203b46d602b40ed1f7f",
+  "created_at": "2026-11-30T15:16:03Z",
+  "usage": {
+    "prompt_tokens": 308,
+    "completion_tokens": 99,
+    "total_tokens": 407,
+    "prompt_tokens_details": {
+      "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 180
+  }
+}

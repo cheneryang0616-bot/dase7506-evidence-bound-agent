@@ -1,0 +1,72 @@
+"""Deterministic checks for a proposed tool plan (R1-R6 in the report)."""
+from __future__ import annotations
+
+import re
+
+from ..tools import ToolError, query_depth, search_docs
+from .common import VALID_STAGES
+
+NUMERIC = re.compile(
+    r"p99|p99\.9|depth|micromet|micrometer|\bum\b|value|increase|difference|"
+    r"maximum|highest|fraction|ratio|how much|how deep|worn"
+)
+DOC = re.compile(
+    r"\b(why|how|can|could|according|paper|guide|nsk|regime|failure|fail|align|"
+    r"pointwise|subtract|concentration|sampling|volume|units?|licen[cs]e|citation|"
+    r"specimen|ball-ring|vibration|debris|roughness|rq|rmse|correlation|stated|"
+    r"document|dataset|remaining|frequency|cause|countermeasure|transition|onset)\b"
+)
+UNSUPPORTED = (
+    "remaining life", "remaining useful life", "particles per millilitre",
+    "particles per ml", "sampling frequency", "sample rate", "duration in seconds",
+    "exact physical failure time", "exact failure time",
+)
+
+
+def _tool_names(plan: list[dict]) -> set[str]:
+    return {c["tool"] for c in plan}
+
+
+def check(question: str, plan: list[dict], refuse: bool = False) -> list[str]:
+    """Return a list of rule violations; empty means the plan is acceptable."""
+    errors: list[str] = []
+    names = _tool_names(plan)
+    q = question.lower()
+    q_without_how_much = q.replace("how much", "")
+
+    if not plan and not refuse:
+        errors.append("R1 empty plan without refusal")
+
+    for call in plan:
+        try:
+            if call["tool"] == "query_depth":
+                query_depth(call["args"].get("stage"), call["args"].get("metric"))
+            elif call["tool"] == "search_docs":
+                search_docs(call["args"].get("query", ""), call["args"].get("k", 3))
+        except (ToolError, TypeError, ValueError) as exc:
+            errors.append(f"R2 invalid arguments: {exc}")
+
+    numeric = bool(NUMERIC.search(q))
+    doc = bool(DOC.search(q_without_how_much))
+    if numeric and "query_depth" not in names and not refuse:
+        errors.append("R1 numeric question without query_depth")
+    if doc and "search_docs" not in names and not refuse:
+        errors.append("R1 document question without search_docs")
+
+    for phrase in UNSUPPORTED:
+        if phrase in q:
+            if not refuse:
+                errors.append(f"R5 unsupported request must set refuse=true: {phrase}")
+            if "search_docs" not in names:
+                errors.append(f"R5 unsupported request needs a document explanation: {phrase}")
+
+    stages = [int(x) for x in re.findall(r"stage\s*(\d+)", q)]
+    bad = [s for s in stages if s not in VALID_STAGES]
+    if bad and numeric and not refuse:
+        errors.append(f"R6 stage(s) {bad} are outside the frozen table")
+
+    # R4: a plan may not use a general guide's number as a specimen-specific limit.
+    if ("nsk" in q or "guide" in q) and numeric and "query_depth" in names and "search_docs" not in names:
+        errors.append("R4 guide question needs its scope card, not only a depth reading")
+
+    return errors

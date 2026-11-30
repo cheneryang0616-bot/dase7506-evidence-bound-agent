@@ -1,0 +1,16 @@
+{
+  "content": "{\"evidence_needs\":[\"Definition of wear regimes (thresholds/boundaries) from documentation\",\"Stage 15 wear metrics (e.g., worn_frac, p99, profile_top10) to classify regime\"],\"candidates\":[{\"plan\":[{\"tool\":\"search_docs\",\"args\":{\"query\":\"wear regime thresholds boundaries classification\",\"k\":5}},{\"tool\":\"query_depth\",\"args\":{\"stage\":15,\"metric\":\"worn_frac\"}},{\"tool\":\"query_depth\",\"args\":{\"stage\":15,\"metric\":\"profile_top10\"}}],\"why\":\"Docs give regime definitions; stage 15 metrics let us place it in a regime.\"},{\"plan\":[{\"tool\":\"search_docs\",\"args\":{\"query\":\"wear regime stage 15 classification\",\"k\":5}},{\"tool\":\"query_depth\",\"args\":{\"stage\":15,\"metric\":\"p99\"}},{\"tool\":\"query_depth\",\"args\":{\"stage\":15,\"metric\":\"worn_frac\"}}],\"why\":\"Alternative metric set (p99 + worn_frac) with docs for regime boundaries.\"}]}",
+  "model": "deepseek-chat",
+  "request_hash": "703fb3b561b9666cc4cc47e7",
+  "created_at": "2026-11-30T15:14:22Z",
+  "usage": {
+    "prompt_tokens": 245,
+    "completion_tokens": 216,
+    "total_tokens": 461,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 245
+  }
+}

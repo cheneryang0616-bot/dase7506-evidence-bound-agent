@@ -1,0 +1,16 @@
+{
+  "content": "{\"evidence_needs\":[\"Definition of wear volume / wear-degradation metric in the dataset (whether it is defined as pointwise subtraction between stages or as a separate measured quantity)\",\"Documentation of how stages relate to wear progression and whether stage-to-stage differencing is valid\",\"Whether query_depth metrics (p99, p99_9, max, worn_frac, profile_top10) include a wear-volume metric or only depth/profile statistics\"],\"candidates\":[{\"plan\":[{\"tool\":\"search_docs\",\"args\":{\"query\":\"wear volume definition pointwise subtraction between stages\",\"k\":5}},{\"tool\":\"search_docs\",\"args\":{\"query\":\"wear degradation metric stages progression\",\"k\":5}}],\"why\":\"The question is definitional/documentation-based: whether wear volume is a derived quantity from pointwise subtraction of two stages. Evidence cards must define the wear metric and stage semantics; no numeric depth query is needed unless docs indicate a computable metric.\"},{\"plan\":[{\"tool\":\"search_docs\",\"args\":{\"query\":\"wear volume measurement method\",\"k\":5}},{\"tool\":\"query_depth\",\"args\":{\"stage\":2,\"metric\":\"profile_top10\"}},{\"tool\":\"query_depth\",\"args\":{\"stage\":30,\"metric\":\"profile_top10\"}}],\"why\":\"If docs are ambiguous, inspect profile_top10 at two stages to see whether profiles are the substrate for pointwise subtraction; this checks data availability but does not by itself confirm a wear-volume definition.\"}]}",
+  "model": "deepseek-chat",
+  "request_hash": "048d2bf06dc31e6560b42730",
+  "created_at": "2026-11-30T15:14:25Z",
+  "usage": {
+    "prompt_tokens": 249,
+    "completion_tokens": 300,
+    "total_tokens": 549,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 249
+  }
+}

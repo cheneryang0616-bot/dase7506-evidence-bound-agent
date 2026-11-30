@@ -1,0 +1,16 @@
+{
+  "content": "{\"evidence_needs\":[\"p99 metric at stage 15\",\"p99 metric at stage 30\",\"nominal transition/regime boundary crossed between stage 15 and stage 30\",\"stage-to-hour or stage-to-regime mapping to identify which nominal transition that span crosses\"],\"candidates\":[{\"plan\":[{\"tool\":\"query_depth\",\"args\":{\"stage\":15,\"metric\":\"p99\"}},{\"tool\":\"query_depth\",\"args\":{\"stage\":30,\"metric\":\"p99\"}},{\"tool\":\"search_docs\",\"args\":{\"query\":\"nominal transition regime boundaries stage\",\"k\":5}},{\"tool\":\"search_docs\",\"args\":{\"query\":\"stage to hour table nominal transition\",\"k\":5}}],\"why\":\"Two numeric queries give the p99 values at stages 15 and 30; two searches cover the regime boundaries and the stage-to-hour/transition table needed to name the nominal transition crossed.\"}]}",
+  "model": "deepseek-chat",
+  "request_hash": "f60df7aef0f2244afba73d69",
+  "created_at": "2026-11-30T15:16:30Z",
+  "usage": {
+    "prompt_tokens": 315,
+    "completion_tokens": 187,
+    "total_tokens": 502,
+    "prompt_tokens_details": {
+      "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 187
+  }
+}

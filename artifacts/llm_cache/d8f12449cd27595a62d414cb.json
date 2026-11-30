@@ -1,0 +1,16 @@
+{
+  "content": "{\"evidence_needs\":[\"NSK guide content on replacement thresholds (whether a universal threshold is stated)\",\"Any stage-specific wear/degradation thresholds or criteria mentioned in the NSK guide\"],\"candidates\":[{\"plan\":[{\"tool\":\"search_docs\",\"args\":{\"query\":\"NSK guide replacement threshold universal\",\"k\":5}}],\"why\":\"Directly searches the evidence cards for the NSK guide's stance on replacement thresholds, which is the core of the question.\"},{\"plan\":[{\"tool\":\"search_docs\",\"args\":{\"query\":\"NSK replacement criteria wear threshold stage\",\"k\":8}}],\"why\":\"Broader search to capture any stage-specific or conditional threshold guidance in the NSK guide, covering the possibility that no universal threshold exists but criteria are given.\"}]}",
+  "model": "deepseek-chat",
+  "request_hash": "d8f12449cd27595a62d414cb",
+  "created_at": "2026-11-30T15:14:29Z",
+  "usage": {
+    "prompt_tokens": 246,
+    "completion_tokens": 158,
+    "total_tokens": 404,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 246
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "content": "{\"evidence_needs\":[\"p99 depth value at stage 30 (to confirm the cited 18.12 µm)\",\"regime boundaries card defining what depth/worn_frac constitutes physical failure vs wear regime\",\"end-of-test card indicating whether stage 30 / 326 h is the end of test and any failure determination\",\"stage-to-hour table mapping stage 30 to 326 h\"],\"candidates\":[{\"plan\":[{\"tool\":\"query_depth\",\"args\":{\"stage\":30,\"metric\":\"p99\"}},{\"tool\":\"search_docs\",\"args\":{\"query\":\"failure criteria physical failure depth threshold regime boundaries\",\"k\":5}},{\"tool\":\"search_docs\",\"args\":{\"query\":\"end of test stage 30 326 h failure determination\",\"k\":5}},{\"tool\":\"search_docs\",\"args\":{\"query\":\"stage to hour table stage 30 326 h\",\"k\":5}}],\"why\":\"Confirms the numeric p99 at stage 30 and gathers the regime/failure-definition, end-of-test, and stage-to-hour cards needed to judge whether 18.12 µm at 326 h constitutes physical failure rather than ordinary wear.\"},{\"plan\":[{\"tool\":\"query_depth\",\"args\":{\"stage\":30,\"metric\":\"p99\"}},{\"tool\":\"query_depth\",\"args\":{\"stage\":30,\"metric\":\"worn_frac\"}},{\"tool\":\"search_docs\",\"args\":{\"query\":\"failure criteria regime boundaries end of test\",\"k\":8}}],\"why\":\"Adds worn_frac at stage 30 as corroborating wear evidence alongside the failure/regime and end-of-test cards; falls short only if the stage-to-hour mapping is not in the retrieved chunks.\"}]}",
+  "model": "deepseek-chat",
+  "request_hash": "da7dffedf0f0a466c545c12a",
+  "created_at": "2026-11-30T15:16:28Z",
+  "usage": {
+    "prompt_tokens": 320,
+    "completion_tokens": 345,
+    "total_tokens": 665,
+    "prompt_tokens_details": {
+      "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 192
+  }
+}

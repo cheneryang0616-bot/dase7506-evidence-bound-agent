@@ -14,9 +14,24 @@ _WORD = re.compile(r"[a-z0-9]+")
 _CJK = re.compile(r"[\u4e00-\u9fff]")
 
 
+def _stem(tok: str) -> str:
+    """Very small suffix stripper: regimes->regime, stopped->stop, testing->test."""
+    if len(tok) > 4 and tok.endswith("ies"):
+        tok = tok[:-3] + "y"
+    elif len(tok) > 3 and tok.endswith("s") and not tok.endswith("ss"):
+        tok = tok[:-1]
+    if len(tok) > 5 and tok.endswith("ed"):
+        tok = tok[:-2]
+    elif len(tok) > 6 and tok.endswith("ing"):
+        tok = tok[:-3]
+    if len(tok) > 4 and tok[-1] == tok[-2] and tok[-1] not in "lsz":
+        tok = tok[:-1]
+    return tok
+
+
 def _tokens(text: str) -> list[str]:
     text = text.lower()
-    toks = _WORD.findall(text)
+    toks = [_stem(t) for t in _WORD.findall(text)]
     # Character bigrams for CJK text; harmless for English-only corpora.
     cjk = _CJK.findall(text)
     toks.extend("".join(pair) for pair in zip(cjk, cjk[1:]))

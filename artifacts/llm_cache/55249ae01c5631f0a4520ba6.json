@@ -1,0 +1,16 @@
+{
+  "content": "{\"evidence_needs\":[\"NSK guide content on replacement thresholds (whether a universal threshold is stated)\",\"Any stated condition- or application-specific threshold guidance in the NSK guide\"],\"candidates\":[{\"plan\":[{\"tool\":\"search_docs\",\"args\":{\"query\":\"NSK guide replacement threshold universal\",\"k\":5}}],\"why\":\"Directly searches the evidence cards for the NSK guide's stance on replacement thresholds.\"},{\"plan\":[{\"tool\":\"search_docs\",\"args\":{\"query\":\"NSK replacement criteria threshold condition-specific\",\"k\":5}},{\"tool\":\"search_docs\",\"args\":{\"query\":\"NSK guide universal threshold worn fraction\",\"k\":5}}],\"why\":\"Broadens coverage in case the guide states no universal threshold but gives condition-specific criteria.\"}]}",
+  "model": "deepseek-chat",
+  "request_hash": "55249ae01c5631f0a4520ba6",
+  "created_at": "2026-11-30T15:16:18Z",
+  "usage": {
+    "prompt_tokens": 301,
+    "completion_tokens": 157,
+    "total_tokens": 458,
+    "prompt_tokens_details": {
+      "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 173
+  }
+}

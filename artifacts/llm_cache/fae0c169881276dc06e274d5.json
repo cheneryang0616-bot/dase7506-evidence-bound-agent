@@ -1,0 +1,16 @@
+{
+  "content": "{\"evidence_needs\":[\"p99 depth metric at stage 10\",\"confirmation that stage 10 is a valid/queryable stage (tool supports stages 2, 8, 15, 22, 30 only)\"],\"candidates\":[{\"plan\":[{\"tool\":\"query_depth\",\"args\":{\"stage\":10,\"metric\":\"p99\"}}],\"why\":\"Directly attempts the requested p99 at stage 10, but stage 10 is not in the tool's allowed stage list, so this may fail or return no data.\"},{\"plan\":[{\"tool\":\"search_docs\",\"args\":{\"query\":\"stage 10 p99 depth wear degradation\",\"k\":5}}],\"why\":\"If stage 10 cannot be queried directly, search evidence cards for any documented p99 value or stage-to-hour mapping covering stage 10; missing evidence would be noted rather than invented.\"}]}",
+  "model": "deepseek-chat",
+  "request_hash": "fae0c169881276dc06e274d5",
+  "created_at": "2026-11-30T15:16:46Z",
+  "usage": {
+    "prompt_tokens": 301,
+    "completion_tokens": 181,
+    "total_tokens": 482,
+    "prompt_tokens_details": {
+      "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 173
+  }
+}

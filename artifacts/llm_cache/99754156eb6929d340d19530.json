@@ -1,0 +1,16 @@
+{
+  "content": "{\"evidence_needs\":[\"Documentation of experiment termination/stop reason at 326 h (run log, evidence card, or report section)\",\"Any wear-degradation metric at the final stage(s) that could indicate a stop criterion (e.g., worn_frac, p99, max)\",\"Whether a predefined failure threshold or stopping rule is documented\"],\"candidates\":[{\"plan\":[{\"tool\":\"search_docs\",\"args\":{\"query\":\"experiment stopped 326 h termination reason\",\"k\":5}},{\"tool\":\"search_docs\",\"args\":{\"query\":\"stopping criterion failure threshold end of test\",\"k\":5}}],\"why\":\"The question is about why the run ended, which is a documented rationale; search_docs is the only tool that can surface evidence cards describing termination, stopping rules, or run-log notes.\"},{\"plan\":[{\"tool\":\"search_docs\",\"args\":{\"query\":\"326 h stop reason run log\",\"k\":5}},{\"tool\":\"query_depth\",\"args\":{\"stage\":30,\"metric\":\"worn_frac\"}},{\"tool\":\"query_depth\",\"args\":{\"stage\":30,\"metric\":\"p99\"}}],\"why\":\"Covers the documentary gap plus the final-stage wear metrics that might justify a stop criterion; if no card documents the reason, evidence_needs flags the missing evidence rather than inventing a cause.\"}]}",
+  "model": "deepseek-chat",
+  "request_hash": "99754156eb6929d340d19530",
+  "created_at": "2026-11-30T15:14:19Z",
+  "usage": {
+    "prompt_tokens": 245,
+    "completion_tokens": 276,
+    "total_tokens": 521,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 245
+  }
+}

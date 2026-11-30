@@ -49,13 +49,12 @@ Two interchangeable providers are configured:
 
 | Config | Endpoint | Model | Key env |
 |---|---|---|---|
-| `configs/model.deepseek.json` (preferred) | `https://api.deepseek.com` | `deepseek-chat` | `DEEPSEEK_API_KEY` |
-| `configs/model.json` (fallback relay) | `https://rawchat.cn/v1` | `gpt-6.2-sol` | `RAWCHAT_API_KEY` |
+| `configs/model.json` (default) | `https://api.deepseek.com` | `deepseek-chat` | `DEEPSEEK_API_KEY` |
+| `configs/model.rawchat.json` (fallback relay) | `https://rawchat.cn/v1` | `gpt-6.2-sol` | `RAWCHAT_API_KEY` |
 
 ```bash
 printf 'DEEPSEEK_API_KEY=sk-...\n' > .env   # .env is gitignored; never commit it
-MODEL_CONFIG=configs/model.deepseek.json \
-  python scripts/check_llm.py "Return exactly: {\"ok\":true}"
+python scripts/check_llm.py "Return exactly: {\"ok\":true}"
 ```
 
 Live calls write a cache entry keyed by the SHA-256 of the provider, endpoint and full request; `chat(..., live=False)` replays it. The relay config sets a browser user agent because that endpoint rejects the default Python agent.

@@ -1,0 +1,9 @@
+{
+  "provider": "rawchat",
+  "base_url": "https://rawchat.cn/v1",
+  "model": "gpt-6.2-sol",
+  "api_key_env": "RAWCHAT_API_KEY",
+  "temperature": 0,
+  "max_tokens": 512,
+  "cache_dir": "artifacts/llm_cache"
+}

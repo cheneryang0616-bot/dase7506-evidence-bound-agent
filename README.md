@@ -53,7 +53,7 @@ Two interchangeable providers are configured:
 | `configs/model.json` (fallback relay) | `https://rawchat.cn/v1` | `gpt-6.2-sol` | `RAWCHAT_API_KEY` |
 
 ```bash
-export DEEPSEEK_API_KEY=...       # never commit this
+printf 'DEEPSEEK_API_KEY=sk-...\n' > .env   # .env is gitignored; never commit it
 MODEL_CONFIG=configs/model.deepseek.json \
   python scripts/check_llm.py "Return exactly: {\"ok\":true}"
 ```

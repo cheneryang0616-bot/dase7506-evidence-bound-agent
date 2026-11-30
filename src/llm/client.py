@@ -26,6 +26,19 @@ def load_config() -> dict:
     return json.loads(CONFIG.read_text(encoding="utf-8"))
 
 
+def _load_dotenv() -> None:
+    """Load KEY=VALUE lines from .env if present; never override real env vars."""
+    path = ROOT / ".env"
+    if not path.exists():
+        return
+    for line in path.read_text(encoding="utf-8").splitlines():
+        line = line.strip()
+        if not line or line.startswith("#") or "=" not in line:
+            continue
+        key, value = line.split("=", 1)
+        os.environ.setdefault(key.strip(), value.strip().strip('"').strip("'"))
+
+
 def _cache_path(cfg: dict, request: dict) -> Path:
     payload = json.dumps(
         {"request": request, "provider": cfg.get("provider"), "base_url": cfg.get("base_url")},
@@ -55,6 +68,7 @@ def chat(messages: list[dict], *, live: bool = False, **overrides) -> str:
     if path.exists() and not live:
         return json.loads(path.read_text(encoding="utf-8"))["content"]
 
+    _load_dotenv()
     key = os.environ.get(cfg["api_key_env"], "").strip()
     if not key:
         raise RuntimeError(

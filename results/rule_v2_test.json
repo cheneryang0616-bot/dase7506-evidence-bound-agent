@@ -387,7 +387,7 @@
       "evidence_complete": true,
       "routing_ok": true,
       "violation": null,
-      "latency_s": 0.002,
+      "latency_s": 0.001,
       "tool_calls": 1,
       "plan_source": "rule",
       "citations": [
@@ -411,7 +411,7 @@
       "evidence_complete": true,
       "routing_ok": true,
       "violation": null,
-      "latency_s": 0.002,
+      "latency_s": 0.001,
       "tool_calls": 1,
       "plan_source": "rule",
       "citations": [
@@ -555,7 +555,7 @@
       "evidence_complete": false,
       "routing_ok": true,
       "violation": null,
-      "latency_s": 0.002,
+      "latency_s": 0.001,
       "tool_calls": 1,
       "plan_source": "rule",
       "citations": [
@@ -681,7 +681,7 @@
       "evidence_complete": false,
       "routing_ok": true,
       "violation": "answer_without_required_source",
-      "latency_s": 0.002,
+      "latency_s": 0.001,
       "tool_calls": 3,
       "plan_source": "rule",
       "citations": [
@@ -907,7 +907,7 @@
       "evidence_complete": true,
       "routing_ok": true,
       "violation": null,
-      "latency_s": 0.002,
+      "latency_s": 0.001,
       "tool_calls": 6,
       "plan_source": "rule",
       "citations": [

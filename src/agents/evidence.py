@@ -7,7 +7,7 @@ from ..tools import ToolError, query_depth, search_docs
 from ..tools.docs import _BM25, _tokens
 from .common import VALID_STAGES
 
-GENERIC = {"stage", "hour", "h", "boundary", "boundaries", "mapping", "table", "card", "test"}
+GENERIC = {"stage", "hour", "h", "boundary", "boundaries", "mapping", "mapp", "boundari", "table", "card", "test"}
 STOP = {
     "the", "a", "an", "of", "at", "in", "on", "for", "to", "and", "or", "is", "are",
     "was", "were", "be", "by", "with", "from", "that", "this", "it", "as", "which",
@@ -75,7 +75,10 @@ def _doc_covers(need: str, docs: list[dict]) -> bool:
     best = _best_doc(need, docs)
     if best is None:
         return False
-    return _overlap(need, best["text"]) >= 0.30
+    keys = _key_terms(need)
+    if keys and not (keys & _content(best["text"])):
+        return False
+    return _overlap(need, best["text"]) >= 0.25 or bool(keys)
 
 
 def _overlap(need: str, text: str) -> float:
@@ -138,7 +141,13 @@ def repair(needs: list[dict], docs: list[dict], data: list[dict], max_rounds: in
             else:
                 query = need_text(need)
                 log["queries"].append(f"search_docs({query!r})")
-                for hit in search_docs(query, k=3):
+                hits = search_docs(query, k=5)
+                keys = _key_terms(query)
+                if keys and not any(keys & _content(h["text"]) for h in hits):
+                    key_query = " ".join(sorted(keys))
+                    log["queries"].append(f"search_docs({key_query!r})")
+                    hits += search_docs(key_query, k=5)
+                for hit in hits:
                     if hit["chunk_id"] not in seen:
                         seen.add(hit["chunk_id"])
                         docs.append(hit)
@@ -156,7 +165,9 @@ def select_docs(needs: list[dict], docs: list[dict], max_docs: int = 3) -> list[
     for need in needs:
         if need.get("kind") != "doc" or not docs:
             continue
-        best = _best_doc(need_text(need), docs)
+        keys = _key_terms(need_text(need))
+        pool = [d for d in docs if not keys or keys & _content(d["text"])] or docs
+        best = _best_doc(need_text(need), pool)
         if best is not None and best["chunk_id"] not in {d["chunk_id"] for d in selected}:
             selected.append(best)
     if not selected:

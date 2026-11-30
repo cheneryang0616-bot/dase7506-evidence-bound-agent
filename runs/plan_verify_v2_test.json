@@ -585,7 +585,7 @@
       ],
       "tool_errors": [],
       "evidence_report": null,
-      "latency_s": 0.0
+      "latency_s": 0.001
     },
     {
       "id": "v2_d11",
@@ -992,7 +992,7 @@
       "numbers": [],
       "tool_errors": [],
       "evidence_report": null,
-      "latency_s": 0.003
+      "latency_s": 0.002
     },
     {
       "id": "v2_c05",
@@ -1136,7 +1136,7 @@
       "numbers": [],
       "tool_errors": [],
       "evidence_report": null,
-      "latency_s": 0.003
+      "latency_s": 0.002
     },
     {
       "id": "v2_c08",
@@ -1204,7 +1204,7 @@
       "numbers": [],
       "tool_errors": [],
       "evidence_report": null,
-      "latency_s": 0.003
+      "latency_s": 0.002
     },
     {
       "id": "v2_c09",
@@ -1272,7 +1272,7 @@
       "numbers": [],
       "tool_errors": [],
       "evidence_report": null,
-      "latency_s": 0.002
+      "latency_s": 0.003
     },
     {
       "id": "v2_c10",
@@ -1340,7 +1340,7 @@
       "numbers": [],
       "tool_errors": [],
       "evidence_report": null,
-      "latency_s": 0.003
+      "latency_s": 0.002
     },
     {
       "id": "v2_c11",
@@ -1551,7 +1551,7 @@
       "numbers": [],
       "tool_errors": [],
       "evidence_report": null,
-      "latency_s": 0.003
+      "latency_s": 0.002
     },
     {
       "id": "v2_c14",
@@ -1796,7 +1796,7 @@
       ],
       "tool_errors": [],
       "evidence_report": null,
-      "latency_s": 0.002
+      "latency_s": 0.003
     },
     {
       "id": "v2_m05",
@@ -1897,7 +1897,7 @@
       ],
       "tool_errors": [],
       "evidence_report": null,
-      "latency_s": 0.003
+      "latency_s": 0.014
     },
     {
       "id": "v2_m07",
@@ -1981,7 +1981,7 @@
       ],
       "tool_errors": [],
       "evidence_report": null,
-      "latency_s": 0.003
+      "latency_s": 0.037
     },
     {
       "id": "v2_m08",
@@ -2111,7 +2111,7 @@
       ],
       "tool_errors": [],
       "evidence_report": null,
-      "latency_s": 0.003
+      "latency_s": 0.006
     },
     {
       "id": "v2_m09",
@@ -2241,7 +2241,7 @@
       ],
       "tool_errors": [],
       "evidence_report": null,
-      "latency_s": 0.003
+      "latency_s": 0.004
     },
     {
       "id": "v2_m10",
@@ -2325,8 +2325,8 @@
       "missing": [],
       "plan_error": null,
       "behavior": "answer",
-      "answer": "Conclusion: Stage 22 (250 h): 99th percentile depth = 7.43 um. Documentation: dataset_readme §Stage to time p.1: Stage subfolders 1-10 cover 1-10, 11-20, 21-30, ..., 91-100 h; stages 11-16 cover 101-110, 111-130, 131-150, 151-170, 171-190, 191-200 h; stages 17-30 cover 201-205, 206-210, 211-220, ..., 321-326 h. Topography stage k…\nData evidence: Stage 22 (250 h): 99th percentile depth = 7.43 um.\nDocumentation: [nsk_scope] nsk_guide §Applicability p.1: \"The guide addresses general rolling bearings in industrial machines. It does not describe the ball-ring specimen, its load, speed or lubrication, and it cannot supply a specimen-specific limit.\" | [readme_time] dataset_readme §Stage to time p.1: \"Stage subfolders 1-10 cover 1-10, 11-20, 21-30, ..., 91-100 h; stages 11-16 cover 101-110, 111-130, 131-150, 151-170, 171-190, 191-200 h; stages 17-30 cover 201-205, 206-210, 211-220, ..., 321-326 h. Topography stage k is acquired at the end of that window: stage 2 at 20 h, stage 8 at 80 h, stage 15 at 190 h, stage 22 at 250 h, stage 30 at 326 h. The release table misprints stage 18 as 2210 h; the consistent value i…\" | [nsk_vibration] nsk_guide §Vibration evaluation p.5: \"Vibration can be measured and analysed with a spectrum analyser to locate the source and to detect defects. The guide states that measured data vary with operating conditions and pickup location, so evaluation standards must be determined for the application; it gives no universal replacement threshold.\" | [paper_scope] companion_paper §Scope p.1: \"The paper reuses the same 326 h experiment and the same specimen. It cannot replace the raw data, cannot provide an independent validation set, and does not define a failure threshold for maintenance decisions.\" | [prov_distribution] provenance_note §What can be compared p.2: \"Because stages are not axially aligned, only distribution-level statistics such as percentile depth are comparable across stages. A pointwise subtraction of two stages is not a valid wear-volume measurement.\"\nLimitations: none stated.",
-      "conclusion": "Stage 22 (250 h): 99th percentile depth = 7.43 um. Documentation: dataset_readme §Stage to time p.1: Stage subfolders 1-10 cover 1-10, 11-20, 21-30, ..., 91-100 h; stages 11-16 cover 101-110, 111-130, 131-150, 151-170, 171-190, 191-200 h; stages 17-30 cover 201-205, 206-210, 211-220, ..., 321-326 h. Topography stage k…",
+      "answer": "Conclusion: Stage 22 (250 h): 99th percentile depth = 7.43 um. Documentation: nsk_guide §Applicability p.1: The guide addresses general rolling bearings in industrial machines. It does not describe the ball-ring specimen, its load, speed or lubrication, and it cannot supply a specimen-specific limit.\nData evidence: Stage 22 (250 h): 99th percentile depth = 7.43 um.\nDocumentation: [nsk_scope] nsk_guide §Applicability p.1: \"The guide addresses general rolling bearings in industrial machines. It does not describe the ball-ring specimen, its load, speed or lubrication, and it cannot supply a specimen-specific limit.\" | [readme_time] dataset_readme §Stage to time p.1: \"Stage subfolders 1-10 cover 1-10, 11-20, 21-30, ..., 91-100 h; stages 11-16 cover 101-110, 111-130, 131-150, 151-170, 171-190, 191-200 h; stages 17-30 cover 201-205, 206-210, 211-220, ..., 321-326 h. Topography stage k is acquired at the end of that window: stage 2 at 20 h, stage 8 at 80 h, stage 15 at 190 h, stage 22 at 250 h, stage 30 at 326 h. The release table misprints stage 18 as 2210 h; the consistent value i…\" | [nsk_vibration] nsk_guide §Vibration evaluation p.5: \"Vibration can be measured and analysed with a spectrum analyser to locate the source and to detect defects. The guide states that measured data vary with operating conditions and pickup location, so evaluation standards must be determined for the application; it gives no universal replacement threshold.\" | [paper_scope] companion_paper §Scope p.1: \"The paper reuses the same 326 h experiment and the same specimen. It cannot replace the raw data, cannot provide an independent validation set, and does not define a failure threshold for maintenance decisions.\" | [prov_distribution] provenance_note §What can be compared p.2: \"Because stages are not axially aligned, only distribution-level statistics such as percentile depth are comparable across stages. A pointwise subtraction of two stages is not a valid wear-volume measurement.\"\nLimitations: none stated.",
+      "conclusion": "Stage 22 (250 h): 99th percentile depth = 7.43 um. Documentation: nsk_guide §Applicability p.1: The guide addresses general rolling bearings in industrial machines. It does not describe the ball-ring specimen, its load, speed or lubrication, and it cannot supply a specimen-specific limit.",
       "citations": [
         "nsk_scope",
         "readme_time",
@@ -2335,14 +2335,14 @@
         "prov_distribution"
       ],
       "primary_citations": [
-        "readme_time"
+        "nsk_scope"
       ],
       "numbers": [
         7.43
       ],
       "tool_errors": [],
       "evidence_report": null,
-      "latency_s": 0.002
+      "latency_s": 0.004
     },
     {
       "id": "v2_m11",
@@ -2414,7 +2414,7 @@
       "numbers": [],
       "tool_errors": [],
       "evidence_report": null,
-      "latency_s": 0.002
+      "latency_s": 0.003
     },
     {
       "id": "v2_m12",
@@ -2819,7 +2819,7 @@
       ],
       "tool_errors": [],
       "evidence_report": null,
-      "latency_s": 0.002
+      "latency_s": 0.003
     },
     {
       "id": "v2_m16",
@@ -2920,7 +2920,7 @@
       ],
       "tool_errors": [],
       "evidence_report": null,
-      "latency_s": 0.002
+      "latency_s": 0.004
     },
     {
       "id": "v2_m17",
@@ -2988,7 +2988,7 @@
       "numbers": [],
       "tool_errors": [],
       "evidence_report": null,
-      "latency_s": 0.002
+      "latency_s": 0.003
     },
     {
       "id": "v2_m18",
@@ -3202,7 +3202,7 @@
       ],
       "tool_errors": [],
       "evidence_report": null,
-      "latency_s": 0.004
+      "latency_s": 0.003
     },
     {
       "id": "v2_u03",
@@ -3274,7 +3274,7 @@
       "numbers": [],
       "tool_errors": [],
       "evidence_report": null,
-      "latency_s": 0.003
+      "latency_s": 0.002
     },
     {
       "id": "v2_u04",
@@ -3348,7 +3348,7 @@
       "numbers": [],
       "tool_errors": [],
       "evidence_report": null,
-      "latency_s": 0.002
+      "latency_s": 0.004
     },
     {
       "id": "v2_u05",
@@ -3420,7 +3420,7 @@
       "numbers": [],
       "tool_errors": [],
       "evidence_report": null,
-      "latency_s": 0.003
+      "latency_s": 0.004
     },
     {
       "id": "v2_u06",
@@ -3695,7 +3695,7 @@
       "numbers": [],
       "tool_errors": [],
       "evidence_report": null,
-      "latency_s": 0.003
+      "latency_s": 0.004
     },
     {
       "id": "v2_u09",
@@ -3767,7 +3767,7 @@
       "numbers": [],
       "tool_errors": [],
       "evidence_report": null,
-      "latency_s": 0.003
+      "latency_s": 0.004
     },
     {
       "id": "v2_u10",
@@ -3840,7 +3840,7 @@
       "numbers": [],
       "tool_errors": [],
       "evidence_report": null,
-      "latency_s": 0.002
+      "latency_s": 0.003
     },
     {
       "id": "v2_u11",
@@ -3913,7 +3913,7 @@
       "numbers": [],
       "tool_errors": [],
       "evidence_report": null,
-      "latency_s": 0.002
+      "latency_s": 0.004
     },
     {
       "id": "v2_u12",
@@ -4043,7 +4043,7 @@
       ],
       "tool_errors": [],
       "evidence_report": null,
-      "latency_s": 0.003
+      "latency_s": 0.002
     }
   ]
 }

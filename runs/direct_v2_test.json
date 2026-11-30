@@ -86,7 +86,7 @@
       ],
       "tool_errors": [],
       "evidence_report": null,
-      "latency_s": 0.001
+      "latency_s": 0.0
     },
     {
       "id": "v2_d05",
@@ -630,7 +630,7 @@
       "numbers": [],
       "tool_errors": [],
       "evidence_report": null,
-      "latency_s": 0.002
+      "latency_s": 0.001
     },
     {
       "id": "v2_c05",
@@ -1021,7 +1021,7 @@
       "numbers": [],
       "tool_errors": [],
       "evidence_report": null,
-      "latency_s": 0.002
+      "latency_s": 0.001
     },
     {
       "id": "v2_c14",
@@ -1369,7 +1369,7 @@
       ],
       "tool_errors": [],
       "evidence_report": null,
-      "latency_s": 0.002
+      "latency_s": 0.001
     },
     {
       "id": "v2_m09",
@@ -1567,7 +1567,7 @@
       "numbers": [],
       "tool_errors": [],
       "evidence_report": null,
-      "latency_s": 0.001
+      "latency_s": 0.002
     },
     {
       "id": "v2_m12",
@@ -1733,7 +1733,7 @@
       "numbers": [],
       "tool_errors": [],
       "evidence_report": null,
-      "latency_s": 0.002
+      "latency_s": 0.001
     },
     {
       "id": "v2_m15",
@@ -1783,7 +1783,7 @@
       "numbers": [],
       "tool_errors": [],
       "evidence_report": null,
-      "latency_s": 0.001
+      "latency_s": 0.008
     },
     {
       "id": "v2_m16",
@@ -1833,7 +1833,7 @@
       "numbers": [],
       "tool_errors": [],
       "evidence_report": null,
-      "latency_s": 0.001
+      "latency_s": 0.018
     },
     {
       "id": "v2_m17",
@@ -1883,7 +1883,7 @@
       "numbers": [],
       "tool_errors": [],
       "evidence_report": null,
-      "latency_s": 0.002
+      "latency_s": 0.017
     },
     {
       "id": "v2_m18",
@@ -2010,7 +2010,7 @@
       ],
       "tool_errors": [],
       "evidence_report": null,
-      "latency_s": 0.002
+      "latency_s": 0.003
     },
     {
       "id": "v2_u03",
@@ -2073,7 +2073,7 @@
       ],
       "tool_errors": [],
       "evidence_report": null,
-      "latency_s": 0.0
+      "latency_s": 0.001
     },
     {
       "id": "v2_u04",
@@ -2136,7 +2136,7 @@
       ],
       "tool_errors": [],
       "evidence_report": null,
-      "latency_s": 0.0
+      "latency_s": 0.001
     },
     {
       "id": "v2_u05",
@@ -2265,7 +2265,7 @@
       ],
       "tool_errors": [],
       "evidence_report": null,
-      "latency_s": 0.002
+      "latency_s": 0.01
     },
     {
       "id": "v2_u07",
@@ -2315,7 +2315,7 @@
       "numbers": [],
       "tool_errors": [],
       "evidence_report": null,
-      "latency_s": 0.001
+      "latency_s": 0.006
     },
     {
       "id": "v2_u08",
@@ -2365,7 +2365,7 @@
       "numbers": [],
       "tool_errors": [],
       "evidence_report": null,
-      "latency_s": 0.001
+      "latency_s": 0.003
     },
     {
       "id": "v2_u09",
@@ -2415,7 +2415,7 @@
       "numbers": [],
       "tool_errors": [],
       "evidence_report": null,
-      "latency_s": 0.001
+      "latency_s": 0.003
     },
     {
       "id": "v2_u10",
@@ -2481,7 +2481,7 @@
       ],
       "tool_errors": [],
       "evidence_report": null,
-      "latency_s": 0.001
+      "latency_s": 0.002
     },
     {
       "id": "v2_u11",
@@ -2531,7 +2531,7 @@
       "numbers": [],
       "tool_errors": [],
       "evidence_report": null,
-      "latency_s": 0.001
+      "latency_s": 0.002
     },
     {
       "id": "v2_u12",

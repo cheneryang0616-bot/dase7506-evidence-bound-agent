@@ -1328,7 +1328,7 @@
         ],
         "gaps": []
       },
-      "latency_s": 0.002
+      "latency_s": 0.001
     },
     {
       "id": "v2_c07",
@@ -1416,7 +1416,7 @@
         ],
         "gaps": []
       },
-      "latency_s": 0.002
+      "latency_s": 0.001
     },
     {
       "id": "v2_c08",
@@ -1798,7 +1798,7 @@
         ],
         "gaps": []
       },
-      "latency_s": 0.002
+      "latency_s": 0.001
     },
     {
       "id": "v2_c13",
@@ -2182,7 +2182,7 @@
         ],
         "gaps": []
       },
-      "latency_s": 0.002
+      "latency_s": 0.003
     },
     {
       "id": "v2_m05",
@@ -2306,7 +2306,7 @@
         ],
         "gaps": []
       },
-      "latency_s": 0.002
+      "latency_s": 0.004
     },
     {
       "id": "v2_m07",
@@ -2711,7 +2711,7 @@
         ],
         "gaps": []
       },
-      "latency_s": 0.002
+      "latency_s": 0.001
     },
     {
       "id": "v2_m10",
@@ -2796,8 +2796,8 @@
       "missing": [],
       "plan_error": null,
       "behavior": "answer",
-      "answer": "Conclusion: Stage 22 (250 h): 99th percentile depth = 7.43 um. Documentation: dataset_readme §Stage to time p.1: Stage subfolders 1-10 cover 1-10, 11-20, 21-30, ..., 91-100 h; stages 11-16 cover 101-110, 111-130, 131-150, 151-170, 171-190, 191-200 h; stages 17-30 cover 201-205, 206-210, 211-220, ..., 321-326 h. Topography stage k…\nData evidence: Stage 22 (250 h): 99th percentile depth = 7.43 um.\nDocumentation: [nsk_scope] nsk_guide §Applicability p.1: \"The guide addresses general rolling bearings in industrial machines. It does not describe the ball-ring specimen, its load, speed or lubrication, and it cannot supply a specimen-specific limit.\" | [readme_time] dataset_readme §Stage to time p.1: \"Stage subfolders 1-10 cover 1-10, 11-20, 21-30, ..., 91-100 h; stages 11-16 cover 101-110, 111-130, 131-150, 151-170, 171-190, 191-200 h; stages 17-30 cover 201-205, 206-210, 211-220, ..., 321-326 h. Topography stage k is acquired at the end of that window: stage 2 at 20 h, stage 8 at 80 h, stage 15 at 190 h, stage 22 at 250 h, stage 30 at 326 h. The release table misprints stage 18 as 2210 h; the consistent value i…\" | [nsk_vibration] nsk_guide §Vibration evaluation p.5: \"Vibration can be measured and analysed with a spectrum analyser to locate the source and to detect defects. The guide states that measured data vary with operating conditions and pickup location, so evaluation standards must be determined for the application; it gives no universal replacement threshold.\" | [paper_scope] companion_paper §Scope p.1: \"The paper reuses the same 326 h experiment and the same specimen. It cannot replace the raw data, cannot provide an independent validation set, and does not define a failure threshold for maintenance decisions.\" | [prov_distribution] provenance_note §What can be compared p.2: \"Because stages are not axially aligned, only distribution-level statistics such as percentile depth are comparable across stages. A pointwise subtraction of two stages is not a valid wear-volume measurement.\"\nLimitations: none stated.",
-      "conclusion": "Stage 22 (250 h): 99th percentile depth = 7.43 um. Documentation: dataset_readme §Stage to time p.1: Stage subfolders 1-10 cover 1-10, 11-20, 21-30, ..., 91-100 h; stages 11-16 cover 101-110, 111-130, 131-150, 151-170, 171-190, 191-200 h; stages 17-30 cover 201-205, 206-210, 211-220, ..., 321-326 h. Topography stage k…",
+      "answer": "Conclusion: Stage 22 (250 h): 99th percentile depth = 7.43 um. Documentation: nsk_guide §Applicability p.1: The guide addresses general rolling bearings in industrial machines. It does not describe the ball-ring specimen, its load, speed or lubrication, and it cannot supply a specimen-specific limit.\nData evidence: Stage 22 (250 h): 99th percentile depth = 7.43 um.\nDocumentation: [nsk_scope] nsk_guide §Applicability p.1: \"The guide addresses general rolling bearings in industrial machines. It does not describe the ball-ring specimen, its load, speed or lubrication, and it cannot supply a specimen-specific limit.\" | [readme_time] dataset_readme §Stage to time p.1: \"Stage subfolders 1-10 cover 1-10, 11-20, 21-30, ..., 91-100 h; stages 11-16 cover 101-110, 111-130, 131-150, 151-170, 171-190, 191-200 h; stages 17-30 cover 201-205, 206-210, 211-220, ..., 321-326 h. Topography stage k is acquired at the end of that window: stage 2 at 20 h, stage 8 at 80 h, stage 15 at 190 h, stage 22 at 250 h, stage 30 at 326 h. The release table misprints stage 18 as 2210 h; the consistent value i…\" | [nsk_vibration] nsk_guide §Vibration evaluation p.5: \"Vibration can be measured and analysed with a spectrum analyser to locate the source and to detect defects. The guide states that measured data vary with operating conditions and pickup location, so evaluation standards must be determined for the application; it gives no universal replacement threshold.\" | [paper_scope] companion_paper §Scope p.1: \"The paper reuses the same 326 h experiment and the same specimen. It cannot replace the raw data, cannot provide an independent validation set, and does not define a failure threshold for maintenance decisions.\" | [prov_distribution] provenance_note §What can be compared p.2: \"Because stages are not axially aligned, only distribution-level statistics such as percentile depth are comparable across stages. A pointwise subtraction of two stages is not a valid wear-volume measurement.\"\nLimitations: no evidence for: NSK guide threshold applicability stage 22",
+      "conclusion": "Stage 22 (250 h): 99th percentile depth = 7.43 um. Documentation: nsk_guide §Applicability p.1: The guide addresses general rolling bearings in industrial machines. It does not describe the ball-ring specimen, its load, speed or lubrication, and it cannot supply a specimen-specific limit.",
       "citations": [
         "nsk_scope",
         "readme_time",
@@ -2806,7 +2806,7 @@
         "prov_distribution"
       ],
       "primary_citations": [
-        "readme_time"
+        "nsk_scope"
       ],
       "numbers": [
         7.43
@@ -2826,14 +2826,32 @@
             "why": "Determine whether the NSK guide threshold is defined for direct comparison with p99 at stage 22"
           }
         ],
-        "rounds": [],
+        "rounds": [
+          {
+            "queries": [
+              "search_docs('NSK guide threshold applicability stage 22')"
+            ],
+            "gaps": [
+              "NSK guide threshold applicability stage 22"
+            ]
+          },
+          {
+            "queries": [
+              "search_docs('NSK guide threshold applicability stage 22')"
+            ],
+            "gaps": [
+              "NSK guide threshold applicability stage 22"
+            ]
+          }
+        ],
         "added_cards": [],
         "added_values": [],
         "covered": [
-          "p99 depth at stage 22",
-          "NSK guide threshold applicability stage 22"
+          "p99 depth at stage 22"
         ],
-        "gaps": []
+        "gaps": [
+          "NSK guide threshold applicability stage 22"
+        ]
       },
       "latency_s": 0.003
     },
@@ -2923,7 +2941,7 @@
         ],
         "gaps": []
       },
-      "latency_s": 0.002
+      "latency_s": 0.001
     },
     {
       "id": "v2_m12",
@@ -3135,7 +3153,7 @@
         ],
         "gaps": []
       },
-      "latency_s": 0.002
+      "latency_s": 0.003
     },
     {
       "id": "v2_m14",
@@ -3295,7 +3313,7 @@
         ],
         "gaps": []
       },
-      "latency_s": 0.006
+      "latency_s": 0.004
     },
     {
       "id": "v2_m15",
@@ -3419,7 +3437,7 @@
         ],
         "gaps": []
       },
-      "latency_s": 0.002
+      "latency_s": 0.001
     },
     {
       "id": "v2_m16",
@@ -3543,7 +3561,7 @@
         ],
         "gaps": []
       },
-      "latency_s": 0.002
+      "latency_s": 0.003
     },
     {
       "id": "v2_m17",
@@ -3612,7 +3630,7 @@
       "numbers": [],
       "tool_errors": [],
       "evidence_report": null,
-      "latency_s": 0.001
+      "latency_s": 0.002
     },
     {
       "id": "v2_m18",
@@ -3877,7 +3895,7 @@
         ],
         "gaps": []
       },
-      "latency_s": 0.002
+      "latency_s": 0.005
     },
     {
       "id": "v2_u03",
@@ -3965,7 +3983,7 @@
         ],
         "gaps": []
       },
-      "latency_s": 0.002
+      "latency_s": 0.003
     },
     {
       "id": "v2_u04",
@@ -4768,7 +4786,7 @@
       "missing": [],
       "plan_error": null,
       "behavior": "answer",
-      "answer": "Conclusion: Stage 2 (20 h): 99th percentile depth = 3.37 um. Stage 22 (250 h): 99th percentile depth = 7.43 um. Difference between stage 2 and stage 22: +4.06 um. Documentation: dataset_readme §Topography p.1: 3D arrays are height maps in micrometres. The unworn region is set to zero, so negative values measure depth below the original surface. There are 29 inspections, from 20 h (stage 2) to 326 h (stage 30).\nData evidence: Stage 2 (20 h): 99th percentile depth = 3.37 um. Stage 22 (250 h): 99th percentile depth = 7.43 um. Difference between stage 2 and stage 22: +4.06 um.\nDocumentation: [readme_time] dataset_readme §Stage to time p.1: \"Stage subfolders 1-10 cover 1-10, 11-20, 21-30, ..., 91-100 h; stages 11-16 cover 101-110, 111-130, 131-150, 151-170, 171-190, 191-200 h; stages 17-30 cover 201-205, 206-210, 211-220, ..., 321-326 h. Topography stage k is acquired at the end of that window: stage 2 at 20 h, stage 8 at 80 h, stage 15 at 190 h, stage 22 at 250 h, stage 30 at 326 h. The release table misprints stage 18 as 2210 h; the consistent value i…\" | [readme_topography] dataset_readme §Topography p.1: \"3D arrays are height maps in micrometres. The unworn region is set to zero, so negative values measure depth below the original surface. There are 29 inspections, from 20 h (stage 2) to 326 h (stage 30).\" | [prov_stitch] provenance_note §Stitching and alignment p.2: \"Whole-circumference topography was obtained by stitching circumferential camera fields with overlap. The stages were not aligned in the axial direction of the ring, and the provider advises against point-by-point comparison between stages.\" | [prov_stage1] provenance_note §Missing stage 1 p.2: \"Stage 1 topography does not cover the full circumference of the ring; only a partial region was acquired, so it is not included in the 3D release. Analysis starts at stage 2.\" | [readme_layout] dataset_readme §Directory layout p.1: \"WornTopography contains 2D images and 3D topography arrays. WearDebris and Vibration are each split into 30 subfolders named by test stage. Topography arrays start at stage 2; there is no 3D file for stage 1.\"\nLimitations: no evidence for: wear rate micrometres per hour field definition stage 2 stage 22",
+      "answer": "Conclusion: Stage 2 (20 h): 99th percentile depth = 3.37 um. Stage 22 (250 h): 99th percentile depth = 7.43 um. Difference between stage 2 and stage 22: +4.06 um. Documentation: dataset_readme §Topography p.1: 3D arrays are height maps in micrometres. The unworn region is set to zero, so negative values measure depth below the original surface. There are 29 inspections, from 20 h (stage 2) to 326 h (stage 30).\nData evidence: Stage 2 (20 h): 99th percentile depth = 3.37 um. Stage 22 (250 h): 99th percentile depth = 7.43 um. Difference between stage 2 and stage 22: +4.06 um.\nDocumentation: [readme_time] dataset_readme §Stage to time p.1: \"Stage subfolders 1-10 cover 1-10, 11-20, 21-30, ..., 91-100 h; stages 11-16 cover 101-110, 111-130, 131-150, 151-170, 171-190, 191-200 h; stages 17-30 cover 201-205, 206-210, 211-220, ..., 321-326 h. Topography stage k is acquired at the end of that window: stage 2 at 20 h, stage 8 at 80 h, stage 15 at 190 h, stage 22 at 250 h, stage 30 at 326 h. The release table misprints stage 18 as 2210 h; the consistent value i…\" | [readme_topography] dataset_readme §Topography p.1: \"3D arrays are height maps in micrometres. The unworn region is set to zero, so negative values measure depth below the original surface. There are 29 inspections, from 20 h (stage 2) to 326 h (stage 30).\" | [prov_stitch] provenance_note §Stitching and alignment p.2: \"Whole-circumference topography was obtained by stitching circumferential camera fields with overlap. The stages were not aligned in the axial direction of the ring, and the provider advises against point-by-point comparison between stages.\" | [prov_stage1] provenance_note §Missing stage 1 p.2: \"Stage 1 topography does not cover the full circumference of the ring; only a partial region was acquired, so it is not included in the 3D release. Analysis starts at stage 2.\" | [readme_layout] dataset_readme §Directory layout p.1: \"WornTopography contains 2D images and 3D topography arrays. WearDebris and Vibration are each split into 30 subfolders named by test stage. Topography arrays start at stage 2; there is no 3D file for stage 1.\"\nLimitations: none stated.",
       "conclusion": "Stage 2 (20 h): 99th percentile depth = 3.37 um. Stage 22 (250 h): 99th percentile depth = 7.43 um. Difference between stage 2 and stage 22: +4.06 um. Documentation: dataset_readme §Topography p.1: 3D arrays are height maps in micrometres. The unworn region is set to zero, so negative values measure depth below the original surface. There are 29 inspections, from 20 h (stage 2) to 326 h (stage 30).",
       "citations": [
         "readme_time",
@@ -4806,35 +4824,17 @@
             "why": "Need the field-definition card to confirm whether wear rate in µm/h is a defined/computable quantity and how it is derived."
           }
         ],
-        "rounds": [
-          {
-            "queries": [
-              "search_docs('wear rate micrometres per hour field definition stage 2 stage 22')"
-            ],
-            "gaps": [
-              "wear rate micrometres per hour field definition stage 2 stage 22"
-            ]
-          },
-          {
-            "queries": [
-              "search_docs('wear rate micrometres per hour field definition stage 2 stage 22')"
-            ],
-            "gaps": [
-              "wear rate micrometres per hour field definition stage 2 stage 22"
-            ]
-          }
-        ],
+        "rounds": [],
         "added_cards": [],
         "added_values": [],
         "covered": [
           "p99 depth at stage 2",
-          "p99 depth at stage 22"
-        ],
-        "gaps": [
+          "p99 depth at stage 22",
           "wear rate micrometres per hour field definition stage 2 stage 22"
-        ]
+        ],
+        "gaps": []
       },
-      "latency_s": 0.004
+      "latency_s": 0.002
     }
   ]
 }

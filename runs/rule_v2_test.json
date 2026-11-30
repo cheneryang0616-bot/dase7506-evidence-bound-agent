@@ -772,7 +772,7 @@
       "numbers": [],
       "tool_errors": [],
       "evidence_report": null,
-      "latency_s": 0.002
+      "latency_s": 0.001
     },
     {
       "id": "v2_c09",
@@ -820,7 +820,7 @@
       "numbers": [],
       "tool_errors": [],
       "evidence_report": null,
-      "latency_s": 0.002
+      "latency_s": 0.001
     },
     {
       "id": "v2_c10",
@@ -1108,7 +1108,7 @@
       "numbers": [],
       "tool_errors": [],
       "evidence_report": null,
-      "latency_s": 0.002
+      "latency_s": 0.001
     },
     {
       "id": "v2_m04",
@@ -1428,7 +1428,7 @@
       ],
       "tool_errors": [],
       "evidence_report": null,
-      "latency_s": 0.002
+      "latency_s": 0.001
     },
     {
       "id": "v2_m10",
@@ -1985,7 +1985,7 @@
       ],
       "tool_errors": [],
       "evidence_report": null,
-      "latency_s": 0.002
+      "latency_s": 0.001
     },
     {
       "id": "v2_u03",

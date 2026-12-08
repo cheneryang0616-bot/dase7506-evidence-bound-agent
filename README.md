@@ -126,6 +126,7 @@ Live calls write a cache entry keyed by the SHA-256 of the provider, endpoint an
 - The ball-ring test stopped at 326 h when vibration exceeded the sensor range. Physical remaining useful life for this specimen requires a documented failure endpoint. The v4 RUL backtest uses a separate run-to-failure dataset.
 - Cross-stage topography is not axially aligned. Only distribution-level statistics are comparable; pointwise subtraction is invalid.
 - The NSK guide cards are short paraphrases for research use, with page references and a link to the original. They are not a substitute for the guide.
+- The 30 public maintenance questions are adaptations of Stack Exchange posts under **CC BY-SA 4.0**; per-item source links, authors and change notes are in `data/questions/maintenance_public.jsonl`.
 
 ## Ablations
 

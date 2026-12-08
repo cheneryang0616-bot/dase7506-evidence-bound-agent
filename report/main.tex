@@ -10,7 +10,7 @@
 \title{Knowing What the Evidence Cannot Support:\\
 Grounded Synthesis for a Wear-Data Question-Answering Agent}
 
-\author{\IEEEauthorblockN{Zhihao Li}
+\author{\IEEEauthorblockN{Zhihao Li (3036837382)}
 \IEEEauthorblockA{DASE7506 Final Project\\The University of Hong Kong\\Hong Kong SAR, China}}
 
 \begin{document}
@@ -63,7 +63,7 @@ Stage & Hour & p99 ($\mu$m) & Max ($\mu$m) & Worn frac. \\
 \end{tabular}
 \end{table}
 
-The five stages are a selection, not the full release. The raw arrays were deleted locally after the dissertation's depth check and could not be recovered within the project; the repository therefore ships the derived table and documents how it was produced. This limits the data channel to five points and makes stage-level interpolation impossible by design. It also removes any temptation to hide a retrieval failure behind a denser table: the agent must say that stage 10 is unavailable rather than invent a value. A full 29-stage version is left as future work.
+The main evaluations use a five-inspection selection rather than the full release. Section~\ref{sec:v4} adds sampled depth statistics for all 29 released scans, with source hashes and sample sizes; that extension is a coverage check, not a replacement for the five-stage main evaluation. Raw arrays are not redistributed because the release states no redistribution licence and the files are large. Keeping the main table at five stages also removes any temptation to hide a retrieval failure behind a denser table: the agent must say that stage 10 is unavailable rather than invent a value.
 
 The knowledge base has 24 short evidence cards from five sources: the dataset release note, a provider-confirmation note (units, zeroing, stitching, sampling volume, 326\,h stop), the companion paper, the NSK bearing-maintenance guide~\cite{nsk}, and the official release page. Each card carries \texttt{doc}, \texttt{section}, \texttt{page}, \texttt{scope}, and \texttt{source\_url}. The \texttt{scope} field is part of the answer: a card from a general bearing guide is not a specimen-specific limit.
 
@@ -332,11 +332,14 @@ The ablation with synthetic distractors is a warning for deployment. Adding ten 
 \paragraph{Implications} For a maintenance assistant, a wrong answer is worse than a missing one. D's behaviour is therefore preferable even though its completeness is one question lower on v3: it refuses when the retrieved cards do not support a claim, and it exposes the rejected claim as a limitation. The six over-refusals are the price of that policy; a deployment could add a second pass that proposes a qualified ``no'' from the scope card before refusing, which is the most direct next experiment.
 
 \section{V4 Extension}
+\label{sec:v4}
 The main evaluations use the frozen five-inspection table. The extension adds sampled depth statistics for the 29 released surface inspections (stages 2--30). It takes three two-column windows from each of eight axial strata and every eighth circumferential row of each scan. Stage 1 has no released 3D inspection. The statistics describe the sampled footprint. They do not support pointwise subtraction across stages.
 
 \paragraph{Effect of stage coverage} The same rule router, values, and evidence cards serve both arms of a controlled lookup check. The restricted arm exposes stages 2, 8, 15, 22, and 30. The expanded arm exposes all 29 stages. There are 116 fixed-format queries, one for each combination of stage and metric ($p99$, $p99.9$, maximum depth, and worn fraction). A complete result must return the correct stage, metric, value, unit, and source. Exposing the additional rows increases completion from 20/116 to 116/116. Both arms pass four boundary controls covering the missing stage-1 scan, physical remaining life at an instrument stop, pointwise wear volume, and guide applicability. This measures the effect of table availability for the tested lookup format.
 
-\paragraph{Public maintenance questions} We adapted 30 questions from public discussions about bearing maintenance, with source links and attributions. We used AI-simulated labels for a pipeline smoke test with zero human reviewers. The offline rule baseline answered all 30 questions. Three passed the automatic behaviour and evidence checks against the simulated labels. Of the other 27, 14 received an answer where the label called for insufficient evidence or clarification, and 13 lacked a required citation group. The reference labels have no independent review or agreement estimate. The full release includes the source snapshot, label provenance, and per-question results.
+\paragraph{Exploratory external backtest} The repository also contains an exploratory remaining-life backtest on the XJTU-SY run-to-failure bearings~\cite{xjtusy}. It is not used as evidence for the main claim: with five bearing-level holdouts, an age baseline outperforms a vibration ridge model, which is a useful negative control rather than a result about this agent.
+
+\paragraph{Public maintenance questions} We adapted 30 questions from public discussions about bearing maintenance under CC BY-SA 4.0, with per-item source links and attributions. We used AI-simulated labels for a pipeline smoke test with zero human reviewers. The offline rule baseline answered all 30 questions. Three passed the automatic behaviour and evidence checks against the simulated labels. Of the other 27, 14 received an answer where the label called for insufficient evidence or clarification, and 13 lacked a required citation group. The reference labels have no independent review or agreement estimate. The full release includes the source snapshot, label provenance, and per-question results.
 
 \section{Threats to Validity}
 \paragraph{Construct validity} Evidence-complete is a strict conjunction of value, sources, keywords, and behaviour. It rewards exact extractive answers and can mark a correct paraphrase as a failure; conversely, a keyword can be satisfied by a quoted irrelevant card. We mitigate the latter by scoring only the two primary citations in the conclusion, not the whole retrieved list.
@@ -416,6 +419,7 @@ The scripts check the reported counts. The repository also includes the report s
 \bibitem{kadavath2022knowing} S. Kadavath \emph{et al.}, ``Language models (mostly) know what they know,'' arXiv:2207.05221, 2022.
 \bibitem{iso13374} ISO 13374-3:2012, \emph{Condition monitoring and diagnostics of machines --- Data processing, communication and presentation}, 2012.
 \bibitem{iso17359} ISO 17359:2018, \emph{Condition monitoring and diagnostics of machines --- General guidelines}, 2018.
+\bibitem{xjtusy} B. Wang, Y. Lei, N. Li, and T. Yan, ``A hybrid prognostics approach for estimating remaining useful life of rolling element bearings,'' \emph{IEEE Trans. Rel.}, vol. 69, no. 1, pp. 401--412, 2020.
 \bibitem{nsk} NSK, \emph{Bearing Maintenance Guide}. [Online]. Available: \url{https://www.nsk.com/content/dam/nsk/am/en_us/documents/bearings-americas/Bearing-Maintenance-Guide.pdf}
 \end{thebibliography}
 

@@ -90,7 +90,7 @@ Live generation used `deepseek-chat` at about 0.86 s/question (B) and 1.4 s/ques
 
 ## Quick start (offline)
 
-Requires Python 3.9+; no third-party packages.
+Requires Python 3.9+. The agent, scorer, and all four offline reproduction scripts use only the standard library. The optional v4 extraction and XJTU-SY backtest scripts require NumPy; report figures require Matplotlib. Neither is needed to reproduce the reported tables.
 
 ```bash
 python3 -m venv .venv && source .venv/bin/activate
